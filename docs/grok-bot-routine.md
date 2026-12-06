@@ -6,6 +6,7 @@ Mars Diary descriptions are written by Grok through a **scheduled Grok Bot routi
 box:   scripts/daily_batch.sh prepare   ->  pending/YYYY-MM-DD.json
 Grok Bot routine (scheduled)            ->  results/YYYY-MM-DD.json
 box:   scripts/daily_batch.sh merge     ->  data/ + index, commit, pull --rebase, push
+run:   Vercel connector create_deployment for project prj_QZQXCebnaxxiA0PcBOmWBSfmikIZ
 ```
 
 Run `prepare` shortly **before** the routine fires and `merge` some time **after** it has finished, for example:
@@ -15,6 +16,8 @@ Run `prepare` shortly **before** the routine fires and `merge` some time **after
 45 6 * * *  cd /path/to/mars-diary && scripts/daily_batch.sh merge
 ```
 (Routine scheduled at about 06:15 in this example.) Both commands are idempotent. `prepare` re-run on the same day leaves an unprocessed pending file untouched; `merge` with no results file just reports that the routine has not run yet. Use `NO_PUSH=1 scripts/daily_batch.sh merge` to commit locally only, and `MERGE_ALL=1` to merge every waiting results file.
+
+The public site is hosted on **Vercel** (Hobby) at https://marsdiary.app, project `prj_QZQXCebnaxxiA0PcBOmWBSfmikIZ`. Git auto-deploy is not linked, so a push alone does not update the live site. After a successful `merge` (and any other change that should go live), the Grok Bot / agent run that performed the merge must also create a **production** deployment with the Vercel connector: `user-Vercel` tool `create_deployment`, project `prj_QZQXCebnaxxiA0PcBOmWBSfmikIZ`, team `team_EOOqf6fxAK0VB8SvsSd6KdVW`. Deploy the static site files (`index.html`, `about.html`, `image.html`, `assets/`, `data/`, `feed.xml`, `sitemap.xml`, `site.json`). Never print tokens. `scripts/merge_results.py` prints this reminder after a successful push.
 
 The routine must be able to read `pending/YYYY-MM-DD.json` and write `results/YYYY-MM-DD.json` on the box (or in whatever shared location you configure with `grokbot.pending_dir` / `grokbot.results_dir` in `config.yml`). The `results_path` field inside each pending file is the absolute path to write.
 
@@ -147,8 +150,9 @@ You are the Mars Diary describer. Work only with the two files named below.
 ```bash
 scripts/daily_batch.sh prepare   # fetch new NASA metadata, write pending/<today>.json, print its path (before the routine)
 scripts/daily_batch.sh merge     # validate + merge results/<today>.json, rebuild index, commit + pull --rebase + push (after the routine)
+# then: Vercel connector create_deployment for project prj_QZQXCebnaxxiA0PcBOmWBSfmikIZ (production)
 ```
-`merge` prints a REJECTED line for every invalid item and keeps a copy of the pending file, results file and a `.rejected.json` report in `pending/done/`. `pending/` and `results/` are git-ignored.
+`merge` prints a REJECTED line for every invalid item and keeps a copy of the pending file, results file and a `.rejected.json` report in `pending/done/`. `pending/` and `results/` are git-ignored. After a successful push it also reminds you to deploy to Vercel (`prj_QZQXCebnaxxiA0PcBOmWBSfmikIZ`) with the Vercel connector, because Git auto-deploy is not linked.
 
 ## Optional: your own xAI API key
 If you run your own copy and prefer the API, `python3 scripts/describe.py --provider xai` calls the xAI Responses API (`grok-4.7`) directly. It needs `XAI_API_KEY`, **is billed to that key**, and is untested live by this project. Its descriptions are labelled "Described by Grok (xAI API)". It is not part of the default flow.

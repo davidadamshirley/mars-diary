@@ -5,6 +5,12 @@
 #   ... the Grok Bot routine (created by the owner in Grok Bot) writes results/YYYY-MM-DD.json ...
 #   scripts/daily_batch.sh merge     # validate + merge results, rebuild index, commit, pull --rebase, push
 #
+# After a successful merge+push, redeploy the static site to Vercel project
+# prj_QZQXCebnaxxiA0PcBOmWBSfmikIZ (production). Git auto-deploy is not linked,
+# so the Grok Bot / agent run that performs the daily merge should call the
+# Vercel connector (user-Vercel create_deployment) for that project. Never print
+# tokens. merge_results.py prints this reminder after a successful push.
+#
 # Env: PYTHON (default python3), NO_PUSH=1 (commit locally only), NO_FETCH=1 (prepare: skip NASA fetch),
 #      DATE=YYYY-MM-DD (default: today UTC), MERGE_ALL=1 (merge every results file).
 # No API key is used. A lock file stops overlapping runs; output is appended to logs/daily-YYYY-MM-DD.log.

@@ -2,7 +2,7 @@
 
 **An open, searchable, plain-English archive of NASA Perseverance and Curiosity raw rover images.** Every image gets a short plain-language description and tags written by Grok, so you can search for *"layered rocks"*, *"wheel tracks"* or *"the helicopter"* instead of camera codes.
 
-**Live site:** https://marsdiary.app (also reachable at https://davidadamshirley.github.io/mars-diary/, which redirects; custom-domain setup in [docs/custom-domain.md](docs/custom-domain.md))
+**Live site:** https://marsdiary.app (also at https://davidadamshirley.github.io/mars-diary/; setup in [docs/custom-domain.md](docs/custom-domain.md))
 
 ![screenshot](docs/screenshot.png)
 ![image page](docs/screenshot-image.png)
@@ -31,7 +31,7 @@ flowchart LR
   P -->|Grok Bot routine<br/>views each image, writes results| R[results/YYYY-MM-DD.json]
   R -->|merge_results.py<br/>strict validation| B
   B -->|build_index.py| C[data/index manifest + latest + search shards<br/>feed.xml + sitemap.xml]
-  C --> D[Static site on GitHub Pages<br/>search runs in your browser]
+  C --> D[Static site on Vercel (marsdiary.app)<br/>also GitHub Pages at /mars-diary/]
   A -. hot-linked images .-> D
 ```
 
@@ -56,7 +56,7 @@ Two steps around the Grok Bot routine (see [docs/grok-bot-routine.md](docs/grok-
 
 ```bash
 scripts/daily_batch.sh prepare   # before the routine: fetch NASA metadata, write pending/<today>.json
-scripts/daily_batch.sh merge     # after the routine: validate, merge, rebuild index, commit, git pull --rebase, push
+scripts/daily_batch.sh merge     # after the routine: validate, merge, rebuild index, commit, git pull --rebase, push; then deploy Vercel project prj_QZQXCebnaxxiA0PcBOmWBSfmikIZ
 NO_PUSH=1 scripts/daily_batch.sh merge   # commit locally only
 ```
 Both take a lock (`logs/.daily_batch.lock`), log to `logs/daily-YYYY-MM-DD.log` (git-ignored) and are idempotent. Env knobs: `PYTHON`, `NO_PUSH`, `NO_FETCH`, `DATE`, `MERGE_ALL`. Defaults (`grokbot.batch_size: 20`, directories) live in [`config.yml`](config.yml).
@@ -67,6 +67,8 @@ Cron example (routine scheduled around 06:15):
 45 6 * * *  cd /path/to/mars-diary && ./scripts/daily_batch.sh merge
 ```
 The repo needs a configured `origin` and push access (SSH key or credential helper) for the push step.
+
+A push does not by itself update https://marsdiary.app: Git auto-deploy is not linked. After merge, the run should create a production deployment with the Vercel connector (`create_deployment`) for project `prj_QZQXCebnaxxiA0PcBOmWBSfmikIZ`. See [docs/grok-bot-routine.md](docs/grok-bot-routine.md). Never print tokens.
 
 ### GitHub Actions
 - `ci.yml`: tests plus a site smoke test on push/PR. No secrets.

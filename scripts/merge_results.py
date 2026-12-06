@@ -160,6 +160,11 @@ def commit_and_push(root: Path, message: str, *, push: bool, runner=subprocess.r
             if r.returncode != 0:
                 raise RuntimeError(f"git {args[0]} failed: {r.stderr.strip()}")
         log("pushed")
+        log(
+            "After push: deploy production to Vercel project "
+            "prj_QZQXCebnaxxiA0PcBOmWBSfmikIZ with the Vercel connector "
+            "(create_deployment). Git auto-deploy is not linked. Never print tokens."
+        )
     return True
 
 
