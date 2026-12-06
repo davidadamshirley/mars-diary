@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mars Soundscape | Mars Diary</title>
+  <meta name="description" content="Listen to Mars. Each rover photo becomes a 20 to 40 second ambient soundscape, generated in your browser from the picture, its description and the day's wind estimate.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <!--seo:start-->
+  <link rel="canonical" href="https://marsdiary.app/soundscape.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mars Diary">
+  <meta property="og:title" content="Mars Soundscape | Mars Diary">
+  <meta property="og:description" content="Each Mars rover photo, turned into sound. Generated in your browser from the image; not a recording.">
+  <meta property="og:url" content="https://marsdiary.app/soundscape.html">
+  <meta property="og:image" content="https://marsdiary.app/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <!--seo:end-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500&family=Barlow+Condensed:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/soundscape.css">
+  <script>document.documentElement.className="js"</script>
+</head>
+<body class="soundscape-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header solid">
+    <a class="brand" href="index.html" aria-label="Mars Diary home">
+      <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#fff" stroke-width="1.2"/><path d="M5 20c6-3 10 2 22-3" fill="none" stroke="#fff" stroke-width="1.2"/></svg>
+      <span>Mars Diary</span>
+    </a>
+    <nav aria-label="Main"><a href="index.html">Diary</a><a href="soundscape.html" aria-current="page">Listen</a><a href="about.html">About</a><a href="feed.xml">RSS</a></nav>
+  </header>
+
+  <main id="main" class="ss-main" tabindex="-1">
+    <section class="ss-hero" aria-labelledby="ss-title">
+      <p class="eyebrow">Mars Soundscape</p>
+      <h1 id="ss-title">Listen to Mars</h1>
+      <p class="ss-lede">Every described photo becomes a 20 to 40 second ambient soundscape, built in your browser from the picture itself, its description, and an estimate of that day&rsquo;s wind. <strong>It is generated, not recorded.</strong></p>
+    </section>
+
+    <section class="ss-stage" aria-label="Player">
+      <div class="ss-frame" id="ss-frame">
+        <img id="ss-img-a" class="ss-img on" alt="" referrerpolicy="no-referrer" decoding="async">
+        <img id="ss-img-b" class="ss-img" alt="" referrerpolicy="no-referrer" decoding="async">
+        <canvas id="ss-viz" aria-hidden="true"></canvas>
+        <div class="ss-veil"></div>
+        <button id="ss-start" class="ss-start" type="button">
+          <span class="ss-start-icon" aria-hidden="true">&#9654;</span>
+          <span>Tap to listen</span>
+          <small>Sound starts on tap. Headphones help.</small>
+        </button>
+        <div class="ss-now" id="ss-now" aria-live="polite" hidden>
+          <p class="meta" id="ss-meta"></p>
+          <p class="ss-kind" id="ss-kind"></p>
+        </div>
+      </div>
+
+      <div class="ss-controls" role="group" aria-label="Playback controls">
+        <button id="ss-play" type="button" class="btn" disabled aria-label="Play or pause">Play</button>
+        <button id="ss-skip" type="button" class="btn ghost" disabled>Next photo</button>
+        <label class="ss-vol">Volume
+          <input id="ss-volume" type="range" min="0" max="1" step="0.01" value="0.8" aria-label="Volume">
+        </label>
+        <label class="ss-toggle"><input id="ss-mars" type="checkbox" checked> Mars air</label>
+        <label class="ss-toggle"><input id="ss-real" type="checkbox"> Real Mars audio</label>
+        <label class="ss-select">Rover
+          <select id="ss-rover" aria-label="Rover">
+            <option value="">Both rovers</option>
+            <option value="perseverance">Perseverance</option>
+            <option value="curiosity">Curiosity</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="ss-grid">
+        <div>
+          <h2 class="spec-title">This photo</h2>
+          <p id="ss-desc" class="ss-desc muted">Choose a photo or tap to listen.</p>
+          <p id="ss-prov" class="fine"></p>
+          <p id="ss-link" class="links"></p>
+        </div>
+        <div>
+          <h2 class="spec-title">What you are hearing</h2>
+          <ul id="ss-layers" class="ss-layers" aria-live="off"><li class="muted">Nothing playing.</li></ul>
+          <p id="ss-wind" class="fine"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="ss-queue" aria-labelledby="ss-q-h">
+      <h2 id="ss-q-h" class="spec-title">Today&rsquo;s photos</h2>
+      <p class="muted ss-q-note" id="ss-q-note">Loading photos&hellip;</p>
+      <ol id="ss-list" class="ss-list"></ol>
+    </section>
+
+    <section class="ss-explain prose-lite" id="how" aria-labelledby="how-h">
+      <h2 id="how-h" class="spec-title">How this works</h2>
+      <p><strong>The sound is generated from the image. It is not a recording of Mars</strong>, with one exception: an optional layer of real NASA microphone clips, always labelled <em>REAL</em> on screen. Everything else is labelled <em>GENERATED</em>.</p>
+      <ol>
+        <li><strong>Measure the picture.</strong> A script measures each photo once: brightness, contrast, colour warmth, edge density (how rough and detailed it is), where the horizon is, how much is sky, and a left-to-right brightness profile. These live in <code>data/soundscape/features.json</code>.</li>
+        <li><strong>Read the description.</strong> The words in Grok&rsquo;s existing description and tags (rock, sand, dust, sky, rover hardware, close-up&hellip;) set how loud each layer is. No new model calls are made.</li>
+        <li><strong>Add the weather.</strong> Wind gusts are scaled by that sol&rsquo;s wind speed (see below).</li>
+        <li><strong>Play it.</strong> Your browser&rsquo;s Web Audio engine builds the layers: a low drone for rock, hiss for dust and sand, gusting wind, crackle whose density follows the picture&rsquo;s edges, a soft pad for sky, ticks and whirs for rover hardware, and a short melody where the notes follow the picture&rsquo;s light and dark from left to right. The same photo always sounds the same: every random choice is seeded by the image ID.</li>
+      </ol>
+      <h3>About the wind</h3>
+      <p>No public feed gives a measured wind speed for these sols: Curiosity&rsquo;s REMS feed reports wind as unavailable, the Perseverance MEDA outreach feed stopped in 2024, and NASA&rsquo;s archive release of MEDA data ends at sol 1859. So the wind is an <strong>estimate</strong>: a typical site value, scaled by season (windier in the dust season), and for Curiosity by the real daily temperature swing from REMS. It sets how gusty the sound is; it is not a measurement. If a measured value is ever published in the feed, it is used instead and labelled as measured.</p>
+      <h3>Why it sounds muffled: Mars air</h3>
+      <p>Mars&rsquo;s atmosphere is mostly carbon dioxide at about 1% of Earth&rsquo;s sea-level pressure. Perseverance&rsquo;s microphone showed that sound there travels slower than on Earth (about 240 m/s for low pitches, against 343 m/s) and that high pitches fade out quickly, so Mars is quiet and dull-sounding. The <em>Mars air</em> switch applies a thin-atmosphere low-pass filter to the generated sound to mimic that. Switch it off to hear the same sound with Earth air. The speed difference is not modelled; it would only matter for echoes and distance. The real NASA clips skip this filter, because they were already recorded through Mars air.</p>
+      <h3>Real Mars audio</h3>
+      <p>Switch on <em>Real Mars audio</em> to blend in a NASA clip from Perseverance&rsquo;s SuperCam microphone, chosen to match the photo (wind for skies, laser zaps for SuperCam images, a dust devil for dusty scenes). These clips were recorded in 2021, not on the day of the photo. They are re-encoded smaller; otherwise unaltered.</p>
+      <ul id="ss-credits" class="ss-credits"></ul>
+      <p class="fine">Audio: NASA/JPL-Caltech and partners, public NASA media (<a href="https://www.jpl.nasa.gov/jpl-image-use-policy" rel="noopener">JPL media use policy</a>). This site is not affiliated with or endorsed by NASA. Code: <a href="https://github.com/davidadamshirley/mars-diary" rel="noopener">github.com/davidadamshirley/mars-diary</a> (<code>assets/soundscape-engine.js</code>).</p>
+    </section>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <noscript><p class="banner" style="position:static">Mars Soundscape needs JavaScript and Web Audio.</p></noscript>
+  <script src="assets/common.js"></script>
+  <script src="assets/soundscape-engine.js"></script>
+  <script src="assets/soundscape-ui.js"></script>
+  <script src="assets/soundscape.js"></script>
+</body>
+</html>

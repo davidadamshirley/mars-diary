@@ -1,0 +1,76 @@
+/* Mars Soundscape: /soundscape.html and the Listen panel on image pages. Builds on style.css tokens. */
+.ss-main { max-width: var(--max); margin: 0 auto; padding: 6.5rem var(--pad) 5rem; }
+.ss-hero { max-width: 46rem; margin-bottom: 2.4rem; }
+.ss-hero h1 { font-size: clamp(2.4rem, 7vw, 4.6rem); letter-spacing: .24em; margin: .4rem 0 1.2rem; }
+.ss-lede { color: #dcdcdc; font-size: 1.12rem; margin: 0; }
+.eyebrow { font: 400 .72rem var(--body); letter-spacing: .3em; color: var(--muted); margin: 0; }
+
+.ss-frame { position: relative; aspect-ratio: 16 / 9; background: #0b0b0b; overflow: hidden; border: 1px solid var(--line); }
+.ss-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; opacity: 0; transition: opacity 4s ease; filter: saturate(.95); }
+.ss-img.on { opacity: .9; }
+.ss-frame canvas { position: absolute; left: 0; right: 0; bottom: 0; width: 100%; height: 38%; z-index: 2; pointer-events: none; }
+.ss-veil { position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,0) 35%, rgba(0,0,0,0) 55%, rgba(0,0,0,.8)); }
+.ss-now { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; padding: 1rem 1.3rem; pointer-events: none; }
+.ss-now .meta { margin: 0; font: 400 .72rem var(--body); letter-spacing: .2em; color: #fff; text-shadow: 0 1px 8px #000; }
+.ss-kind { margin: .25rem 0 0; font: 400 .62rem var(--body); letter-spacing: .22em; text-transform: uppercase; color: #ccc; text-shadow: 0 1px 8px #000; }
+.ss-start { position: absolute; inset: 0; z-index: 4; width: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .8rem;
+  background: rgba(0,0,0,.45); border: 0; color: #fff; cursor: pointer; }
+.ss-start:hover { background: rgba(0,0,0,.3); color: #fff; }
+.ss-start-icon { display: grid; place-items: center; width: 4.6rem; height: 4.6rem; border: 1px solid var(--line-strong); border-radius: 50%; font-size: 1.3rem; padding-left: .25rem; }
+.ss-start small { font-size: .7rem; letter-spacing: .12em; color: #bbb; text-transform: none; }
+.ss-start[hidden] { display: none; }
+
+.ss-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.6rem; padding: 1.2rem 0; border-bottom: 1px solid var(--line); }
+.ss-controls .btn { padding: .7rem 1.5rem; min-height: 44px; }
+.ss-controls .btn:disabled { opacity: .4; cursor: default; }
+.ss-controls label { font: 400 .68rem var(--body); letter-spacing: .2em; display: inline-flex; align-items: center; gap: .6rem; color: #ddd; min-height: 44px; }
+.ss-vol input { width: 8rem; accent-color: #fff; }
+.ss-toggle input { width: 1.1rem; height: 1.1rem; accent-color: #fff; }
+.ss-select select { background: #000; color: #fff; border: 1px solid var(--line-strong); padding: .55rem .6rem; font: 400 .8rem var(--body); letter-spacing: .08em; text-transform: none; min-height: 44px; }
+
+.ss-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2.4rem; padding: 2rem 0; }
+.ss-desc { font-size: 1.05rem; color: #eee; margin: .6rem 0 .5rem; }
+.ss-desc.muted { color: var(--muted); }
+.ss-layers { list-style: none; margin: .8rem 0; padding: 0; display: grid; gap: .55rem; }
+.ss-layers li { display: grid; grid-template-columns: 10.5rem 1fr auto; gap: .8rem; align-items: center; font-size: .9rem; }
+.ss-layers .nm { font: 400 .68rem var(--body); letter-spacing: .18em; text-transform: uppercase; }
+.ss-layers .bar { height: 2px; background: rgba(255,255,255,.15); position: relative; }
+.ss-layers .bar i { position: absolute; left: 0; top: 0; bottom: 0; background: #fff; }
+.ss-layers .tag { font: 400 .55rem var(--body); letter-spacing: .2em; border: 1px solid var(--line); padding: .15rem .45rem; color: #ccc; }
+.ss-layers .tag.real { border-color: #fff; color: #000; background: #fff; }
+.ss-layers .why { grid-column: 1 / -1; color: var(--muted); font-size: .78rem; margin-top: -.35rem; }
+.fine { font-size: .78rem; color: var(--muted); }
+
+.ss-queue { padding: 1rem 0 2rem; border-top: 1px solid var(--line); }
+.ss-q-note { margin: .6rem 0 1.2rem; font-size: .9rem; }
+.ss-list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(124px, 1fr)); gap: .6rem; }
+.ss-list button { position: relative; display: block; width: 100%; padding: 0; border: 1px solid var(--line); background: #0b0b0b; aspect-ratio: 4 / 3; overflow: hidden; }
+.ss-list button:hover { border-color: #fff; background: #0b0b0b; }
+.ss-list button img { width: 100%; height: 100%; object-fit: cover; opacity: .75; }
+.ss-list button[aria-current="true"] { border-color: #fff; }
+.ss-list button[aria-current="true"] img { opacity: 1; }
+.ss-list .lab { position: absolute; left: 0; right: 0; bottom: 0; padding: .2rem .4rem; font: 400 .55rem var(--body); letter-spacing: .14em; text-align: left; color: #fff; background: linear-gradient(transparent, rgba(0,0,0,.85)); text-transform: uppercase; }
+
+.ss-explain { max-width: 46rem; padding-top: 1rem; border-top: 1px solid var(--line); }
+.ss-explain p, .ss-explain li { color: #dcdcdc; }
+.ss-explain h3 { font: 400 .78rem var(--body); letter-spacing: .26em; margin: 2rem 0 .6rem; }
+.ss-explain code { font-size: .85em; background: rgba(255,255,255,.08); padding: .05rem .35rem; }
+.ss-credits { padding-left: 1.1rem; font-size: .88rem; }
+.ss-credits a { color: #fff; }
+
+/* Listen panel on image pages */
+.listen-box { border: 1px solid var(--line); padding: 1.1rem 1.3rem; margin: 0 0 2rem; max-width: 36rem; }
+.listen-box[hidden] { display: none; }
+.listen-box canvas { display: block; width: 100%; height: 64px; margin: .8rem 0 .4rem; }
+.listen-box .ss-layers li { grid-template-columns: 8.5rem 1fr auto; }
+.listen-box strong { font: 400 .72rem var(--body); letter-spacing: .2em; text-transform: uppercase; }
+.listen-btn { min-height: 44px; }
+
+@media (max-width: 760px) {
+  .ss-main { padding-top: 5.5rem; }
+  .ss-frame { aspect-ratio: 4 / 3; }
+  .ss-grid { grid-template-columns: 1fr; gap: 1.4rem; }
+  .ss-layers li { grid-template-columns: 7.5rem 1fr auto; }
+  .ss-vol input { width: 6rem; }
+}
+@media (prefers-reduced-motion: reduce) { .ss-img { transition: none; } }

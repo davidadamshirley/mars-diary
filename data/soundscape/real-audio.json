@@ -1,0 +1,37 @@
+{
+  "note": "Real recordings made on Mars by Perseverance's microphones, published by NASA. Re-encoded to mono 32 kHz 64 kbps MP3 for the web; otherwise unaltered. These are not from today's sols: they were recorded in 2021 and 2021-09.",
+  "clips": {
+    "wind": {
+      "file": "assets/audio/nasa-supercam-wind-sol4.mp3",
+      "title": "Wind on Mars, SuperCam microphone",
+      "recorded": "2021-02-22 (sol 4)", "duration": 40,
+      "credit": "NASA/JPL-Caltech/LANL/CNES/CNRS/ISAE-Supaero",
+      "source": "https://science.nasa.gov/resource/perseverance-rovers-supercam-records-wind-on-mars/",
+      "gain": 0.9
+    },
+    "laser": {
+      "file": "assets/audio/nasa-supercam-laser-sol12.mp3",
+      "title": "SuperCam laser zaps on a rock (30 impacts)",
+      "recorded": "2021-03-02 (sol 12)", "duration": 11,
+      "credit": "NASA/JPL-Caltech/LANL/CNES/CNRS/ISAE-Supaero",
+      "source": "https://science.nasa.gov/resource/first-acoustic-recording-of-laser-shots-on-mars/",
+      "gain": 0.9
+    },
+    "dustdevil": {
+      "file": "assets/audio/nasa-dust-devil.mp3",
+      "title": "A dust devil passes over the rover",
+      "recorded": "2021-09-27 (sol 215)", "duration": 27,
+      "credit": "NASA/JPL-Caltech/LANL/CNES/CNRS/INTA-CSIC/Space Science Institute/ISAE-Supaero",
+      "source": "https://science.nasa.gov/resource/nasas-perseverance-records-a-martian-dust-devil/",
+      "gain": 0.8
+    },
+    "firstsounds": {
+      "file": "assets/audio/nasa-first-sounds.mp3",
+      "title": "First sounds from Mars (rover noise filtered)",
+      "recorded": "2021-02-20 (sol 2)", "duration": 18,
+      "credit": "NASA/JPL-Caltech",
+      "source": "https://science.nasa.gov/resource/nasas-perseverance-rover-microphone-captures-sounds-from-mars/",
+      "gain": 1.0
+    }
+  }
+}

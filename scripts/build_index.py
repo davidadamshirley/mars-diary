@@ -194,7 +194,7 @@ def build_sitemap(images: list, site: dict, now: str) -> str:
     base = site["base_url"]
     day = now[:10]
     urls = [(base, day), (base + "about.html", day), (base + "map.html", day), (base + "missions.html", day), (base + "timelapse.html", day),
-            (base + "detective.html", day), (base + "window.html", day)]
+            (base + "detective.html", day), (base + "window.html", day), (base + "soundscape.html", day)]
     for iid, d in images[:SITEMAP_MAX_IMAGES]:
         urls.append((f"{base}image.html?id={quote(iid, safe='')}", d or day))
     out = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
@@ -214,6 +214,7 @@ PAGES = {"index.html": ("Mars Diary: plain-English search of Mars rover images",
          "timelapse.html": ("Timelapse: rover's-eye drives | Mars Diary", "timelapse.html"),
          "detective.html": ("Citizen Mars Detective: Grok's oddest Mars photos | Mars Diary", "detective.html"),
          "window.html": ("Live Mars Window: what is outside the rover right now | Mars Diary", "window.html"),
+         "soundscape.html": ("Mars Soundscape | Mars Diary", "soundscape.html"),
          "image.html": ("Mars rover image | Mars Diary", "image.html")}
 
 
