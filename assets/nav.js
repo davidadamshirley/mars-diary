@@ -1,10 +1,10 @@
-/* Shared site navigation toggle (hamburger at <=980px). Works with the markup written by scripts/sync_nav.py. */
+/* Shared site navigation toggle (hamburger at <=1100px). Works with the markup written by scripts/sync_nav.py. */
 (function () {
   'use strict';
   document.documentElement.classList.add('js');
   var btn = document.querySelector('.nav-toggle'), nav = document.getElementById('site-nav');
   if (!btn || !nav) return;
-  var host = btn.parentNode, mq = window.matchMedia('(max-width: 980px)');
+  var host = btn.parentNode, mq = window.matchMedia('(max-width: 1100px)');
   function set(open) {
     host.classList.toggle('nav-open', open);
     btn.setAttribute('aria-expanded', open ? 'true' : 'false');
