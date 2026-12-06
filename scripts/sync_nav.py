@@ -55,6 +55,7 @@ BADGE_CATEGORY = {
     "window.html": "explore",
     "missions.html": "missions",
     "detective.html": "community",
+    "rocks.html": "community",
     "soundscape.html": "listen",
     "plan/index.html": "plan",
     "science/index.html": "science",
