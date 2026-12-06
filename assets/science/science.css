@@ -1,0 +1,110 @@
+/* Mars Diary science pages (science/*.html). Mobile first; builds on assets/style.css. */
+.sci { --accent: #f0864a; --accent-2: #9fd3ff; --card: #0b0b0b; --ok: #b8e0b0; --warn: #ffcf8a; }
+.sci main { padding-top: 5.5rem; max-width: 1100px; }
+.sci .site-header { background: rgba(0,0,0,.94); border-bottom: 1px solid var(--line); }
+
+/* Header nav: never widens the page. On phones it scrolls sideways inside its own strip. */
+.sci .site-header { gap: 1rem; }
+.sci .site-header nav { min-width: 0; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+  mask-image: linear-gradient(90deg, #000 85%, transparent); -webkit-mask-image: linear-gradient(90deg, #000 85%, transparent); }
+.sci .site-header nav::-webkit-scrollbar { display: none; }
+.sci .site-header nav a { white-space: nowrap; min-height: 44px; display: inline-flex; align-items: center; padding: 0 .1rem; }
+.sci .brand { flex: none; min-height: 44px; }
+@media (max-width: 540px) { .sci .brand span { display: none; } }
+@media (min-width: 1000px) { .sci .site-header nav { mask-image: none; -webkit-mask-image: none; } }
+
+.sci .crumb { font: 400 .72rem var(--body); letter-spacing: .22em; text-transform: uppercase; color: var(--muted); margin: 0 0 1rem; }
+.sci .crumb a { display: inline-flex; min-height: 44px; align-items: center; }
+.sci h1 { font-size: clamp(2rem, 9vw, 4rem); letter-spacing: .16em; margin: 0 0 1rem; }
+.sci h2 { font-size: clamp(1.25rem, 5vw, 1.9rem); letter-spacing: .18em; margin: 0 0 1rem; }
+.sci h3 { font-size: 1rem; letter-spacing: .18em; margin: 0 0 .6rem; }
+.sci .lede { max-width: 66ch; color: #dcdcdc; margin: 0 0 1.5rem; font-size: 1.05rem; }
+.sci section { margin: 2.75rem 0; }
+.sci p { max-width: 70ch; overflow-wrap: anywhere; }
+.sci .note { color: #cfcfcf; font-size: .95rem; }
+.sci .small { font-size: .85rem; color: var(--muted); }
+
+.sci .cards { display: grid; grid-template-columns: 1fr; gap: 12px; }
+@media (min-width: 640px) { .sci .cards.two { grid-template-columns: 1fr 1fr; } .sci .cards.three { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 960px) { .sci .cards.three { grid-template-columns: repeat(3, 1fr); } }
+.sci .card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 1.1rem 1.1rem 1.2rem; min-width: 0; }
+.sci .card.accent { border-color: rgba(240,134,74,.55); }
+.sci a.card { display: block; text-decoration: none; transition: border-color .2s, transform .2s; }
+.sci a.card:hover { border-color: #fff; transform: translateY(-2px); }
+.sci a.card p { margin: .4rem 0 0; color: #cfcfcf; }
+
+.sci .big { font: 300 clamp(2.2rem, 12vw, 4.4rem)/1 var(--head); letter-spacing: .06em; font-variant-numeric: tabular-nums; margin: .2rem 0 .4rem; }
+.sci .mid { font: 300 clamp(1.6rem, 7vw, 2.4rem)/1.1 var(--head); letter-spacing: .05em; font-variant-numeric: tabular-nums; }
+.sci .kv { display: grid; grid-template-columns: minmax(6.5rem, 1fr) auto; gap: .45rem 1rem; margin: .8rem 0 0; font-size: .95rem; }
+.sci .kv dt { font: 400 .7rem var(--body); letter-spacing: .16em; color: var(--muted); align-self: center; }
+.sci .kv dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
+
+/* Provenance badges */
+.sci .tag { display: inline-block; font: 500 .62rem var(--body); letter-spacing: .16em; text-transform: uppercase; border: 1px solid var(--line-strong);
+  border-radius: 999px; padding: .2rem .55rem; margin: 0 .35rem .35rem 0; vertical-align: middle; white-space: nowrap; }
+.sci .tag.measured { border-color: var(--ok); color: var(--ok); }
+.sci .tag.computed { border-color: var(--accent-2); color: var(--accent-2); }
+.sci .tag.ephemeris { border-color: #d7b6ff; color: #d7b6ff; }
+.sci .tag.archive, .sci .tag.stale { border-color: var(--warn); color: var(--warn); }
+.sci .tag.static { border-color: #bbb; color: #ddd; }
+
+.sci .callout { border-left: 2px solid var(--warn); padding: .8rem 1rem; background: rgba(255,207,138,.06); border-radius: 0 8px 8px 0; margin: 1rem 0; }
+.sci .callout p { margin: .3rem 0; }
+
+/* Tabs / toggles: 44px tap targets */
+.sci .seg { display: inline-flex; border: 1px solid var(--line-strong); border-radius: 999px; overflow: hidden; margin: 0 0 1rem; }
+.sci .seg button { border: 0; border-radius: 0; min-height: 44px; min-width: 44px; padding: 0 1rem; font-size: .7rem; }
+.sci .seg button[aria-pressed="true"] { background: #fff; color: #000; }
+.sci .btn, .sci button { min-height: 44px; }
+.sci .links { list-style: none; padding: 0; margin: .4rem 0 0; }
+.sci .links li { margin: 0; }
+.sci .links a { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Tables: scroll inside their own box, never the page */
+.sci .table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: 8px; }
+.sci table { border-collapse: collapse; width: 100%; font-size: .9rem; font-variant-numeric: tabular-nums; }
+.sci th, .sci td { padding: .6rem .7rem; text-align: right; border-bottom: 1px solid var(--line); white-space: nowrap; }
+.sci th:first-child, .sci td:first-child { text-align: left; }
+.sci th { font: 400 .66rem var(--body); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.sci tr:last-child td { border-bottom: 0; }
+
+/* Charts */
+.sci .chart { position: relative; width: 100%; touch-action: pan-y; }
+.sci .chart svg { display: block; width: 100%; height: auto; overflow: visible; }
+.sci .chart .axis text { fill: #9a9a9a; font: 400 11px var(--body); }
+.sci .chart .grid line { stroke: rgba(255,255,255,.09); }
+.sci .chart .readout { min-height: 2.6em; font-size: .85rem; color: #e6e6e6; font-variant-numeric: tabular-nums; margin: .4rem 0 0; }
+.sci .legend { display: flex; flex-wrap: wrap; gap: .4rem 1.2rem; font-size: .8rem; color: #ddd; margin: 0 0 .5rem; padding: 0; list-style: none; }
+.sci .legend i { display: inline-block; width: 18px; height: 0; border-top: 2px solid; vertical-align: middle; margin-right: .45rem; }
+.sci .legend i.dash { border-top-style: dashed; }
+
+/* Sources */
+.sci .sources { border-top: 1px solid var(--line); padding-top: 1.5rem; }
+.sci .sources ol, .sci .sources ul { padding-left: 1.2rem; font-size: .9rem; color: #d0d0d0; }
+.sci .sources li { margin: .5rem 0; overflow-wrap: anywhere; }
+
+.sci blockquote { margin: .8rem 0; padding: .2rem 0 .2rem 1rem; border-left: 1px solid var(--line-strong); color: #dcdcdc; font-size: .95rem; }
+.sci .pending { color: var(--muted); }
+.sci .err { color: var(--warn); }
+
+/* Bayer mosaic illustration */
+.sci .bayer { display: grid; grid-template-columns: repeat(8, 1fr); gap: 2px; width: min(100%, 240px); aspect-ratio: 1; margin: .6rem 0; }
+.sci .bayer span { border-radius: 2px; }
+.sci .bayer .r { background: #c8352d; } .sci .bayer .g { background: #3aa655; } .sci .bayer .b { background: #3863d6; }
+
+/* Live tick dot */
+.sci .live { display: inline-block; width: 8px; height: 8px; border-radius: 50%; background: var(--ok); margin-right: .5rem; vertical-align: middle; animation: sci-pulse 2s ease-in-out infinite; }
+@keyframes sci-pulse { 50% { opacity: .35; } }
+@media (prefers-reduced-motion: reduce) {
+  .sci .live { animation: none; }
+  .sci a.card, .sci a.card:hover { transition: none; transform: none; }
+}
+
+.sci .site-footer { margin-top: 3rem; }
+@media (max-width: 540px) {
+  .sci main { padding-top: 5rem; }
+  .sci .card { padding: 1rem; }
+  .sci th, .sci td { padding: .55rem .5rem; }
+  .sci td:first-child { white-space: normal; min-width: 8.5rem; }
+  .sci .kv dt { letter-spacing: .1em; }
+}

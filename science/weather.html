@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rover weather | Mars Diary</title>
+  <meta name="description" content="Curiosity's latest published REMS temperatures and pressure from Gale crater, dated, and the status of Perseverance's public MEDA weather feed.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://marsdiary.app/science/weather.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mars Diary">
+  <meta property="og:title" content="Rover weather | Mars Diary">
+  <meta property="og:description" content="Curiosity's latest published REMS temperatures and pressure from Gale crater, dated, and the status of Perseverance's public MEDA weather feed.">
+  <meta property="og:url" content="https://marsdiary.app/science/weather.html">
+  <meta property="og:image" content="https://marsdiary.app/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" type="application/rss+xml" title="Mars Diary" href="../feed.xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500&family=Barlow+Condensed:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/science/science.css">
+  <script>document.documentElement.className="js"</script>
+</head>
+<body class="sci">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header solid">
+    <a class="brand" href="../index.html" aria-label="Mars Diary home">
+      <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#fff" stroke-width="1.2"/><path d="M5 20c6-3 10 2 22-3" fill="none" stroke="#fff" stroke-width="1.2"/></svg>
+      <span>Mars Diary</span>
+    </a>
+    <nav aria-label="Main"><a href="../index.html">Diary</a><a href="../map.html">Map</a><a href="../timelapse.html">Timelapse</a><a href="../missions.html">Missions</a><a href="../detective.html">Detective</a><a href="../window.html">Window</a><a href="../soundscape.html">Listen</a><a href="../rovers.html">Rovers</a><a href="index.html" aria-current="page">Science</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <p class="crumb"><a href="index.html">Science</a> / Rover weather</p>
+    <h1>Rover weather</h1>
+    <p class="lede">Weather readings published by NASA for the two rovers, shown with the sol and Earth date they were taken. These feeds run behind the rovers, sometimes by months.</p>
+    <section aria-labelledby="cur-h">
+      <h2 id="cur-h">Curiosity · Gale crater</h2>
+      <p class="small">REMS, the Rover Environmental Monitoring Station, built by Spain's Centro de Astrobiología (CSIC-INTA).</p>
+      <div class="callout"><p id="w-asof" class="pending">Loading NASA's Curiosity weather feed…</p><p id="w-lag" class="small"></p></div>
+      <div class="cards two">
+        <article class="card accent">
+          <h3>Air temperature</h3>
+          <dl class="kv"><dt>High</dt><dd id="w-max">…</dd><dt>Low</dt><dd id="w-min">…</dd></dl>
+          <h3 style="margin-top:1.2rem">Ground temperature</h3>
+          <dl class="kv"><dt>High</dt><dd id="w-gmax">…</dd><dt>Low</dt><dd id="w-gmin">…</dd></dl>
+          <p><span class="tag measured">Measured</span><span class="tag stale">Delayed</span></p>
+        </article>
+        <article class="card">
+          <h3>Sky and air</h3>
+          <dl class="kv">
+            <dt>Air pressure</dt><dd id="w-p">…</dd>
+            <dt>UV level</dt><dd id="w-uv">…</dd>
+            <dt>Sunrise / sunset</dt><dd id="w-sun">…</dd>
+            <dt>Ls of reading</dt><dd id="w-ls">…</dd>
+          </dl>
+          <p class="small">Earth's sea-level pressure is about 101,325 Pa; Gale's is under 1% of that.</p>
+          <p><span class="tag measured">Measured</span><span class="tag stale">Delayed</span></p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h3>Last seven published sols</h3>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">Sol</th><th scope="col">Earth date</th><th scope="col">High</th><th scope="col">Low</th><th scope="col">Pressure</th></tr></thead>
+        <tbody id="w-week"></tbody>
+      </table></div>
+    </section>
+
+    <section>
+      <h3>Air temperature over the last Mars year of data</h3>
+      <p class="small">Daily high and low for the last 669 published sols (one Mars year). Tap or drag the chart to read values.</p>
+      <div id="w-chart-t"></div>
+      <p class="small">Plotted exactly as published, including a run of lows near −100 °C in early 2026 that stand out from neighbouring sols. No values are removed or adjusted.</p>
+    </section>
+
+    <section>
+      <h3>Air pressure, whole mission</h3>
+      <p class="small">The yearly swing is real: each winter, carbon dioxide freezes onto the polar caps and the whole atmosphere thins, then returns as the caps warm.</p>
+      <div id="w-chart-p"></div>
+      <p class="small" id="w-count"></p>
+    </section>
+
+    <section>
+      <h3>What this feed does not include</h3>
+      <ul class="note">
+        <li>No wind or humidity: those fields are empty in NASA's feed, so none are shown.</li>
+        <li>The feed's “atmospheric opacity” field says “Sunny” on almost every sol. It is a label, not a measurement of dust in the air, so it is left out. Measured dust opacity is covered on the <a href="seasons.html">dust and seasons page</a>.</li>
+        <li>REMS does not record all day every day, and readings are affected by the rover itself (shade, orientation, dust on the deck).</li>
+      </ul>
+      <p class="small">Feed disclaimer, quoted from the feed: <span id="w-disclaimer">Data are provided by Centro de Astrobiología (CAB) for outreach. Scientific REMS data are archived at the NASA Planetary Data System.</span></p>
+    </section>
+
+    <section aria-labelledby="per-h">
+      <h2 id="per-h">Perseverance · Jezero crater</h2>
+      <div class="callout">
+        <p><strong>No current public data.</strong> NASA's public daily weather feed for Perseverance's MEDA instrument stopped updating in April 2024. Its last entry is sol 1133 (27 April 2024).</p>
+        <p class="small">We do not show those old values as current weather, and we do not estimate the missing time. MEDA's calibrated science data are released in batches through the NASA Planetary Data System.</p>
+      </div>
+      <ul class="links">
+        <li><a href="https://science.nasa.gov/mission/mars-2020-perseverance/science-instruments/" rel="noopener">MEDA on NASA's Perseverance instruments page</a></li>
+        <li><a href="https://pds.nasa.gov/data/pds4/releases/atmos/mars2020_meda-20251204/readme.txt" rel="noopener">Latest MEDA data release at the Planetary Data System (December 2025)</a></li>
+      </ul>
+      <p><span class="tag archive">Archive only</span></p>
+    </section>
+
+    <section class="sources">
+      <h2>Sources and credit</h2>
+      <ol>
+        <li>NASA/JPL-Caltech and Centro de Astrobiología (CSIC-INTA): <a href="https://mars.nasa.gov/rss/api/?feed=weather&amp;category=msl&amp;feedtype=json" rel="noopener">Curiosity REMS weather feed</a> (the same feed NASA's own weather widget reads), outreach use.</li>
+        <li><a href="https://science.nasa.gov/mission/msl-curiosity/science-instruments/" rel="noopener">REMS on NASA's Curiosity instruments page</a>; science-grade REMS data at <a href="https://pds-atmospheres.nmsu.edu/data_and_services/atmospheres_data/MARS/curiosity/rems.html" rel="noopener">PDS Atmospheres</a>.</li>
+        <li>NASA/JPL-Caltech: <a href="https://mars.nasa.gov/rss/api/?feed=weather&amp;category=mars2020&amp;feedtype=json" rel="noopener">Perseverance MEDA weather feed</a> (last updated April 2024), checked 6 December 2026.</li>
+        <li>Today's Curiosity sol is computed with the <a href="clock.html">Mars clock</a>.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Mars Diary · Built by David Adam Shirley (<a href="https://x.com/xdas83" rel="noopener">@xdas83</a>) · <a href="https://github.com/davidadamshirley/mars-diary" rel="noopener">Open source (MIT)</a> · not affiliated with NASA</p>
+    <p class="fine">Data and images: NASA/JPL-Caltech and the instrument teams credited on each page. Values are labelled measured, computed, ephemeris or archive. <a href="index.html">Science</a> · <a href="../about.html">About</a> · <a href="../feed.xml">RSS</a></p>
+  </footer>
+  <script src="../assets/science/mars24.js"></script>
+  <script src="../assets/science/charts.js"></script>
+  <script src="../assets/science/weather.js"></script>
+</body>
+</html>

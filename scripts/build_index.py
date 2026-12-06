@@ -172,6 +172,7 @@ def build_sitemap(images: list, site: dict, now: str) -> str:
     day = now[:10]
     urls = [(base, day), (base + "about.html", day), (base + "map.html", day), (base + "globe.html", day), (base + "missions.html", day), (base + "timelapse.html", day),
             (base + "detective.html", day), (base + "window.html", day), (base + "soundscape.html", day), (base + "plan/trip.html", day), (base + "plan/base.html", day), (base + "rovers.html", day)]
+    urls += [(base + "science/" + p, day) for p in ("", "clock.html", "weather.html", "traverse.html", "cameras.html", "seasons.html")]
     for iid, d in images[:SITEMAP_MAX_IMAGES]:
         urls.append((f"{base}image.html?id={quote(iid, safe='')}", d or day))
     out = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

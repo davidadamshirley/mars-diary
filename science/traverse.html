@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Distance and climb | Mars Diary</title>
+  <meta name="description" content="How far Perseverance and Curiosity have driven and how much height they have gained, from NASA's MMGIS waypoint data.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://marsdiary.app/science/traverse.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mars Diary">
+  <meta property="og:title" content="Distance and climb | Mars Diary">
+  <meta property="og:description" content="How far Perseverance and Curiosity have driven and how much height they have gained, from NASA's MMGIS waypoint data.">
+  <meta property="og:url" content="https://marsdiary.app/science/traverse.html">
+  <meta property="og:image" content="https://marsdiary.app/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" type="application/rss+xml" title="Mars Diary" href="../feed.xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500&family=Barlow+Condensed:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/science/science.css">
+  <script>document.documentElement.className="js"</script>
+</head>
+<body class="sci">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header solid">
+    <a class="brand" href="../index.html" aria-label="Mars Diary home">
+      <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#fff" stroke-width="1.2"/><path d="M5 20c6-3 10 2 22-3" fill="none" stroke="#fff" stroke-width="1.2"/></svg>
+      <span>Mars Diary</span>
+    </a>
+    <nav aria-label="Main"><a href="../index.html">Diary</a><a href="../map.html">Map</a><a href="../timelapse.html">Timelapse</a><a href="../missions.html">Missions</a><a href="../detective.html">Detective</a><a href="../window.html">Window</a><a href="../soundscape.html">Listen</a><a href="../rovers.html">Rovers</a><a href="index.html" aria-current="page">Science</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <p class="crumb"><a href="index.html">Science</a> / Distance and climb</p>
+    <h1>Distance and climb</h1>
+    <p class="lede">How far each rover has driven and how high it has climbed, from the waypoint files behind NASA's “Where is the rover?” maps.</p>
+    <section class="cards two" aria-label="Totals">
+      <article class="card">
+        <h3>Perseverance</h3>
+        <p class="big" id="perseverance-km">…</p>
+        <p class="small"><span id="perseverance-mi"></span> · <span id="perseverance-asof" class="pending">Loading NASA's waypoint file…</span></p>
+        <dl class="kv">
+          <dt>Elevation now</dt><dd id="perseverance-elev">…</dd>
+          <dt>Height gained</dt><dd id="perseverance-climb">…</dd>
+          <dt>Lowest point</dt><dd id="perseverance-lo">…</dd>
+          <dt>Highest point</dt><dd id="perseverance-hi">…</dd>
+        </dl>
+        <p class="small" id="perseverance-pts"></p>
+        <p><span class="tag measured">Measured</span></p>
+      </article>
+      <article class="card">
+        <h3>Curiosity</h3>
+        <p class="big" id="curiosity-km">…</p>
+        <p class="small"><span id="curiosity-mi"></span> · <span id="curiosity-asof" class="pending">Loading NASA's waypoint file…</span></p>
+        <dl class="kv">
+          <dt>Elevation now</dt><dd id="curiosity-elev">…</dd>
+          <dt>Height gained</dt><dd id="curiosity-climb">…</dd>
+          <dt>Lowest point</dt><dd id="curiosity-lo">…</dd>
+          <dt>Highest point</dt><dd id="curiosity-hi">…</dd>
+        </dl>
+        <p class="small" id="curiosity-pts"></p>
+        <p><span class="tag measured">Measured</span></p>
+      </article>
+    </section>
+    <p class="small">Headline distances are NASA's own odometry totals from the latest waypoint. Elevations are metres above or below Mars's reference surface (the areoid, Mars's “sea level”).</p>
+
+    <section>
+      <h2>Distance driven</h2>
+      <p class="small">Running total of each drive's length in NASA's waypoint file, by mission sol. Tap or drag to read values.</p>
+      <div id="t-chart-d"></div>
+    </section>
+
+    <section>
+      <h2>Height gained</h2>
+      <p class="small">Elevation compared with each rover's first waypoint. Curiosity has been climbing Mount Sharp since 2014; Perseverance climbed out of Jezero crater onto its rim.</p>
+      <div id="t-chart-e"></div>
+    </section>
+
+    <section>
+      <h3>Notes on the data</h3>
+      <ul class="note">
+        <li>Waypoints are end-of-drive positions. They start a few sols after landing (Curiosity sol 3, Perseverance sol 13).</li>
+        <li>The distance chart adds up each drive's length. Its end point can differ slightly from NASA's headline total, because NASA revises odometry over time.</li>
+        <li>NASA's file uses −9999 for missing values; those points are skipped, not drawn as zero.</li>
+        <li>Positions use Mars coordinates (areocentric latitude and longitude), not Earth GPS coordinates.</li>
+      </ul>
+    </section>
+
+    <section class="sources">
+      <h2>Sources and credit</h2>
+      <ol>
+        <li>NASA/JPL-Caltech MMGIS waypoint files: <a href="https://mars.nasa.gov/mmgis-maps/M20/Layers/json/M20_waypoints.json" rel="noopener">Perseverance</a> and <a href="https://mars.nasa.gov/mmgis-maps/MSL/Layers/json/MSL_waypoints.json" rel="noopener">Curiosity</a>, loaded live.</li>
+        <li>NASA maps: <a href="https://science.nasa.gov/mission/mars-2020-perseverance/location-map/" rel="noopener">Where is Perseverance?</a> and <a href="https://science.nasa.gov/mission/msl-curiosity/location-map/" rel="noopener">Where is Curiosity?</a></li>
+        <li><a href="https://github.com/NASA-AMMOS/MMGIS" rel="noopener">MMGIS</a>, NASA-AMMOS's open-source mapping tool.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Mars Diary · Built by David Adam Shirley (<a href="https://x.com/xdas83" rel="noopener">@xdas83</a>) · <a href="https://github.com/davidadamshirley/mars-diary" rel="noopener">Open source (MIT)</a> · not affiliated with NASA</p>
+    <p class="fine">Data and images: NASA/JPL-Caltech and the instrument teams credited on each page. Values are labelled measured, computed, ephemeris or archive. <a href="index.html">Science</a> · <a href="../about.html">About</a> · <a href="../feed.xml">RSS</a></p>
+  </footer>
+  <script src="../assets/science/charts.js"></script>
+  <script src="../assets/science/traverse.js"></script>
+</body>
+</html>

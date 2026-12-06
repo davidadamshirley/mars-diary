@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dust and seasons | Mars Diary</title>
+  <meta name="description" content="Where Mars is in its year right now, the dusty season, perihelion, upcoming equinoxes and solstices, and NASA's list of global dust storms.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://marsdiary.app/science/seasons.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mars Diary">
+  <meta property="og:title" content="Dust and seasons | Mars Diary">
+  <meta property="og:description" content="Where Mars is in its year right now, the dusty season, perihelion, upcoming equinoxes and solstices, and NASA's list of global dust storms.">
+  <meta property="og:url" content="https://marsdiary.app/science/seasons.html">
+  <meta property="og:image" content="https://marsdiary.app/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" type="application/rss+xml" title="Mars Diary" href="../feed.xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500&family=Barlow+Condensed:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/science/science.css">
+  <script>document.documentElement.className="js"</script>
+</head>
+<body class="sci">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header solid">
+    <a class="brand" href="../index.html" aria-label="Mars Diary home">
+      <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#fff" stroke-width="1.2"/><path d="M5 20c6-3 10 2 22-3" fill="none" stroke="#fff" stroke-width="1.2"/></svg>
+      <span>Mars Diary</span>
+    </a>
+    <nav aria-label="Main"><a href="../index.html">Diary</a><a href="../map.html">Map</a><a href="../timelapse.html">Timelapse</a><a href="../missions.html">Missions</a><a href="../detective.html">Detective</a><a href="../window.html">Window</a><a href="../soundscape.html">Listen</a><a href="../rovers.html">Rovers</a><a href="index.html" aria-current="page">Science</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <p class="crumb"><a href="index.html">Science</a> / Dust and seasons</p>
+    <h1>Dust and seasons</h1>
+    <p class="lede">Mars's seasons are measured by solar longitude, Ls: the angle of Mars around the Sun from its northern spring equinox. Here is where Mars is now, and when dust storms are most likely.</p>
+    <section class="cards two" aria-label="Now">
+      <article class="card accent">
+        <h2>Now</h2>
+        <div id="s-wheel" style="max-width:320px;margin:0 auto"></div>
+        <p class="small">White dot: Mars now. Orange arc: dusty season, Ls 180–360°. Yellow ticks: perihelion and aphelion.</p>
+      </article>
+      <article class="card">
+        <h3>Season</h3>
+        <dl class="kv">
+          <dt>Solar longitude (Ls)</dt><dd id="s-ls">…</dd>
+          <dt>Year</dt><dd id="s-my">…</dd>
+          <dt>North (Jezero)</dt><dd id="s-north">…</dd>
+          <dt>South (Gale)</dt><dd id="s-south">…</dd>
+          <dt>Dusty season</dt><dd id="s-dusty">…</dd>
+          <dt>Perihelion</dt><dd id="s-peri">…</dd>
+        </dl>
+        <p><span class="tag computed">Computed</span></p>
+        <p class="small">Jezero (18.4°N) has northern seasons. Gale (4.6°S) sits just south of the equator, so its seasons follow the south.</p>
+      </article>
+    </section>
+
+    <section>
+      <h2>Coming up</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">Event</th><th scope="col">Earth date (UTC)</th><th scope="col">When</th><th scope="col">Note</th></tr></thead>
+        <tbody id="s-next"></tbody>
+      </table></div>
+      <p><span class="tag computed">Computed</span> <span class="small">Mars24 solar longitude; dates to within a few minutes.</span></p>
+    </section>
+
+    <section>
+      <h2>Seasons are uneven</h2>
+      <p class="note">Mars's orbit is more oval than Earth's, so it moves faster near the Sun. Northern spring is the longest season and northern autumn the shortest.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">Season</th><th scope="col">Starts</th><th scope="col">Length</th><th scope="col">Earth days</th></tr></thead>
+        <tbody id="s-len"></tbody>
+      </table></div>
+      <p class="small" id="s-len-note"></p>
+    </section>
+
+    <section>
+      <h2>The dusty season</h2>
+      <p>The dusty season is southern spring and summer, Ls 180–360°. Regional storms are common then, and the planet-encircling storms on record were seen in this season. It includes perihelion, near Ls 251°, when Mars is closest to the Sun. NASA:</p>
+      <blockquote>“Martian dust storms are common, especially during southern hemisphere spring and summer. They tend to last a couple of days and can cover regions of the planet the size of the United States. But planet-encircling ones are unpredictable, sometimes lingering for months.”</blockquote>
+      <p class="note">A dusty season does not mean a global storm. Many Mars years have none.</p>
+      <p><span class="tag static">Reference</span></p>
+    </section>
+
+    <section>
+      <h2>Global dust storms on record</h2>
+      <div class="table-wrap"><table>
+        <thead><tr><th scope="col">Year</th><th scope="col">Note</th></tr></thead>
+        <tbody>
+          <tr><td>1971</td><td>Mariner 9 arrived to find the planet covered in dust</td></tr>
+          <tr><td>1977</td><td>Two global storms</td></tr>
+          <tr><td>1982</td><td></td></tr>
+          <tr><td>1994</td><td></td></tr>
+          <tr><td>2001</td><td></td></tr>
+          <tr><td>2007</td><td></td></tr>
+          <tr><td>2018</td><td>Ended the Opportunity rover's mission; nuclear-powered Curiosity kept measuring in Gale</td></tr>
+        </tbody>
+      </table></div>
+      <p class="small">NASA's list, published 2 May 2019. NASA has not announced a planet-wide storm since 2018 (checked 6 December 2026).</p>
+      <p><span class="tag static">Reference</span></p>
+    </section>
+
+    <section>
+      <h2>Measuring dust</h2>
+      <p class="note">Scientists measure dust as optical depth (tau): how much sunlight the air blocks. Curiosity's Mastcam measures it by photographing the Sun. Those measurements are published as an archive, not a live feed: the current public dataset runs to about sol 3953 (2023). It shows peaks in southern spring and summer and lower, steadier values in autumn and winter.</p>
+      <p class="note">There is no public daily dust measurement for Perseverance. The “Sunny” label in Curiosity's weather feed is not a dust measurement.</p>
+      <ul class="links">
+        <li><a href="https://pds-atmospheres.nmsu.edu/data_and_services/atmospheres_data/MARS/curiosity/atmospheric_opacity.html" rel="noopener">Curiosity optical depth at NASA PDS Atmospheres</a></li>
+        <li><a href="https://doi.org/10.17189/fjh0-2978" rel="noopener">Lemmon et al. (2024), MSL optical depth record, doi:10.17189/fjh0-2978</a></li>
+      </ul>
+      <p><span class="tag archive">Archive</span></p>
+    </section>
+
+    <section class="sources">
+      <h2>Sources</h2>
+      <ol>
+        <li>NASA GISS <a href="https://www.giss.nasa.gov/tools/mars24/help/notes.html" rel="noopener">Mars24 technical notes</a>: seasons by Ls, and perihelion at Ls 251.000° + 0.0064891° × (year − 2000).</li>
+        <li>NASA GISS <a href="https://www.giss.nasa.gov/tools/mars24/help/algorithm.html" rel="noopener">Mars24 algorithm</a>, used for every date on this page.</li>
+        <li>NASA (2 May 2019), <a href="https://www.nasa.gov/missions/martian-dust-could-help-explain-water-loss-plus-other-learnings-from-global-storm/" rel="noopener">Martian dust could help explain water loss, plus other learnings from global storm</a>.</li>
+        <li>JPL DESCANSO, <a href="https://descanso.jpl.nasa.gov/propagation/mars/MarsPub_sec5.pdf" rel="noopener">Mars propagation handbook, section 5</a> (dust season and perihelion).</li>
+        <li>Lemmon, M. T. et al., Curiosity optical depth, <a href="https://doi.org/10.17189/fjh0-2978" rel="noopener">NASA PDS</a>; <a href="https://data.mendeley.com/datasets/tbh3pg39xc/3" rel="noopener">Mendeley Data</a> (CC BY 4.0).</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Mars Diary · Built by David Adam Shirley (<a href="https://x.com/xdas83" rel="noopener">@xdas83</a>) · <a href="https://github.com/davidadamshirley/mars-diary" rel="noopener">Open source (MIT)</a> · not affiliated with NASA</p>
+    <p class="fine">Data and images: NASA/JPL-Caltech and the instrument teams credited on each page. Values are labelled measured, computed, ephemeris or archive. <a href="index.html">Science</a> · <a href="../about.html">About</a> · <a href="../feed.xml">RSS</a></p>
+  </footer>
+  <script src="../assets/science/mars24.js"></script>
+  <script src="../assets/science/seasons.js"></script>
+</body>
+</html>

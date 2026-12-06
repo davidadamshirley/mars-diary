@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mars science | Mars Diary</title>
+  <meta name="description" content="Mars clock, rover weather, distance and climb, camera guide and the dust and seasons calendar, built on public NASA and JPL data.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://marsdiary.app/science/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mars Diary">
+  <meta property="og:title" content="Mars science | Mars Diary">
+  <meta property="og:description" content="Mars clock, rover weather, distance and climb, camera guide and the dust and seasons calendar, built on public NASA and JPL data.">
+  <meta property="og:url" content="https://marsdiary.app/science/">
+  <meta property="og:image" content="https://marsdiary.app/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" type="application/rss+xml" title="Mars Diary" href="../feed.xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500&family=Barlow+Condensed:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/science/science.css">
+  <script>document.documentElement.className="js"</script>
+</head>
+<body class="sci">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header solid">
+    <a class="brand" href="../index.html" aria-label="Mars Diary home">
+      <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#fff" stroke-width="1.2"/><path d="M5 20c6-3 10 2 22-3" fill="none" stroke="#fff" stroke-width="1.2"/></svg>
+      <span>Mars Diary</span>
+    </a>
+    <nav aria-label="Main"><a href="../index.html">Diary</a><a href="../map.html">Map</a><a href="../timelapse.html">Timelapse</a><a href="../missions.html">Missions</a><a href="../detective.html">Detective</a><a href="../window.html">Window</a><a href="../soundscape.html">Listen</a><a href="../rovers.html">Rovers</a><a href="index.html" aria-current="page">Science</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <p class="crumb">Science</p>
+    <h1>Mars science</h1>
+    <p class="lede">Five tools built on public NASA and JPL data: the time at each rover, the latest published weather, how far each rover has driven and climbed, what each camera does, and where Mars is in its year. Every value says where it comes from.</p>
+    <p class="note" id="hub-now" aria-live="off"></p>
+    <section class="cards three" aria-label="Science pages">
+      <a class="card" href="clock.html"><h2>Mars clock</h2><p>Mission sols, local solar time at Gale and Jezero, solar longitude, and the live Earth–Mars distance and light delay.</p><p><span class="tag computed">Computed</span><span class="tag ephemeris">Ephemeris</span></p></a>
+      <a class="card" href="weather.html"><h2>Rover weather</h2><p>Curiosity's latest published temperatures and pressure, with the date of the reading. What happened to Perseverance's public feed.</p><p><span class="tag measured">Measured</span><span class="tag stale">Delayed</span></p></a>
+      <a class="card" href="traverse.html"><h2>Distance and climb</h2><p>How far each rover has driven and how much height it has gained, from NASA's map data.</p><p><span class="tag measured">Measured</span></p></a>
+      <a class="card" href="cameras.html"><h2>Camera guide</h2><p>Every camera on both rovers, and why raw images can look grey, tinted or stretched.</p><p><span class="tag static">Reference</span></p></a>
+      <a class="card" href="seasons.html"><h2>Dust and seasons</h2><p>Where Mars is in its year, when the dusty season starts, and the global dust storms on record.</p><p><span class="tag computed">Computed</span><span class="tag static">Reference</span></p></a>
+    </section>
+    <section>
+      <h2>How values are labelled</h2>
+      <p class="small"><span class="tag measured">Measured</span> a rover instrument reading as published ·
+<span class="tag computed">Computed</span> calculated here from a published method ·
+<span class="tag ephemeris">Ephemeris</span> from JPL's planetary positions ·
+<span class="tag archive">Archive</span> a dated dataset, not live ·
+<span class="tag static">Reference</span> facts from official pages</p>
+      <p class="note">Nothing on these pages is invented to fill a gap. When a source is late or has stopped, the page says so and shows the date of the last value.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Mars Diary · Built by David Adam Shirley (<a href="https://x.com/xdas83" rel="noopener">@xdas83</a>) · <a href="https://github.com/davidadamshirley/mars-diary" rel="noopener">Open source (MIT)</a> · not affiliated with NASA</p>
+    <p class="fine">Data and images: NASA/JPL-Caltech and the instrument teams credited on each page. Values are labelled measured, computed, ephemeris or archive. <a href="index.html">Science</a> · <a href="../about.html">About</a> · <a href="../feed.xml">RSS</a></p>
+  </footer>
+  <script src="../assets/science/mars24.js"></script>
+  <script src="../assets/science/hub.js"></script>
+</body>
+</html>
