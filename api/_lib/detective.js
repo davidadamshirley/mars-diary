@@ -33,11 +33,12 @@ function resetCache() { oddCache = { at: 0, doc: null }; }
 /* ---------- vote store on top of an adapter: { read() -> {data, etag}|null, write(data, etag|null) } ---------- */
 class Conflict extends Error {}
 
-function blobAdapter() {
+function blobAdapter(path) {
   const blob = require('@vercel/blob');
+  const blobPath = path || VOTES_PATH;      // Name That Rock keeps its own blob in the same store
   return {
     async read() {
-      const r = await blob.get(VOTES_PATH, { access: 'private', useCache: false });
+      const r = await blob.get(blobPath, { access: 'private', useCache: false });
       if (!r || r.statusCode !== 200) return null;
       const text = await new Response(r.stream).text();
       return { data: JSON.parse(text), etag: r.blob.etag };
@@ -45,7 +46,7 @@ function blobAdapter() {
     async write(data, etag) {
       const body = JSON.stringify(data);
       try {
-        await blob.put(VOTES_PATH, body, etag
+        await blob.put(blobPath, body, etag
           ? { access: 'private', contentType: 'application/json', allowOverwrite: true, addRandomSuffix: false, ifMatch: etag }
           : { access: 'private', contentType: 'application/json', allowOverwrite: false, addRandomSuffix: false });
       } catch (e) {
