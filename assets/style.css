@@ -17,7 +17,7 @@ img { display: block; max-width: 100%; }
 .skip:focus { left: 8px; top: 8px; }
 .muted { color: var(--muted); }
 
-h1, h2, h3, .eyebrow, .meta, .spec, .btn, button, label, dt, .badge, .brand, .site-header nav a, .counts, .chips li, .hero-credit, .subline {
+h1, h2, h3, .eyebrow, .meta, .spec, .btn, button, label, dt, .badge, .brand, .counts, .chips li, .hero-credit, .subline {
   text-transform: uppercase; letter-spacing: .2em; }
 h1, h2, h3 { font-family: var(--head); font-weight: 300; margin: 0; line-height: 1.1; }
 
@@ -26,9 +26,6 @@ h1, h2, h3 { font-family: var(--head); font-weight: 300; margin: 0; line-height:
   padding: 1.1rem var(--pad); background: linear-gradient(rgba(0,0,0,.75), rgba(0,0,0,0)); transition: background .3s, border-color .3s; border-bottom: 1px solid transparent; }
 .site-header.solid { background: rgba(0,0,0,.92); border-bottom-color: var(--line); backdrop-filter: blur(6px); }
 .brand { display: inline-flex; align-items: center; gap: .75rem; font: 400 .95rem var(--head); letter-spacing: .32em; text-decoration: none; }
-.site-header nav { display: flex; gap: clamp(1rem, 3vw, 2.2rem); }
-.site-header nav a { font: 400 .8rem var(--body); letter-spacing: .22em; text-decoration: none; padding: .3rem 0; border-bottom: 1px solid transparent; }
-.site-header nav a:hover, .site-header nav a[aria-current] { border-bottom-color: #fff; }
 
 /* ------------------------------------------------------------ banner */
 .banner { font: 400 .72rem var(--body); letter-spacing: .16em; text-transform: uppercase; text-align: center; color: #fff; padding: .7rem var(--pad);
@@ -163,7 +160,6 @@ button.more { margin: 1rem 0 0; }
 @media (max-width: 540px) {
   .site-header { padding: .9rem 1.1rem; }
   .brand { letter-spacing: .24em; font-size: .85rem; }
-  .site-header nav { gap: 1rem; } .site-header nav a { font-size: .68rem; letter-spacing: .16em; }
   .hero-credit { right: 1.1rem; bottom: 3.6rem; }
   .filters { gap: 1rem 1.4rem; }
   .filters input { width: 4.5rem; }

@@ -21,7 +21,10 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500&family=Barlow+Condensed:wght@300;400;500&display=swap">
+  <script>document.documentElement.classList.add("js")</script>
   <link rel="stylesheet" href="assets/window.css">
+  <link rel="stylesheet" href="assets/nav.css">
+  <script src="assets/nav.js" defer></script>
 </head>
 <body class="win">
   <main id="stage" class="stage" aria-label="Live view from a Mars rover">
@@ -48,8 +51,9 @@
         <button type="button" id="b-full" title="Fullscreen (F)">Fullscreen</button>
         <button type="button" id="b-awake" aria-pressed="false" title="Keep the screen awake">Awake: off</button>
         <button type="button" id="b-about" aria-expanded="false" aria-controls="about" title="About this view (I)">About this view</button>
-        <a class="navlink" href="index.html">Diary</a>
       </div>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span class="bar-line"></span><span class="bar-line"></span><span class="bar-line"></span></button>
+      <nav id="site-nav" aria-label="Main"><a href="index.html">Diary</a><a href="map.html">Map</a><a href="globe.html">Globe</a><a href="timelapse.html">Timelapse</a><a href="missions.html">Missions</a><a href="detective.html">Detective</a><a href="window.html" aria-current="page">Window</a><a href="soundscape.html">Listen</a><a href="rovers.html">Rovers</a><a href="plan/index.html">Plan</a><a href="about.html">About</a><a href="feed.xml">RSS</a></nav>
     </header>
 
     <section class="clock" id="clock" aria-live="off">

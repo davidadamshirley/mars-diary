@@ -122,9 +122,6 @@ input[type=range]:focus-visible { outline: 1px solid #fff; outline-offset: -4px;
 }
 @media (max-width: 560px) {
   .trip-page .site-header { padding-left: 1rem; padding-right: 1rem; }
-  .trip-page .site-header nav { gap: .75rem; }
-  .trip-page .site-header nav a { font-size: .66rem; letter-spacing: .08em; }
-  .trip-page .brand span { display: none; }
   .scene-wrap { height: clamp(340px, 58vh, 520px); }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
