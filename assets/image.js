@@ -55,6 +55,17 @@
     if (im.full_res) links.appendChild(el('a', { class: 'btn ghost', href: im.full_res, rel: 'noopener', text: 'Full-resolution file' }));
     main.appendChild(links);
 
+    if (im.loc && isFinite(im.loc.lat) && isFinite(im.loc.lon)) {
+      var where = el('section', { class: 'where', 'aria-labelledby': 'where-h' }, [
+        el('h2', { id: 'where-h', class: 'spec-title', text: 'Where on Mars' })]);
+      var locBox = el('a', { class: 'locator', href: 'map.html?image=' + encodeURIComponent(id), 'aria-label': 'Open the map at this photo\u2019s position' });
+      where.appendChild(locBox);
+      where.appendChild(el('p', { class: 'fine', text: im.loc.q === 'exact' ? 'Exact position' : 'Approximate position (rover location near this time)' }));
+      where.appendChild(el('p', { class: 'links' }, [el('a', { class: 'btn ghost', href: 'map.html?image=' + encodeURIComponent(id), text: 'See on map' })]));
+      main.appendChild(where);
+      if (window.MDLocator) window.MDLocator.mount(locBox, im.loc, im.rover);
+    }
+
     var side = el('div', { class: 'side' });
     side.appendChild(el('h2', { class: 'spec-title', text: 'Specifications' }));
     var dl = el('dl', { class: 'facts' });

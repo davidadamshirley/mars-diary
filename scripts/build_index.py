@@ -15,6 +15,7 @@ from xml.sax.saxutils import escape
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from mdlib.cameras import ROVERS, camera_long_name, camera_name, provenance_label  # noqa: E402
+from mdlib import mapdata  # noqa: E402
 from mdlib.common import ROOT, iter_sol_docs, read_json, utcnow_iso, write_json  # noqa: E402
 from mdlib.searchlib import token_string  # noqa: E402
 
@@ -136,6 +137,7 @@ def build(root: Path, *, now: str | None = None) -> dict:
         cards.sort(key=lambda c: -c["sol"])
         latest["rovers"][rover] = cards[:LATEST_SOLS_PER_ROVER]
     write_json(idx / "latest.json", latest)
+    mapdata.build_map(root, now=now)
     site = load_site(root)
     (root / "feed.xml").write_text(build_feed(feed_items, site, now), encoding="utf-8")
     (root / "sitemap.xml").write_text(build_sitemap(sitemap_images, site, now), encoding="utf-8")
@@ -189,7 +191,7 @@ def build_feed(items: list, site: dict, now: str) -> str:
 def build_sitemap(images: list, site: dict, now: str) -> str:
     base = site["base_url"]
     day = now[:10]
-    urls = [(base, day), (base + "about.html", day)]
+    urls = [(base, day), (base + "about.html", day), (base + "map.html", day)]
     for iid, d in images[:SITEMAP_MAX_IMAGES]:
         urls.append((f"{base}image.html?id={quote(iid, safe='')}", d or day))
     out = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
@@ -204,6 +206,7 @@ def build_sitemap(images: list, site: dict, now: str) -> str:
 OG_RE = re.compile(r"<!--seo:start-->.*?<!--seo:end-->", re.S)
 PAGES = {"index.html": ("Mars Diary: plain-English search of Mars rover images", ""),
          "about.html": ("About Mars Diary", "about.html"),
+         "map.html": ("Map of where on Mars each photo was taken | Mars Diary", "map.html"),
          "image.html": ("Mars rover image | Mars Diary", "image.html")}
 
 

@@ -13,7 +13,7 @@
      "close-up"
     ],
     "generated_at": "2026-12-06T05:00:26Z",
-    "label": "Sample description written for the demo \u2014 not Grok output",
+    "label": "Sample description written for the demo — not Grok output",
     "model": "n/a (written while viewing the image; not produced by the pipeline)",
     "provider": "sample",
     "quality": "ok",
@@ -28,14 +28,21 @@
     ],
     "text": "A grey, close-up view of a pale, pitted rock surface with many small dark holes and a few larger dark hollows. The picture looks low in contrast and slightly hazy, which fits a close-range scientific camera."
    },
+   "drive": 0,
    "earth_date": "2026-12-04",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02058/ids/edr/browse/pixl/PCW_2058_0849614936_000ECM_N09300007775851591680075J01.png",
    "id": "perseverance-2058-PCW_2058_0849614936_000ECM_N09300007775851591680075J",
    "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02058/ids/edr/browse/pixl/PCW_2058_0849614936_000ECM_N09300007775851591680075J01_800.jpg",
    "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02058/ids/edr/browse/pixl/PCW_2058_0849614936_000ECM_N09300007775851591680075J01_1200.jpg",
    "imageid": "PCW_2058_0849614936_000ECM_N09300007775851591680075J",
+   "loc": {
+    "lat": 18.435594,
+    "lon": 77.233223,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/PCW_2058_0849614936_000ECM_N09300007775851591680075J",
    "rover": "perseverance",
+   "site": 93,
    "sol": 2058,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02058/ids/edr/browse/pixl/PCW_2058_0849614936_000ECM_N09300007775851591680075J01_320.jpg",
    "title": "Mars Perseverance Sol 2058: PIXL Camera"
@@ -45,7 +52,7 @@
  "sol": 2058,
  "summary": {
   "generated_at": "2026-12-06T05:00:26Z",
-  "label": "Sample summary written for the demo \u2014 not Grok output",
+  "label": "Sample summary written for the demo — not Grok output",
   "provider": "sample",
   "source": "sample",
   "text": "Only a single image from this sol is in the archive so far: a grey close-up of a pitted pale rock."

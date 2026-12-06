@@ -28,14 +28,21 @@
     ],
     "text": "A round, bright, washed-out close-up of rock fragments and fine soil, with pale rocky patches and some darker areas. The very bright centre hides some detail."
    },
+   "drive": 246,
    "earth_date": "2026-12-04",
    "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/ccam/CR0_849615241EDR_F1270246CCAM03092M_.JPG",
    "id": "curiosity-5093-CR0_849615241EDR_F1270246CCAM03092M_",
    "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/ccam/CR0_849615241EDR_F1270246CCAM03092M_.JPG",
    "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/ccam/CR0_849615241EDR_F1270246CCAM03092M_.JPG",
    "imageid": "CR0_849615241EDR_F1270246CCAM03092M_",
+   "loc": {
+    "lat": -4.827116,
+    "lon": 137.3886,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/raw_images/1659934",
    "rover": "curiosity",
+   "site": 127,
    "sol": 5093,
    "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/ccam/CR0_849615241EDR_F1270246CCAM03092M_.JPG",
    "title": "Sol 5093: Chemistry & Camera (ChemCam)"
@@ -65,14 +72,21 @@
     ],
     "text": "A circular close-up of a mottled rock surface is brightly overexposed in the centre. Pale, uneven patches sit against darker speckled areas, with the corners of the frame fading to black."
    },
+   "drive": 246,
    "earth_date": "2026-12-04",
    "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/ccam/CR0_849615917EDR_F1270246CCAM03092M_.JPG",
    "id": "curiosity-5093-CR0_849615917EDR_F1270246CCAM03092M_",
    "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/ccam/CR0_849615917EDR_F1270246CCAM03092M_.JPG",
    "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/ccam/CR0_849615917EDR_F1270246CCAM03092M_.JPG",
    "imageid": "CR0_849615917EDR_F1270246CCAM03092M_",
+   "loc": {
+    "lat": -4.827116,
+    "lon": 137.3886,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/raw_images/1659935",
    "rover": "curiosity",
+   "site": 127,
    "sol": 5093,
    "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/ccam/CR0_849615917EDR_F1270246CCAM03092M_.JPG",
    "title": "Sol 5093: Chemistry & Camera (ChemCam)"
@@ -110,6 +124,11 @@
    "image": "https://mars.nasa.gov/msl-raw-images/msss/05093/mcam/5093MR1103540002602822C00_DXXX.jpg",
    "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05093/mcam/5093MR1103540002602822C00_DXXX.jpg",
    "imageid": "5093MR1103540002602822C00_DXXX",
+   "loc": {
+    "lat": -4.827608,
+    "lon": 137.388412,
+    "q": "approx"
+   },
    "nasa_url": "https://mars.nasa.gov/raw_images/1660608",
    "rover": "curiosity",
    "sol": 5093,
@@ -143,14 +162,21 @@
     ],
     "text": "A small black-and-white picture of bright, speckled rock with fine dark cracks at the top and a dark crack along the left side. The image looks like a cropped section of flat, finely textured ground."
    },
+   "drive": 246,
    "earth_date": "2026-12-04",
    "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/ncam/NLB_849621559EDR_D1270246TRAV01536M_.JPG",
    "id": "curiosity-5093-NLB_849621559EDR_D1270246TRAV01536M_",
    "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/ncam/NLB_849621559EDR_D1270246TRAV01536M_.JPG",
    "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/ncam/NLB_849621559EDR_D1270246TRAV01536M_.JPG",
    "imageid": "NLB_849621559EDR_D1270246TRAV01536M_",
+   "loc": {
+    "lat": -4.827116,
+    "lon": 137.3886,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/raw_images/1660387",
    "rover": "curiosity",
+   "site": 127,
    "sol": 5093,
    "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/ncam/NLB_849621559EDR_D1270246TRAV01536M_.JPG",
    "title": "Sol 5093: Left Navigation Camera"
@@ -196,14 +222,21 @@
     ],
     "text": "A high-contrast look down at the ground shows a brightly speckled, gravelly surface. Darker patches appear near the top of the frame, and much of the scene is washed out by glare."
    },
+   "drive": 252,
    "earth_date": "2026-12-04",
    "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/ncam/NLB_849621650EDR_D1270252TRAV01536M_.JPG",
    "id": "curiosity-5093-NLB_849621650EDR_D1270252TRAV01536M_",
    "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/ncam/NLB_849621650EDR_D1270252TRAV01536M_.JPG",
    "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/ncam/NLB_849621650EDR_D1270252TRAV01536M_.JPG",
    "imageid": "NLB_849621650EDR_D1270252TRAV01536M_",
+   "loc": {
+    "lat": -4.827116,
+    "lon": 137.3886,
+    "q": "approx"
+   },
    "nasa_url": "https://mars.nasa.gov/raw_images/1660390",
    "rover": "curiosity",
+   "site": 127,
    "sol": 5093,
    "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/ncam/NLB_849621650EDR_D1270252TRAV01536M_.JPG",
    "title": "Sol 5093: Left Navigation Camera"
@@ -243,6 +276,11 @@
    "image": "https://mars.nasa.gov/msl-raw-images/msss/05093/mhli/5093MH0001530001900282R00_DXXX.jpg",
    "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05093/mhli/5093MH0001530001900282R00_DXXX.jpg",
    "imageid": "5093MH0001530001900282R00_DXXX",
+   "loc": {
+    "lat": -4.827608,
+    "lon": 137.388412,
+    "q": "approx"
+   },
    "nasa_url": "https://mars.nasa.gov/raw_images/1660526",
    "rover": "curiosity",
    "sol": 5093,
@@ -399,14 +437,21 @@
     ],
     "text": "A black-and-white wide-angle view of flat, layered rock slabs and fine sand ripples in front of the rover, with the dark shadow of the rover and its arm in the foreground. Mesas and buttes stand along the horizon."
    },
+   "drive": 468,
    "earth_date": "2026-12-04",
    "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/fcam/FLB_849624159EDR_F1270468FHAZ00302M_.JPG",
    "id": "curiosity-5093-FLB_849624159EDR_F1270468FHAZ00302M_",
    "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/fcam/FLB_849624159EDR_F1270468FHAZ00302M_.JPG",
    "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/fcam/FLB_849624159EDR_F1270468FHAZ00302M_.JPG",
    "imageid": "FLB_849624159EDR_F1270468FHAZ00302M_",
+   "loc": {
+    "lat": -4.827608,
+    "lon": 137.388412,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/raw_images/1660019",
    "rover": "curiosity",
+   "site": 127,
    "sol": 5093,
    "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/fcam/FLB_849624159EDR_F1270468FHAZ00302M_.JPG",
    "title": "Sol 5093: Front Hazard Avoidance Camera (Front Hazcam)"
@@ -441,14 +486,21 @@
     ],
     "text": "A grey wide-angle view with layered rock slabs and sand ripples ahead, and the rover's long shadow, including its arm, stretching across the foreground. Hills and mesas sit in the distance and wheels are at both lower corners."
    },
+   "drive": 468,
    "earth_date": "2026-12-04",
    "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/fcam/FRB_849624159EDR_F1270468FHAZ00302M_.JPG",
    "id": "curiosity-5093-FRB_849624159EDR_F1270468FHAZ00302M_",
    "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/fcam/FRB_849624159EDR_F1270468FHAZ00302M_.JPG",
    "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/fcam/FRB_849624159EDR_F1270468FHAZ00302M_.JPG",
    "imageid": "FRB_849624159EDR_F1270468FHAZ00302M_",
+   "loc": {
+    "lat": -4.827608,
+    "lon": 137.388412,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/raw_images/1660020",
    "rover": "curiosity",
+   "site": 127,
    "sol": 5093,
    "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/fcam/FRB_849624159EDR_F1270468FHAZ00302M_.JPG",
    "title": "Sol 5093: Front Hazard Avoidance Camera (Front Hazcam)"
@@ -479,14 +531,21 @@
     ],
     "text": "A rover wheel and its housing sit on the left, with clear chevron-shaped wheel tracks running across the dusty ground. A large dark shadow of the rover falls on the right side of the frame."
    },
+   "drive": 468,
    "earth_date": "2026-12-04",
    "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/rcam/RLB_849624263EDR_S1270468RHAZ00303M_.JPG",
    "id": "curiosity-5093-RLB_849624263EDR_S1270468RHAZ00303M_",
    "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/rcam/RLB_849624263EDR_S1270468RHAZ00303M_.JPG",
    "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/rcam/RLB_849624263EDR_S1270468RHAZ00303M_.JPG",
    "imageid": "RLB_849624263EDR_S1270468RHAZ00303M_",
+   "loc": {
+    "lat": -4.827608,
+    "lon": 137.388412,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/raw_images/1660033",
    "rover": "curiosity",
+   "site": 127,
    "sol": 5093,
    "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/rcam/RLB_849624263EDR_S1270468RHAZ00303M_.JPG",
    "title": "Sol 5093: Rear Hazard Avoidance Camera (Rear Hazcam)"
@@ -517,14 +576,21 @@
     ],
     "text": "From a slightly different angle, a rover wheel fills the left edge above chevron wheel tracks in the dust. A deep rectangular shadow of the rover covers much of the lower right."
    },
+   "drive": 468,
    "earth_date": "2026-12-04",
    "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/rcam/RRB_849624263EDR_S1270468RHAZ00303M_.JPG",
    "id": "curiosity-5093-RRB_849624263EDR_S1270468RHAZ00303M_",
    "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/rcam/RRB_849624263EDR_S1270468RHAZ00303M_.JPG",
    "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/rcam/RRB_849624263EDR_S1270468RHAZ00303M_.JPG",
    "imageid": "RRB_849624263EDR_S1270468RHAZ00303M_",
+   "loc": {
+    "lat": -4.827608,
+    "lon": 137.388412,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/raw_images/1660032",
    "rover": "curiosity",
+   "site": 127,
    "sol": 5093,
    "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/rcam/RRB_849624263EDR_S1270468RHAZ00303M_.JPG",
    "title": "Sol 5093: Rear Hazard Avoidance Camera (Rear Hazcam)"
@@ -564,6 +630,11 @@
    "image": "https://mars.nasa.gov/msl-raw-images/msss/05093/mcam/5093ML1103550001207912E01_DXXX.jpg",
    "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05093/mcam/5093ML1103550001207912E01_DXXX.jpg",
    "imageid": "5093ML1103550001207912E01_DXXX",
+   "loc": {
+    "lat": -4.827608,
+    "lon": 137.388412,
+    "q": "approx"
+   },
    "nasa_url": "https://mars.nasa.gov/raw_images/1660567",
    "rover": "curiosity",
    "sol": 5093,
@@ -602,6 +673,11 @@
    "image": "https://mars.nasa.gov/msl-raw-images/msss/05093/mcam/5093ML1103550011207913E01_DXXX.jpg",
    "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05093/mcam/5093ML1103550011207913E01_DXXX.jpg",
    "imageid": "5093ML1103550011207913E01_DXXX",
+   "loc": {
+    "lat": -4.827608,
+    "lon": 137.388412,
+    "q": "approx"
+   },
    "nasa_url": "https://mars.nasa.gov/raw_images/1660568",
    "rover": "curiosity",
    "sol": 5093,
@@ -640,6 +716,11 @@
    "image": "https://mars.nasa.gov/msl-raw-images/msss/05093/mcam/5093ML1103550061207918E01_DXXX.jpg",
    "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05093/mcam/5093ML1103550061207918E01_DXXX.jpg",
    "imageid": "5093ML1103550061207918E01_DXXX",
+   "loc": {
+    "lat": -4.827608,
+    "lon": 137.388412,
+    "q": "approx"
+   },
    "nasa_url": "https://mars.nasa.gov/raw_images/1660578",
    "rover": "curiosity",
    "sol": 5093,
@@ -711,6 +792,11 @@
    "image": "https://mars.nasa.gov/msl-raw-images/msss/05093/mcam/5093MR1103570012602823C00_DXXX.jpg",
    "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05093/mcam/5093MR1103570012602823C00_DXXX.jpg",
    "imageid": "5093MR1103570012602823C00_DXXX",
+   "loc": {
+    "lat": -4.827608,
+    "lon": 137.388412,
+    "q": "approx"
+   },
    "nasa_url": "https://mars.nasa.gov/raw_images/1660609",
    "rover": "curiosity",
    "sol": 5093,
@@ -795,6 +881,11 @@
    "image": "https://mars.nasa.gov/msl-raw-images/msss/05093/mcam/5093MR1103580012602824C00_DXXX.jpg",
    "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05093/mcam/5093MR1103580012602824C00_DXXX.jpg",
    "imageid": "5093MR1103580012602824C00_DXXX",
+   "loc": {
+    "lat": -4.827608,
+    "lon": 137.388412,
+    "q": "approx"
+   },
    "nasa_url": "https://mars.nasa.gov/raw_images/1660611",
    "rover": "curiosity",
    "sol": 5093,
@@ -870,6 +961,11 @@
    "image": "https://mars.nasa.gov/msl-raw-images/msss/05093/mrdi/5093MD0018250000402185E01_DXXX.jpg",
    "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05093/mrdi/5093MD0018250000402185E01_DXXX.jpg",
    "imageid": "5093MD0018250000402185E01_DXXX",
+   "loc": {
+    "lat": -4.827608,
+    "lon": 137.388412,
+    "q": "approx"
+   },
    "nasa_url": "https://mars.nasa.gov/raw_images/1660619",
    "rover": "curiosity",
    "sol": 5093,

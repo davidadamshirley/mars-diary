@@ -14,7 +14,7 @@
      "sky"
     ],
     "generated_at": "2026-12-06T05:00:26Z",
-    "label": "Sample description written for the demo \u2014 not Grok output",
+    "label": "Sample description written for the demo — not Grok output",
     "model": "n/a (written while viewing the image; not produced by the pipeline)",
     "provider": "sample",
     "quality": "ok",
@@ -31,14 +31,21 @@
     ],
     "text": "A black-and-white front view showing the robotic arm and its tool turret held above a broad, pale, flat slab of bedrock with fine cracks. The arm's long shadow stretches across the rock, and a wheel is at each lower corner."
    },
+   "drive": 162,
    "earth_date": "2026-12-02",
    "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05091/opgs/edr/fcam/FLB_849438725EDR_F1270162FHAZ00200M_.JPG",
    "id": "curiosity-5091-FLB_849438725EDR_F1270162FHAZ00200M_",
    "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05091/opgs/edr/fcam/FLB_849438725EDR_F1270162FHAZ00200M_.JPG",
    "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05091/opgs/edr/fcam/FLB_849438725EDR_F1270162FHAZ00200M_.JPG",
    "imageid": "FLB_849438725EDR_F1270162FHAZ00200M_",
+   "loc": {
+    "lat": -4.826749,
+    "lon": 137.388618,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/raw_images/1659585",
    "rover": "curiosity",
+   "site": 127,
    "sol": 5091,
    "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05091/opgs/edr/fcam/FLB_849438725EDR_F1270162FHAZ00200M_.JPG",
    "title": "Sol 5091: Front Hazard Avoidance Camera (Front Hazcam)"
@@ -53,7 +60,7 @@
      "calibration target"
     ],
     "generated_at": "2026-12-06T05:00:26Z",
-    "label": "Sample description written for the demo \u2014 not Grok output",
+    "label": "Sample description written for the demo — not Grok output",
     "model": "n/a (written while viewing the image; not produced by the pipeline)",
     "provider": "sample",
     "quality": "partial",
@@ -74,6 +81,11 @@
    "image": "https://mars.nasa.gov/msl-raw-images/msss/05091/mcam/5091MR1103390012602740C00_DXXX.jpg",
    "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05091/mcam/5091MR1103390012602740C00_DXXX.jpg",
    "imageid": "5091MR1103390012602740C00_DXXX",
+   "loc": {
+    "lat": -4.827116,
+    "lon": 137.3886,
+    "q": "approx"
+   },
    "nasa_url": "https://mars.nasa.gov/raw_images/1659711",
    "rover": "curiosity",
    "sol": 5091,
@@ -91,7 +103,7 @@
      "sand"
     ],
     "generated_at": "2026-12-06T05:00:26Z",
-    "label": "Sample description written for the demo \u2014 not Grok output",
+    "label": "Sample description written for the demo — not Grok output",
     "model": "n/a (written while viewing the image; not produced by the pipeline)",
     "provider": "sample",
     "quality": "ok",
@@ -113,6 +125,11 @@
    "image": "https://mars.nasa.gov/msl-raw-images/msss/05091/mcam/5091ML1103400011207815C00_DXXX.jpg",
    "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05091/mcam/5091ML1103400011207815C00_DXXX.jpg",
    "imageid": "5091ML1103400011207815C00_DXXX",
+   "loc": {
+    "lat": -4.827116,
+    "lon": 137.3886,
+    "q": "approx"
+   },
    "nasa_url": "https://mars.nasa.gov/raw_images/1659721",
    "rover": "curiosity",
    "sol": 5091,
@@ -131,7 +148,7 @@
      "close-up"
     ],
     "generated_at": "2026-12-06T05:00:26Z",
-    "label": "Sample description written for the demo \u2014 not Grok output",
+    "label": "Sample description written for the demo — not Grok output",
     "model": "n/a (written while viewing the image; not produced by the pipeline)",
     "provider": "sample",
     "quality": "ok",
@@ -148,14 +165,21 @@
     ],
     "text": "A round, grey close-up in which a big, lumpy, pale rock sits among smaller rocks and fine soil. The rock appears to have a rough, pitted surface and casts dark shadows."
    },
+   "drive": 162,
    "earth_date": "2026-12-02",
    "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05091/opgs/edr/ccam/CR0_849446732EDR_F1270162CCAM01091M_.JPG",
    "id": "curiosity-5091-CR0_849446732EDR_F1270162CCAM01091M_",
    "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05091/opgs/edr/ccam/CR0_849446732EDR_F1270162CCAM01091M_.JPG",
    "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05091/opgs/edr/ccam/CR0_849446732EDR_F1270162CCAM01091M_.JPG",
    "imageid": "CR0_849446732EDR_F1270162CCAM01091M_",
+   "loc": {
+    "lat": -4.826749,
+    "lon": 137.388618,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/raw_images/1659480",
    "rover": "curiosity",
+   "site": 127,
    "sol": 5091,
    "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05091/opgs/edr/ccam/CR0_849446732EDR_F1270162CCAM01091M_.JPG",
    "title": "Sol 5091: Chemistry & Camera (ChemCam)"
@@ -173,7 +197,7 @@
      "close-up"
     ],
     "generated_at": "2026-12-06T05:00:26Z",
-    "label": "Sample description written for the demo \u2014 not Grok output",
+    "label": "Sample description written for the demo — not Grok output",
     "model": "n/a (written while viewing the image; not produced by the pipeline)",
     "provider": "sample",
     "quality": "ok",
@@ -196,6 +220,11 @@
    "image": "https://mars.nasa.gov/msl-raw-images/msss/05091/mhli/5091MH0001900001900212C00_DXXX.jpg",
    "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05091/mhli/5091MH0001900001900212C00_DXXX.jpg",
    "imageid": "5091MH0001900001900212C00_DXXX",
+   "loc": {
+    "lat": -4.827116,
+    "lon": 137.3886,
+    "q": "approx"
+   },
    "nasa_url": "https://mars.nasa.gov/raw_images/1659592",
    "rover": "curiosity",
    "sol": 5091,
@@ -214,7 +243,7 @@
      "rover hardware"
     ],
     "generated_at": "2026-12-06T05:00:26Z",
-    "label": "Sample description written for the demo \u2014 not Grok output",
+    "label": "Sample description written for the demo — not Grok output",
     "model": "n/a (written while viewing the image; not produced by the pipeline)",
     "provider": "sample",
     "quality": "ok",
@@ -230,14 +259,21 @@
     ],
     "text": "A black-and-white view of flat, finely textured ground with a lighter, sunlit band at the top and a darker, rougher band of rubble at the bottom. A small piece of rover hardware peeks in at the lower left."
    },
+   "drive": 228,
    "earth_date": "2026-12-02",
    "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05091/opgs/edr/ncam/NLB_849453037EDR_F1270228NCAM00385M_.JPG",
    "id": "curiosity-5091-NLB_849453037EDR_F1270228NCAM00385M_",
    "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05091/opgs/edr/ncam/NLB_849453037EDR_F1270228NCAM00385M_.JPG",
    "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05091/opgs/edr/ncam/NLB_849453037EDR_F1270228NCAM00385M_.JPG",
    "imageid": "NLB_849453037EDR_F1270228NCAM00385M_",
+   "loc": {
+    "lat": -4.826749,
+    "lon": 137.388618,
+    "q": "approx"
+   },
    "nasa_url": "https://mars.nasa.gov/raw_images/1659493",
    "rover": "curiosity",
+   "site": 127,
    "sol": 5091,
    "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05091/opgs/edr/ncam/NLB_849453037EDR_F1270228NCAM00385M_.JPG",
    "title": "Sol 5091: Left Navigation Camera"
@@ -256,7 +292,7 @@
      "sky"
     ],
     "generated_at": "2026-12-06T05:00:26Z",
-    "label": "Sample description written for the demo \u2014 not Grok output",
+    "label": "Sample description written for the demo — not Grok output",
     "model": "n/a (written while viewing the image; not produced by the pipeline)",
     "provider": "sample",
     "quality": "ok",
@@ -273,14 +309,21 @@
     ],
     "text": "A grey wide-angle view across flat ground covered in fine rock chips, with the shadows of the rover and its arm in the foreground. A rounded hill sits on the horizon and a wheel is visible at each lower corner."
    },
+   "drive": 246,
    "earth_date": "2026-12-02",
    "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05091/opgs/edr/fcam/FRB_849453348EDR_F1270246FHAZ00302M_.JPG",
    "id": "curiosity-5091-FRB_849453348EDR_F1270246FHAZ00302M_",
    "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05091/opgs/edr/fcam/FRB_849453348EDR_F1270246FHAZ00302M_.JPG",
    "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05091/opgs/edr/fcam/FRB_849453348EDR_F1270246FHAZ00302M_.JPG",
    "imageid": "FRB_849453348EDR_F1270246FHAZ00302M_",
+   "loc": {
+    "lat": -4.827116,
+    "lon": 137.3886,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/raw_images/1659440",
    "rover": "curiosity",
+   "site": 127,
    "sol": 5091,
    "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05091/opgs/edr/fcam/FRB_849453348EDR_F1270246FHAZ00302M_.JPG",
    "title": "Sol 5091: Front Hazard Avoidance Camera (Front Hazcam)"
@@ -297,7 +340,7 @@
      "rover hardware"
     ],
     "generated_at": "2026-12-06T05:00:26Z",
-    "label": "Sample description written for the demo \u2014 not Grok output",
+    "label": "Sample description written for the demo — not Grok output",
     "model": "n/a (written while viewing the image; not produced by the pipeline)",
     "provider": "sample",
     "quality": "ok",
@@ -320,6 +363,11 @@
    "image": "https://mars.nasa.gov/msl-raw-images/msss/05091/mrdi/5091MD0018240000402184E01_DXXX.jpg",
    "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05091/mrdi/5091MD0018240000402184E01_DXXX.jpg",
    "imageid": "5091MD0018240000402184E01_DXXX",
+   "loc": {
+    "lat": -4.827116,
+    "lon": 137.3886,
+    "q": "approx"
+   },
    "nasa_url": "https://mars.nasa.gov/raw_images/1659812",
    "rover": "curiosity",
    "sol": 5091,
@@ -331,7 +379,7 @@
  "sol": 5091,
  "summary": {
   "generated_at": "2026-12-06T05:00:26Z",
-  "label": "Sample summary written for the demo \u2014 not Grok output",
+  "label": "Sample summary written for the demo — not Grok output",
   "provider": "sample",
   "source": "sample",
   "text": "Curiosity put its arm down on a flat pale slab of bedrock. The front camera shows the arm and its long shadow on the rock, the hand lens looks at a crusty orange rock on fine sand, and the descent camera looks straight down at tiny flaky rock chips."

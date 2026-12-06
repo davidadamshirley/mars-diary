@@ -30,6 +30,19 @@ def _date_part(s):
     return s[:10] if s else None
 
 
+def _site_drive(item: dict) -> dict:
+    """Rover `site` and `drive` counters (used to place the image on the map), when NASA gives them."""
+    out = {}
+    for k in ("site", "drive"):
+        v = item.get(k)
+        try:
+            if v is not None and str(v).strip() != "":
+                out[k] = int(v)
+        except (TypeError, ValueError):
+            pass
+    return out
+
+
 def parse_perseverance(item: dict) -> dict | None:
     """Normalise one Perseverance feed item. Returns None for thumbnails/unusable items."""
     files = item.get("image_files") or {}
@@ -59,6 +72,7 @@ def parse_perseverance(item: dict) -> dict | None:
         "full_res": files.get("full_res"),
         "nasa_url": item.get("link"),
         "credit": credit_for("perseverance", cam, item.get("credit")),
+        **_site_drive(item),
     }
 
 
@@ -107,6 +121,7 @@ def parse_curiosity(item: dict) -> dict | None:
         "full_res": url,
         "nasa_url": (NASA_ORIGIN + link) if link.startswith("/") else (link or None),
         "credit": credit_for("curiosity", cam, item.get("image_credit")),
+        **_site_drive(item),
     }
 
 

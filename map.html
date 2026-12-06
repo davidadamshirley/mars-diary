@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Map of where on Mars each photo was taken | Mars Diary</title>
+  <meta name="description" content="A map of where on Mars each described rover photo was taken, placed at the rover position from NASA waypoints.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <!--seo:start-->
+  <link rel="canonical" href="https://marsdiary.app/map.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mars Diary">
+  <meta property="og:title" content="Map of where on Mars each photo was taken | Mars Diary">
+  <meta property="og:description" content="An open, searchable, plain-English archive of NASA Perseverance and Curiosity raw rover images.">
+  <meta property="og:url" content="https://marsdiary.app/map.html">
+  <meta property="og:image" content="https://marsdiary.app/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" type="application/rss+xml" title="Mars Diary" href="feed.xml">
+  <!--seo:end-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500&family=Barlow+Condensed:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/vendor/leaflet.css">
+  <link rel="stylesheet" href="assets/vendor/MarkerCluster.css">
+  <link rel="stylesheet" href="assets/vendor/MarkerCluster.Default.css">
+  <link rel="stylesheet" href="assets/map.css">
+  <script>document.documentElement.className="js"</script>
+</head>
+<body class="map-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header solid">
+    <a class="brand" href="index.html" aria-label="Mars Diary home">
+      <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#fff" stroke-width="1.2"/><path d="M5 20c6-3 10 2 22-3" fill="none" stroke="#fff" stroke-width="1.2"/></svg>
+      <span>Mars Diary</span>
+    </a>
+    <nav aria-label="Main"><a href="index.html">Diary</a><a href="map.html" aria-current="page">Map</a><a href="timelapse.html">Timelapse</a><a href="about.html">About</a><a href="feed.xml">RSS</a></nav>
+  </header>
+  <main id="main" class="map-main" tabindex="-1">
+    <h1 class="sr-only">Where on Mars</h1>
+    <div id="map" role="application" aria-label="Map of Mars with rover tracks and photo locations"></div>
+    <section id="panel" class="panel" aria-labelledby="panel-title">
+      <div class="panel-bar">
+        <h2 id="panel-title">Where on Mars</h2>
+        <button type="button" id="panel-toggle" class="panel-toggle" aria-expanded="true" aria-controls="panel-body" aria-label="Collapse map controls">&minus;</button>
+      </div>
+      <div id="panel-body" class="panel-body">
+        <p class="note">Each described photo is placed at the rover position when it was taken, from NASA&rsquo;s rover waypoints.</p>
+        <div class="group" role="group" aria-label="Go to"><button type="button" data-preset="global">Whole planet</button><button type="button" data-preset="jezero">Jezero Crater (Perseverance)</button><button type="button" data-preset="gale">Gale Crater (Curiosity)</button></div>
+        <div class="group" role="group" aria-label="Show rovers"><button type="button" class="chip" data-rover="perseverance" aria-pressed="true"><i class="dot dot-perseverance"></i>Perseverance</button><button type="button" class="chip" data-rover="curiosity" aria-pressed="true"><i class="dot dot-curiosity"></i>Curiosity</button></div>
+        <div class="group"><button type="button" class="chip" id="grok-only" aria-pressed="false">Grok-described only</button></div>
+        <div class="group" role="group" aria-label="Basemap"><button type="button" class="chip" data-base="viking" aria-pressed="true">Viking colour</button><button type="button" class="chip" data-base="mola" aria-pressed="false">MOLA elevation</button></div>
+        <p class="counts" id="counts" aria-live="polite">Loading map data&hellip;</p>
+        <ul class="legend" aria-label="Legend"><li><i class="mk mk-perseverance"></i>Perseverance</li><li><i class="mk mk-curiosity"></i>Curiosity</li><li><i class="mk mk-sample"></i>Sample text (hollow)</li><li><i class="mk-now"></i>Last known position</li></ul>
+        <p class="fine" id="built"></p>
+      </div>
+    </section>
+    <div id="map-msg" class="map-msg" role="status" hidden></div>
+    <noscript><div class="map-msg">The map needs JavaScript. <a href="index.html">Browse the diary</a> instead.</div></noscript>
+  </main>
+  <script src="assets/vendor/leaflet.js"></script>
+  <script src="assets/vendor/leaflet.markercluster.js"></script>
+  <script src="assets/common.js"></script>
+  <script src="assets/map.js"></script>
+</body>
+</html>

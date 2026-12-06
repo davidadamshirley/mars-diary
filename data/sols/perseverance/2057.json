@@ -27,14 +27,21 @@
     ],
     "text": "A circular, dark and low-contrast view of a rough, craggy rock face with small ledges and shadows. The round frame is typical of a telescopic imager and the picture appears underexposed."
    },
+   "drive": 0,
    "earth_date": "2026-12-03",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/scam/LRE_2057_0849545664_550ECM_N0930000SCAM01057_0010I4J01.png",
    "id": "perseverance-2057-LRE_2057_0849545664_550ECM_N0930000SCAM01057_0010I4J",
    "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/scam/LRE_2057_0849545664_550ECM_N0930000SCAM01057_0010I4J01_800.jpg",
    "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/scam/LRE_2057_0849545664_550ECM_N0930000SCAM01057_0010I4J01_1200.jpg",
    "imageid": "LRE_2057_0849545664_550ECM_N0930000SCAM01057_0010I4J",
+   "loc": {
+    "lat": 18.435594,
+    "lon": 77.233223,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/LRE_2057_0849545664_550ECM_N0930000SCAM01057_0010I4J",
    "rover": "perseverance",
+   "site": 93,
    "sol": 2057,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/scam/LRE_2057_0849545664_550ECM_N0930000SCAM01057_0010I4J01_320.jpg",
    "title": "Mars Perseverance Sol 2057: SuperCam Camera"
@@ -65,14 +72,21 @@
     ],
     "text": "A circular close-up shows a rough, bumpy, tan rock surface dusted with fine grains. The edges of the frame darken into a vignette, and a few tiny bright glints appear on the uneven texture."
    },
+   "drive": 0,
    "earth_date": "2026-12-03",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/scam/LRF_2057_0849545664_550EBY_N0930000SCAM01057_0010I4J01.png",
    "id": "perseverance-2057-LRF_2057_0849545664_550EBY_N0930000SCAM01057_0010I4J",
    "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/scam/LRF_2057_0849545664_550EBY_N0930000SCAM01057_0010I4J01_800.jpg",
    "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/scam/LRF_2057_0849545664_550EBY_N0930000SCAM01057_0010I4J01_1200.jpg",
    "imageid": "LRF_2057_0849545664_550EBY_N0930000SCAM01057_0010I4J",
+   "loc": {
+    "lat": 18.435594,
+    "lon": 77.233223,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/LRF_2057_0849545664_550EBY_N0930000SCAM01057_0010I4J",
    "rover": "perseverance",
+   "site": 93,
    "sol": 2057,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/scam/LRF_2057_0849545664_550EBY_N0930000SCAM01057_0010I4J01_320.jpg",
    "title": "Mars Perseverance Sol 2057: SuperCam Camera"
@@ -138,14 +152,21 @@
     ],
     "text": "The long robotic arm stretches diagonally across the picture, with the tool turret at the top right and a smaller tool in the foreground at the bottom. The ground below is flat, reddish and strewn with small pale rocks."
    },
+   "drive": 0,
    "earth_date": "2026-12-03",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/ncam/NLF_2057_0849550833_800ECM_N0930000NCAM00347_01_195J01.png",
    "id": "perseverance-2057-NLF_2057_0849550833_800ECM_N0930000NCAM00347_01_195J",
    "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/ncam/NLF_2057_0849550833_800ECM_N0930000NCAM00347_01_195J01_800.jpg",
    "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/ncam/NLF_2057_0849550833_800ECM_N0930000NCAM00347_01_195J01_1200.jpg",
    "imageid": "NLF_2057_0849550833_800ECM_N0930000NCAM00347_01_195J",
+   "loc": {
+    "lat": 18.435594,
+    "lon": 77.233223,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NLF_2057_0849550833_800ECM_N0930000NCAM00347_01_195J",
    "rover": "perseverance",
+   "site": 93,
    "sol": 2057,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/ncam/NLF_2057_0849550833_800ECM_N0930000NCAM00347_01_195J01_320.jpg",
    "title": "Mars Perseverance Sol 2057: Left Navigation Camera (Navcam)"
@@ -176,14 +197,21 @@
     ],
     "text": "A gently sloping dusty plain is scattered with many small and medium rocks. The ground curves slightly toward a sliver of dark sky in the upper right."
    },
+   "drive": 0,
    "earth_date": "2026-12-03",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/ncam/NLF_2057_0849550833_800ECM_N0930000NCAM00347_04_195J01.png",
    "id": "perseverance-2057-NLF_2057_0849550833_800ECM_N0930000NCAM00347_04_195J",
    "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/ncam/NLF_2057_0849550833_800ECM_N0930000NCAM00347_04_195J01_800.jpg",
    "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/ncam/NLF_2057_0849550833_800ECM_N0930000NCAM00347_04_195J01_1200.jpg",
    "imageid": "NLF_2057_0849550833_800ECM_N0930000NCAM00347_04_195J",
+   "loc": {
+    "lat": 18.435594,
+    "lon": 77.233223,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NLF_2057_0849550833_800ECM_N0930000NCAM00347_04_195J",
    "rover": "perseverance",
+   "site": 93,
    "sol": 2057,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/ncam/NLF_2057_0849550833_800ECM_N0930000NCAM00347_04_195J01_320.jpg",
    "title": "Mars Perseverance Sol 2057: Left Navigation Camera (Navcam)"
@@ -216,14 +244,21 @@
     ],
     "text": "The robotic arm reaches in from the left across an open plain of reddish soil covered in small pale pebbles and rocks. A piece of rover hardware is visible at the lower left, and the ground in the upper left looks more layered."
    },
+   "drive": 0,
    "earth_date": "2026-12-03",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/ncam/NRF_2057_0849550833_800ECM_N0930000NCAM00347_01_195J01.png",
    "id": "perseverance-2057-NRF_2057_0849550833_800ECM_N0930000NCAM00347_01_195J",
    "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/ncam/NRF_2057_0849550833_800ECM_N0930000NCAM00347_01_195J01_800.jpg",
    "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/ncam/NRF_2057_0849550833_800ECM_N0930000NCAM00347_01_195J01_1200.jpg",
    "imageid": "NRF_2057_0849550833_800ECM_N0930000NCAM00347_01_195J",
+   "loc": {
+    "lat": 18.435594,
+    "lon": 77.233223,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NRF_2057_0849550833_800ECM_N0930000NCAM00347_01_195J",
    "rover": "perseverance",
+   "site": 93,
    "sol": 2057,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/ncam/NRF_2057_0849550833_800ECM_N0930000NCAM00347_01_195J01_320.jpg",
    "title": "Mars Perseverance Sol 2057: Right Navigation Camera (Navcam)"
@@ -254,14 +289,21 @@
     ],
     "text": "From a nearby viewpoint, a tan dusty slope is sprinkled with countless small rocks and pebbles. A pale, elongated stone stands out in the left mid-ground, and a thin band of sky is visible at the upper right."
    },
+   "drive": 0,
    "earth_date": "2026-12-03",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/ncam/NRF_2057_0849550833_800ECM_N0930000NCAM00347_04_195J01.png",
    "id": "perseverance-2057-NRF_2057_0849550833_800ECM_N0930000NCAM00347_04_195J",
    "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/ncam/NRF_2057_0849550833_800ECM_N0930000NCAM00347_04_195J01_800.jpg",
    "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/ncam/NRF_2057_0849550833_800ECM_N0930000NCAM00347_04_195J01_1200.jpg",
    "imageid": "NRF_2057_0849550833_800ECM_N0930000NCAM00347_04_195J",
+   "loc": {
+    "lat": 18.435594,
+    "lon": 77.233223,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NRF_2057_0849550833_800ECM_N0930000NCAM00347_04_195J",
    "rover": "perseverance",
+   "site": 93,
    "sol": 2057,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/ncam/NRF_2057_0849550833_800ECM_N0930000NCAM00347_04_195J01_320.jpg",
    "title": "Mars Perseverance Sol 2057: Right Navigation Camera (Navcam)"
@@ -296,14 +338,21 @@
     ],
     "text": "A view from the right front hazard camera shows the robotic arm and its turret of instruments held up in front of the rover. Pale rocks are scattered over reddish-brown soil, with a wheel at the lower right and hills in the distance."
    },
+   "drive": 0,
    "earth_date": "2026-12-03",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/fcam/FRF_2057_0849551004_427ECM_N0930000FHAZ00206_01_295J01.png",
    "id": "perseverance-2057-FRF_2057_0849551004_427ECM_N0930000FHAZ00206_01_295J",
    "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/fcam/FRF_2057_0849551004_427ECM_N0930000FHAZ00206_01_295J01_800.jpg",
    "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/fcam/FRF_2057_0849551004_427ECM_N0930000FHAZ00206_01_295J01_1200.jpg",
    "imageid": "FRF_2057_0849551004_427ECM_N0930000FHAZ00206_01_295J",
+   "loc": {
+    "lat": 18.435594,
+    "lon": 77.233223,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FRF_2057_0849551004_427ECM_N0930000FHAZ00206_01_295J",
    "rover": "perseverance",
+   "site": 93,
    "sol": 2057,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/fcam/FRF_2057_0849551004_427ECM_N0930000FHAZ00206_01_295J01_320.jpg",
    "title": "Mars Perseverance Sol 2057: Front Right Hazard Avoidance Camera (Hazcam)"
@@ -339,14 +388,21 @@
     ],
     "text": "The rover's robotic arm hangs in front of the camera with its tool turret pointing sideways, casting a long shadow on the rust-coloured ground. Scattered pale rocks cover the plain, a rover wheel is visible at the left, and low hills sit on the horizon."
    },
+   "drive": 0,
    "earth_date": "2026-12-03",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/fcam/FLF_2057_0849551004_427ECM_N0930000FHAZ00206_01_295J01.png",
    "id": "perseverance-2057-FLF_2057_0849551004_427ECM_N0930000FHAZ00206_01_295J",
    "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/fcam/FLF_2057_0849551004_427ECM_N0930000FHAZ00206_01_295J01_800.jpg",
    "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/fcam/FLF_2057_0849551004_427ECM_N0930000FHAZ00206_01_295J01_1200.jpg",
    "imageid": "FLF_2057_0849551004_427ECM_N0930000FHAZ00206_01_295J",
+   "loc": {
+    "lat": 18.435594,
+    "lon": 77.233223,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FLF_2057_0849551004_427ECM_N0930000FHAZ00206_01_295J",
    "rover": "perseverance",
+   "site": 93,
    "sol": 2057,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/fcam/FLF_2057_0849551004_427ECM_N0930000FHAZ00206_01_295J01_320.jpg",
    "title": "Mars Perseverance Sol 2057: Front Left Hazard Avoidance Camera (Hazcam)"
@@ -479,14 +535,21 @@
     ],
     "text": "Pale, pitted rocks sit on a tan, sandy surface, including a large blocky stone in the lower left. Smaller scattered rocks and a shadowed patch appear toward the upper left."
    },
+   "drive": 0,
    "earth_date": "2026-12-03",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/fcam/FLF_2057_0849551464_020ECM_N0930000FHAZ02008_01_090J01.png",
    "id": "perseverance-2057-FLF_2057_0849551464_020ECM_N0930000FHAZ02008_01_090J",
    "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/fcam/FLF_2057_0849551464_020ECM_N0930000FHAZ02008_01_090J01_800.jpg",
    "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/fcam/FLF_2057_0849551464_020ECM_N0930000FHAZ02008_01_090J01_1200.jpg",
    "imageid": "FLF_2057_0849551464_020ECM_N0930000FHAZ02008_01_090J",
+   "loc": {
+    "lat": 18.435594,
+    "lon": 77.233223,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FLF_2057_0849551464_020ECM_N0930000FHAZ02008_01_090J",
    "rover": "perseverance",
+   "site": 93,
    "sol": 2057,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/fcam/FLF_2057_0849551464_020ECM_N0930000FHAZ02008_01_090J01_320.jpg",
    "title": "Mars Perseverance Sol 2057: Front Left Hazard Avoidance Camera (Hazcam)"
@@ -537,14 +600,21 @@
     ],
     "text": "A view from a front hazard camera: the underside of a dark arm component and folded material hangs at the left, with a sloping hillside of small rocks and reddish soil beyond. The sky above is hazy and yellowish."
    },
+   "drive": 0,
    "earth_date": "2026-12-03",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/fcam/FLF_2057_0849551464_020ECM_N0930000FHAZ02008_07_090J01.png",
    "id": "perseverance-2057-FLF_2057_0849551464_020ECM_N0930000FHAZ02008_07_090J",
    "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/fcam/FLF_2057_0849551464_020ECM_N0930000FHAZ02008_07_090J01_800.jpg",
    "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/fcam/FLF_2057_0849551464_020ECM_N0930000FHAZ02008_07_090J01_1200.jpg",
    "imageid": "FLF_2057_0849551464_020ECM_N0930000FHAZ02008_07_090J",
+   "loc": {
+    "lat": 18.435594,
+    "lon": 77.233223,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FLF_2057_0849551464_020ECM_N0930000FHAZ02008_07_090J",
    "rover": "perseverance",
+   "site": 93,
    "sol": 2057,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/fcam/FLF_2057_0849551464_020ECM_N0930000FHAZ02008_07_090J01_320.jpg",
    "title": "Mars Perseverance Sol 2057: Front Left Hazard Avoidance Camera (Hazcam)"
@@ -609,14 +679,21 @@
     ],
     "text": "The same sandy, rock-strewn ground is seen from a slightly different angle, with a large pale rock and its shadow in the upper left. A bright, blocky, pitted stone sits in the lower left among smaller rocks."
    },
+   "drive": 0,
    "earth_date": "2026-12-03",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/fcam/FRF_2057_0849551464_020ECM_N0930000FHAZ02008_01_090J01.png",
    "id": "perseverance-2057-FRF_2057_0849551464_020ECM_N0930000FHAZ02008_01_090J",
    "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/fcam/FRF_2057_0849551464_020ECM_N0930000FHAZ02008_01_090J01_800.jpg",
    "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/fcam/FRF_2057_0849551464_020ECM_N0930000FHAZ02008_01_090J01_1200.jpg",
    "imageid": "FRF_2057_0849551464_020ECM_N0930000FHAZ02008_01_090J",
+   "loc": {
+    "lat": 18.435594,
+    "lon": 77.233223,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FRF_2057_0849551464_020ECM_N0930000FHAZ02008_01_090J",
    "rover": "perseverance",
+   "site": 93,
    "sol": 2057,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/fcam/FRF_2057_0849551464_020ECM_N0930000FHAZ02008_01_090J01_320.jpg",
    "title": "Mars Perseverance Sol 2057: Front Right Hazard Avoidance Camera (Hazcam)"
@@ -667,14 +744,21 @@
     ],
     "text": "A sloping, rocky hillside of tan soil and scattered stones fills the picture, with a rounded piece of rover hardware poking in at the top. A pale, hazy sky is visible behind the slope at the top left."
    },
+   "drive": 0,
    "earth_date": "2026-12-03",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/fcam/FRF_2057_0849551464_020ECM_N0930000FHAZ02008_07_090J01.png",
    "id": "perseverance-2057-FRF_2057_0849551464_020ECM_N0930000FHAZ02008_07_090J",
    "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/fcam/FRF_2057_0849551464_020ECM_N0930000FHAZ02008_07_090J01_800.jpg",
    "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/fcam/FRF_2057_0849551464_020ECM_N0930000FHAZ02008_07_090J01_1200.jpg",
    "imageid": "FRF_2057_0849551464_020ECM_N0930000FHAZ02008_07_090J",
+   "loc": {
+    "lat": 18.435594,
+    "lon": 77.233223,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FRF_2057_0849551464_020ECM_N0930000FHAZ02008_07_090J",
    "rover": "perseverance",
+   "site": 93,
    "sol": 2057,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/fcam/FRF_2057_0849551464_020ECM_N0930000FHAZ02008_07_090J01_320.jpg",
    "title": "Mars Perseverance Sol 2057: Front Right Hazard Avoidance Camera (Hazcam)"
@@ -742,14 +826,21 @@
     ],
     "text": "A black-and-white close-up of a rock with many dark holes and pits, with a sharp bright patch on the right where sunlight falls and a dark shadow edge. Darker ground is visible beneath the rock at the bottom."
    },
+   "drive": 0,
    "earth_date": "2026-12-03",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/shrlc/SI1_2057_0849551970_140ECM_N0930000SRLC02531_0000LMJ01.png",
    "id": "perseverance-2057-SI1_2057_0849551970_140ECM_N0930000SRLC02531_0000LMJ",
    "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/shrlc/SI1_2057_0849551970_140ECM_N0930000SRLC02531_0000LMJ01_800.jpg",
    "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/shrlc/SI1_2057_0849551970_140ECM_N0930000SRLC02531_0000LMJ01_1200.jpg",
    "imageid": "SI1_2057_0849551970_140ECM_N0930000SRLC02531_0000LMJ",
+   "loc": {
+    "lat": 18.435594,
+    "lon": 77.233223,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/SI1_2057_0849551970_140ECM_N0930000SRLC02531_0000LMJ",
    "rover": "perseverance",
+   "site": 93,
    "sol": 2057,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/shrlc/SI1_2057_0849551970_140ECM_N0930000SRLC02531_0000LMJ01_320.jpg",
    "title": "Mars Perseverance Sol 2057: WATSON Camera"
@@ -782,14 +873,21 @@
     ],
     "text": "A large pale rock filled with many small pits and darker holes fills most of the frame. Brown dusty ground is visible at the lower left, and a shadow falls across the right side."
    },
+   "drive": 0,
    "earth_date": "2026-12-03",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/shrlc/SIF_2057_0849551970_140EBY_N0930000SRLC02531_0000LMJ01.png",
    "id": "perseverance-2057-SIF_2057_0849551970_140EBY_N0930000SRLC02531_0000LMJ",
    "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/shrlc/SIF_2057_0849551970_140EBY_N0930000SRLC02531_0000LMJ01_800.jpg",
    "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/shrlc/SIF_2057_0849551970_140EBY_N0930000SRLC02531_0000LMJ01_1200.jpg",
    "imageid": "SIF_2057_0849551970_140EBY_N0930000SRLC02531_0000LMJ",
+   "loc": {
+    "lat": 18.435594,
+    "lon": 77.233223,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/SIF_2057_0849551970_140EBY_N0930000SRLC02531_0000LMJ",
    "rover": "perseverance",
+   "site": 93,
    "sol": 2057,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/shrlc/SIF_2057_0849551970_140EBY_N0930000SRLC02531_0000LMJ01_320.jpg",
    "title": "Mars Perseverance Sol 2057: WATSON Camera"
@@ -871,14 +969,21 @@
     ],
     "text": "An extremely close grayscale view of a pale, smooth-looking surface with several large dark patches and tiny bright specks scattered across it. It appears to be a magnified patch of rock, and parts of the image are out of focus."
    },
+   "drive": 0,
    "earth_date": "2026-12-03",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/shrlc/SC2_2057_0849583232_382ECM_N0930000SRLC00251_0000LMJ01.png",
    "id": "perseverance-2057-SC2_2057_0849583232_382ECM_N0930000SRLC00251_0000LMJ",
    "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/shrlc/SC2_2057_0849583232_382ECM_N0930000SRLC00251_0000LMJ01_800.jpg",
    "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/shrlc/SC2_2057_0849583232_382ECM_N0930000SRLC00251_0000LMJ01_1200.jpg",
    "imageid": "SC2_2057_0849583232_382ECM_N0930000SRLC00251_0000LMJ",
+   "loc": {
+    "lat": 18.435594,
+    "lon": 77.233223,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/SC2_2057_0849583232_382ECM_N0930000SRLC00251_0000LMJ",
    "rover": "perseverance",
+   "site": 93,
    "sol": 2057,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/shrlc/SC2_2057_0849583232_382ECM_N0930000SRLC00251_0000LMJ01_320.jpg",
    "title": "Mars Perseverance Sol 2057: SHERLOC ACI Camera"
@@ -908,14 +1013,21 @@
     ],
     "text": "An even closer look at a pale, slightly glossy surface shows several dark, irregular cavities. The image is a little soft, with bright speckles around the darker patches."
    },
+   "drive": 0,
    "earth_date": "2026-12-03",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/shrlc/SC2_2057_0849583305_339ECM_N0930000SRLC00251_0000LMJ01.png",
    "id": "perseverance-2057-SC2_2057_0849583305_339ECM_N0930000SRLC00251_0000LMJ",
    "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/shrlc/SC2_2057_0849583305_339ECM_N0930000SRLC00251_0000LMJ01_800.jpg",
    "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/shrlc/SC2_2057_0849583305_339ECM_N0930000SRLC00251_0000LMJ01_1200.jpg",
    "imageid": "SC2_2057_0849583305_339ECM_N0930000SRLC00251_0000LMJ",
+   "loc": {
+    "lat": 18.435594,
+    "lon": 77.233223,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/SC2_2057_0849583305_339ECM_N0930000SRLC00251_0000LMJ",
    "rover": "perseverance",
+   "site": 93,
    "sol": 2057,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/shrlc/SC2_2057_0849583305_339ECM_N0930000SRLC00251_0000LMJ01_320.jpg",
    "title": "Mars Perseverance Sol 2057: SHERLOC ACI Camera"
@@ -998,14 +1110,21 @@
     ],
     "text": "A grey close-up of a pale rock with lots of dark pits and a dark crack running across it. The edges of the frame are blurry and round, which suggests a close-range instrument view."
    },
+   "drive": 0,
    "earth_date": "2026-12-03",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/pixl/PCW_2057_0849587142_000ECM_N09300007775851550002075J01.png",
    "id": "perseverance-2057-PCW_2057_0849587142_000ECM_N09300007775851550002075J",
    "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/pixl/PCW_2057_0849587142_000ECM_N09300007775851550002075J01_800.jpg",
    "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/pixl/PCW_2057_0849587142_000ECM_N09300007775851550002075J01_1200.jpg",
    "imageid": "PCW_2057_0849587142_000ECM_N09300007775851550002075J",
+   "loc": {
+    "lat": 18.435594,
+    "lon": 77.233223,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/PCW_2057_0849587142_000ECM_N09300007775851550002075J",
    "rover": "perseverance",
+   "site": 93,
    "sol": 2057,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/pixl/PCW_2057_0849587142_000ECM_N09300007775851550002075J01_320.jpg",
    "title": "Mars Perseverance Sol 2057: PIXL Camera"
@@ -1035,14 +1154,21 @@
     ],
     "text": "A close-up greyscale view shows a pale, slightly shiny rock surface pitted with irregular dark holes. Small dark specks are scattered across the uneven, worn-looking face."
    },
+   "drive": 0,
    "earth_date": "2026-12-03",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/pixl/PCW_2057_0849590445_000ECM_N09300007775851590002075J01.png",
    "id": "perseverance-2057-PCW_2057_0849590445_000ECM_N09300007775851590002075J",
    "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/pixl/PCW_2057_0849590445_000ECM_N09300007775851590002075J01_800.jpg",
    "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/pixl/PCW_2057_0849590445_000ECM_N09300007775851590002075J01_1200.jpg",
    "imageid": "PCW_2057_0849590445_000ECM_N09300007775851590002075J",
+   "loc": {
+    "lat": 18.435594,
+    "lon": 77.233223,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/PCW_2057_0849590445_000ECM_N09300007775851590002075J",
    "rover": "perseverance",
+   "site": 93,
    "sol": 2057,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/pixl/PCW_2057_0849590445_000ECM_N09300007775851590002075J01_320.jpg",
    "title": "Mars Perseverance Sol 2057: PIXL Camera"

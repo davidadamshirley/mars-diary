@@ -6,6 +6,7 @@
 
 ![screenshot](docs/screenshot.png)
 ![image page](docs/screenshot-image.png)
+![map](docs/screenshot-map.png)
 
 > **Sample data notice.** The repository ships with 50 real recent NASA image records whose descriptions were **written by hand for the demo** (provider `sample`). The site labels them as such. The first Grok Bot batch (20 images, 6 Dec 2026) is merged and labelled “Described by Grok”; remaining sample descriptions stay clearly labelled.
 
@@ -14,6 +15,7 @@
 - **Plain-English search** that runs entirely in your browser (stemming-lite plus a small synonym list: *helicopter → Ingenuity*, *dust devil → whirlwind*), with highlighted results.
 - **Filters:** rover, camera, sol range. Per-sol pages list every saved image.
 - **Image pages** with the large image, description, tags, NASA caption, credit line, links to NASA's raw image page and full-resolution file, and an honest provenance label.
+- **Map** (`map.html`): every described photo plotted at the rover's position when it was taken, clustered markers (click for the thumbnail, sol, Grok description and a link to the image page), both rovers' full drive paths and current positions, Jezero / Gale / whole-planet presets, free NASA Trek Mars basemaps. Image pages link to it ("See on map") and show a small locator map. Positions come from NASA/JPL's public rover waypoint feeds (see [docs/map.md](docs/map.md)).
 - **RSS feed** (`feed.xml`), `sitemap.xml`, Open Graph tags, favicon, responsive, keyboard-accessible, dark, cinematic design. Image `alt` text is the description. Images are hot-linked from NASA and **never stored in this repo**.
 
 ## How descriptions are generated (honestly)
@@ -46,7 +48,8 @@ Python 3.11+, standard library only at runtime. Optional: `pip install -r requir
 python3 scripts/fetch.py                       # new metadata since last run (writes data/state.json)
 python3 scripts/prepare_batch.py               # fetch + write pending/<today>.json (the batch for the Grok Bot routine)
 python3 scripts/merge_results.py --no-push     # validate + merge results/<today>.json, rebuild index, commit locally
-python3 scripts/build_index.py                 # manifest, search shards, feed.xml, sitemap.xml
+python3 scripts/build_index.py                 # manifest, search shards, map.json, feed.xml, sitemap.xml
+python3 scripts/locate.py                      # refresh NASA rover waypoints, place new images on the map, rebuild map.json
 pytest                                         # tests (needs: pip install -r requirements-dev.txt)
 ```
 Without a results file, fetch and index still work and images simply show "Awaiting description". Nothing is ever faked.

@@ -61,9 +61,9 @@ def test_manifest_references_exist():
 
 def test_pages_feed_sitemap_and_assets():
     for page in ["index.html", "image.html", "about.html", ".nojekyll", "assets/style.css", "assets/app.js", "assets/image.js",
-                 "assets/search.js", "assets/common.js", "assets/favicon.svg", "assets/og.png", "feed.xml", "sitemap.xml", "LICENSE"]:
+                 "assets/search.js", "assets/common.js", "assets/map.js", "assets/map.css", "assets/vendor/leaflet.js", "assets/favicon.svg", "assets/og.png", "feed.xml", "sitemap.xml", "LICENSE"]:
         assert (ROOT / page).exists(), page
-    for page in ["index.html", "image.html", "about.html"]:
+    for page in ["index.html", "image.html", "about.html", "map.html"]:
         html = (ROOT / page).read_text()
         assert 'lang="en"' in html and "viewport" in html and "og:title" in html and "canonical" in html
         # relative paths only for local assets (so /mars-diary/ and a custom domain root both work)
@@ -78,7 +78,7 @@ def test_pages_feed_sitemap_and_assets():
 
 def test_no_binary_images_or_secrets_in_repo():
     bad = [p for p in ROOT.rglob("*") if p.is_file() and ".git" not in p.parts and "logs" not in p.parts
-           and p.suffix.lower() in (".jpg", ".jpeg", ".png", ".gif", ".webp") and p.name != "og.png" and "docs" not in p.parts]
+           and p.suffix.lower() in (".jpg", ".jpeg", ".png", ".gif", ".webp") and p.name != "og.png" and "docs" not in p.parts and "globe" not in p.parts]
     assert bad == []
     for p in ROOT.rglob("*"):
         if p.is_file() and p.suffix in (".py", ".js", ".md", ".yml", ".json", ".html", ".sh") and ".git" not in p.parts:

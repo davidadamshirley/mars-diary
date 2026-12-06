@@ -12,7 +12,7 @@
      "sky"
     ],
     "generated_at": "2026-12-06T05:00:26Z",
-    "label": "Sample description written for the demo \u2014 not Grok output",
+    "label": "Sample description written for the demo — not Grok output",
     "model": "n/a (written while viewing the image; not produced by the pipeline)",
     "provider": "sample",
     "quality": "partial",
@@ -27,14 +27,21 @@
     ],
     "text": "A grey image of two concentric rings: a bright outer ring, a dark ring and a bright central disc, with a few tiny dark specks. It looks like a calibration view of a sky-facing camera and shows no landscape."
    },
+   "drive": 0,
    "earth_date": "2026-11-07",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02032/ids/edr/browse/meda/WSM_2032_0847320424_000ECM_N0930000MEDA00000_0000LUJ01.png",
    "id": "perseverance-2032-WSM_2032_0847320424_000ECM_N0930000MEDA00000_0000LUJ",
    "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02032/ids/edr/browse/meda/WSM_2032_0847320424_000ECM_N0930000MEDA00000_0000LUJ01_800.jpg",
    "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02032/ids/edr/browse/meda/WSM_2032_0847320424_000ECM_N0930000MEDA00000_0000LUJ01_1200.jpg",
    "imageid": "WSM_2032_0847320424_000ECM_N0930000MEDA00000_0000LUJ",
+   "loc": {
+    "lat": 18.435594,
+    "lon": 77.233223,
+    "q": "exact"
+   },
    "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/WSM_2032_0847320424_000ECM_N0930000MEDA00000_0000LUJ",
    "rover": "perseverance",
+   "site": 93,
    "sol": 2032,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02032/ids/edr/browse/meda/WSM_2032_0847320424_000ECM_N0930000MEDA00000_0000LUJ01_320.jpg",
    "title": "Mars Perseverance Sol 2032: SkyCam Camera"
@@ -44,7 +51,7 @@
  "sol": 2032,
  "summary": {
   "generated_at": "2026-12-06T05:00:26Z",
-  "label": "Sample summary written for the demo \u2014 not Grok output",
+  "label": "Sample summary written for the demo — not Grok output",
   "provider": "sample",
   "source": "sample",
   "text": "One calibration-style picture from the sky-facing camera, showing concentric rings and no landscape."

@@ -9,6 +9,7 @@ rejected and reported, never merged. Then: rebuild the index, git add/commit/pul
 from __future__ import annotations
 
 import argparse
+import os
 import re
 import subprocess
 import sys
@@ -18,6 +19,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import build_index  # noqa: E402
+from mdlib import mapdata  # noqa: E402
 from mdlib.common import (FEATURE_VOCAB, QUALITIES, ROOT, load_config, load_sol, read_json,  # noqa: E402
                           resolve_dir, save_sol, split_id, utcnow_iso, write_json)
 
@@ -214,6 +216,10 @@ def run(root: Path, cfg: dict, dates: list[str] | None, *, push: bool = True, ru
         last = date
     if last is None:
         return status
+    if os.environ.get("NO_MAP_FETCH") != "1":
+        # Place images on the Mars map: refresh NASA rover waypoints (best effort) and locate new images.
+        mapdata.refresh_all(root, log=log)
+        log(f"map: located {mapdata.fill_locations(root, log=log)} images")
     m = build_index.build(root)
     log(f"index rebuilt: {m['total_images']} images, {m['described_images']} described")
     if total:

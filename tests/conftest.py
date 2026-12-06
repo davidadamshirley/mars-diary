@@ -40,3 +40,9 @@ def make_image(rover="perseverance", sol=100, n=1, camera="NAVCAM_LEFT", **kw):
          "nasa_url": "https://mars.nasa.gov/x", "credit": "NASA/JPL-Caltech"}
     d.update(kw)
     return d
+
+
+@pytest.fixture(autouse=True)
+def _no_map_network(monkeypatch):
+    """merge_results would otherwise download NASA rover waypoints; tests never touch the network."""
+    monkeypatch.setenv("NO_MAP_FETCH", "1")
