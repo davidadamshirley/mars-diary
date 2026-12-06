@@ -1,0 +1,75 @@
+{
+ "dust": {
+  "years": [
+   24,
+   25,
+   26,
+   27,
+   28,
+   29,
+   30,
+   31,
+   32,
+   33,
+   34,
+   35,
+   36
+  ],
+  "lat_res": 3,
+  "lon_res": 6,
+  "ls_res": 5,
+  "encode": "c = 10.2*(v/254)^2; 255 = nodata",
+  "cmax": 10.2,
+  "what": "IR 9.3 um absorption column dust optical depth normalised to 610 Pa (Montabone et al.)",
+  "file": "dust.bin.gz",
+  "dtype": "uint8",
+  "shape": [
+   13,
+   60,
+   60,
+   72
+  ]
+ },
+ "ice": {
+  "lat_max": 60,
+  "res": 0.25,
+  "layers": [
+   "0-1 m",
+   "1-5 m",
+   ">5 m"
+  ],
+  "encode": "Ci = (v-100)/100; 255 = not mapped",
+  "file": "ice.bin.gz",
+  "dtype": "uint8",
+  "shape": [
+   3,
+   480,
+   1440
+  ]
+ },
+ "surf": {
+  "res": 1,
+  "layers": [
+   "thermal inertia nightside (tiu)",
+   "albedo*500"
+  ],
+  "note": "0 = no data",
+  "file": "surf.bin.gz",
+  "dtype": "uint16",
+  "shape": [
+   2,
+   180,
+   360
+  ]
+ },
+ "topo": {
+  "res": 0.5,
+  "what": "MOLA elevation relative to the MOLA areoid, 0.5 deg block mean (m)",
+  "file": "topo.bin.gz",
+  "dtype": "int16",
+  "shape": [
+   360,
+   720
+  ]
+ }
+}
