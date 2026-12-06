@@ -73,14 +73,6 @@
     return MD.el('img', { src: src, alt: alt, loading: 'lazy', decoding: 'async', class: cls || null, referrerpolicy: 'no-referrer' });
   };
 
-  MD.mark = function (container, text, stemSet) {
-    if (!stemSet || !root.MDSearch) { container.textContent = text; return container; }
-    root.MDSearch.highlightPieces(text, stemSet).forEach(function (p) {
-      container.appendChild(p.hit ? MD.el('mark', { text: p.text }) : document.createTextNode(p.text));
-    });
-    return container;
-  };
-
   MD.footer = function () {
     var f = document.getElementById('site-footer');
     if (!f) return;

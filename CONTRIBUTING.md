@@ -1,6 +1,6 @@
 # Contributing to Mars Diary
 
-Thanks for helping! Good first contributions: fixing a wrong description, improving the search synonyms, adding camera names, improving accessibility, or tidying docs.
+Thanks for helping! Good first contributions: fixing a wrong description, adding camera names, improving accessibility, or tidying docs.
 
 ## Setup
 ```bash
@@ -15,7 +15,6 @@ No build step: the site is static HTML/JS and the pipeline is plain Python 3.11+
 - **No paid-API requirement.** The default path is the Grok Bot routine (`docs/grok-bot-routine.md`) using the owner's subscription. The xAI provider stays optional and off unless `XAI_API_KEY` is set.
 - **Never fake model output.** Every description records provider, model and timestamp. Hand-written examples must be `provider: "sample"` and are labelled as such on the site.
 - **Never commit secrets or images.** Images are hot-linked from NASA; keep binaries out of the repo.
-- Keep search stemming in `assets/search.js` and `scripts/mdlib/searchlib.py` identical; both are checked against `tests/fixtures/stem_vectors.json`.
 - Use relative paths in the site so it works under `/mars-diary/` and at a custom domain root.
 - `pending/` and `results/` are git-ignored working folders. Add or update tests with your change. Run `python3 scripts/build_index.py` after changing data and commit the result.
 

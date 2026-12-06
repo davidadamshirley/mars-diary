@@ -5,8 +5,6 @@ import xml.etree.ElementTree as ET
 import build_index
 from conftest import make_image
 from mdlib.common import save_sol
-from mdlib.searchlib import stem, token_string, tokenize
-from conftest import load_fixture
 
 
 def d(text, tags, provider="grok-bot", source="ai"):
@@ -24,15 +22,6 @@ def seed(root):
     save_sol(root, {"rover": "curiosity", "sol": 90, "earth_date": "2025-12-01", "images": [make_image("curiosity", 90, 5, camera="MAST_LEFT")]})
 
 
-def test_tokenisation():
-    for w, e in load_fixture("stem_vectors.json")["stem"]:
-        assert stem(w) == e, w
-    for text, e in load_fixture("stem_vectors.json")["tokenize"]:
-        assert " ".join(tokenize(text)) == e
-    assert token_string("Rocks rock ROCKS", "sand") == "rock sand"
-    assert tokenize("") == [] and tokenize(None) == []
-
-
 def test_build_creates_expected_files(tmp_root):
     seed(tmp_root)
     m = build_index.build(tmp_root, now="2026-01-05T00:00:00Z")
@@ -47,20 +36,7 @@ def test_build_creates_expected_files(tmp_root):
     card = latest["rovers"]["perseverance"][0]
     assert card["summary"]["text"].startswith("Busy") and 1 <= len(card["strip"]) <= 6
     assert card["strip"][0]["alt"] != ""                                       # alt text always present
-    shard = json.loads((idx / p["shards"][0]["file"]).read_text())
-    assert len(shard["docs"]) == 2
-    doc = next(x for x in shard["docs"] if x["c"] == "NAVCAM_LEFT")
-    assert "layer" in doc["t"].split() and "rippl" in doc["x"].split() and "navigation" in doc["k"].split()
-    assert next(x for x in shard["docs"] if x["c"] == "MCZ_LEFT")["p"] == 1       # sample flag
-
-
-def test_shards_split_by_sol_range(tmp_root):
-    for sol in (5, 150, 151):
-        save_sol(tmp_root, {"rover": "curiosity", "sol": sol, "earth_date": "2026-01-01", "images": [
-            make_image("curiosity", sol, 1, camera="MAHLI", description=d("A pebble on sand today.", ["pebble"]))]})
-    m = build_index.build(tmp_root)
-    shards = m["rovers"]["curiosity"]["shards"]
-    assert [(s["sol_min"], s["count"]) for s in shards] == [(0, 1), (100, 2)]
+    assert "shards" not in p and not list(idx.glob("search-*.json"))           # keyword search was removed
 
 
 def test_idempotent_and_timestamp_stable(tmp_root):

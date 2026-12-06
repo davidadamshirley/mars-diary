@@ -45,23 +45,20 @@ def test_rebuild_matches_committed_index(tmp_path):
         b = json.loads((ROOT / "data/index" / name).read_text())
         a.pop("generated_at"); b.pop("generated_at")
         assert a == b, f"{name} is stale: run python3 scripts/build_index.py"
-    for p in (ROOT / "data/index").glob("search-*.json"):
-        assert json.loads(p.read_text()) == json.loads((root / "data/index" / p.name).read_text())
+    assert not list((ROOT / "data/index").glob("search-*.json"))
 
 
 def test_manifest_references_exist():
     m = json.loads((ROOT / "data/index/manifest.json").read_text())
     for rover, r in m["rovers"].items():
         assert r["total"] == sum(s["count"] for s in r["sols"])
-        for s in r["shards"]:
-            assert (ROOT / "data/index" / s["file"]).exists()
         for s in r["sols"]:
             assert (ROOT / f"data/sols/{rover}/{s['sol']}.json").exists()
 
 
 def test_pages_feed_sitemap_and_assets():
     for page in ["index.html", "image.html", "about.html", ".nojekyll", "assets/style.css", "assets/app.js", "assets/image.js",
-                 "assets/search.js", "assets/common.js", "assets/map.js", "assets/map.css", "assets/vendor/leaflet.js", "globe.html", "assets/globe.js", "assets/globe.css", "assets/vendor/three/three.module.min.js", "assets/vendor/three/OrbitControls.js", "assets/globe/mars-color-2048.jpg", "assets/globe/mars-color-4096.jpg", "assets/globe/mars-height-1024.png", "assets/globe/mars-height-2048.png", "assets/favicon.svg", "assets/og.png", "feed.xml", "sitemap.xml", "LICENSE"]:
+                 "assets/common.js", "assets/map.js", "assets/map.css", "assets/vendor/leaflet.js", "globe.html", "assets/globe.js", "assets/globe.css", "assets/vendor/three/three.module.min.js", "assets/vendor/three/OrbitControls.js", "assets/globe/mars-color-2048.jpg", "assets/globe/mars-color-4096.jpg", "assets/globe/mars-height-1024.png", "assets/globe/mars-height-2048.png", "assets/favicon.svg", "assets/og.png", "feed.xml", "sitemap.xml", "LICENSE"]:
         assert (ROOT / page).exists(), page
     for page in ["index.html", "image.html", "about.html", "map.html", "globe.html"]:
         html = (ROOT / page).read_text()

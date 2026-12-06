@@ -1,21 +1,19 @@
-/* Mars Diary home: diary cards, plain-English search, filters, per-sol view. State lives in the URL. */
+/* Mars Diary home: diary cards, filters, per-sol view. State lives in the URL. */
 (function () {
   'use strict';
   var el = MD.el, $ = function (id) { return document.getElementById(id); };
-  var manifest, latest, state, shardCache = {}, solCache = {};
-  var PAGE = 48;
+  var manifest, latest, state, solCache = {};
 
   function readState() {
     var p = new URLSearchParams(location.search);
-    var s = { q: (p.get('q') || '').trim(), rover: p.get('rover') || '', camera: p.get('camera') || '',
-      min: p.get('min') || '', max: p.get('max') || '' };
+    var s = { rover: p.get('rover') || '', camera: p.get('camera') || '', min: p.get('min') || '', max: p.get('max') || '' };
     if (p.get('sol')) { s.min = s.max = p.get('sol'); }
     if (!MD.ROVER_NAMES[s.rover]) s.rover = '';
     return s;
   }
   function writeState(push) {
     var p = new URLSearchParams();
-    ['q', 'rover', 'camera', 'min', 'max'].forEach(function (k) { if (state[k] !== '' && state[k] != null) p.set(k, state[k]); });
+    ['rover', 'camera', 'min', 'max'].forEach(function (k) { if (state[k] !== '' && state[k] != null) p.set(k, state[k]); });
     var url = location.pathname.split('/').pop() + (p.toString() ? '?' + p.toString() : '');
     (push ? history.pushState : history.replaceState).call(history, null, '', url || 'index.html');
   }
@@ -27,7 +25,6 @@
   function rovers() { return state.rover ? [state.rover] : Object.keys(MD.ROVER_NAMES); }
 
   function syncControls() {
-    $('q').value = state.q;
     $('f-rover').value = state.rover;
     $('f-min').value = state.min; $('f-max').value = state.max;
     var sel = $('f-camera'), cams = {};
@@ -144,94 +141,48 @@
         root.appendChild(el('p', { class: 'prov' }, [el('span', { class: 'badge badge-' + (doc.summary.source === 'sample' ? 'sample' : 'ai'), text: doc.summary.source === 'sample' ? 'Sample summary' : 'Summary by Grok' })]));
       }
       var grid = el('div', { class: 'grid' }); root.appendChild(grid);
-      imgs.forEach(function (i) { grid.appendChild(resultCard({ i: i.id, s: i.sol, c: i.camera, u: i.thumb, d: i.description ? i.description.text : '', g: i.description ? i.description.tags : [], sample: i.description && i.description.source === 'sample', pending: !i.description }, null, rover)); });
+      imgs.forEach(function (i) { grid.appendChild(imageCard({ i: i.id, s: i.sol, c: i.camera, u: i.thumb, d: i.description ? i.description.text : '', g: i.description ? i.description.tags : [], sample: i.description && i.description.source === 'sample', pending: !i.description }, rover)); });
       $('status').textContent = imgs.length + ' images from Sol ' + sol;
     }).catch(function () {
       root.innerHTML = ''; root.appendChild(el('p', { class: 'muted', text: 'No saved images for Sol ' + sol + ' yet.' }));
     });
   }
 
-  /* ---------------------------------------------------------------- search */
-  function loadShards(rover) {
-    var shards = manifest.rovers[rover].shards.filter(function (s) {
-      var a = num(state.min), b = num(state.max);
-      return (a === null || s.sol_max >= a) && (b === null || s.sol_min <= b);
-    });
-    return Promise.all(shards.map(function (s) {
-      if (!shardCache[s.file]) shardCache[s.file] = MD.fetchJSON('data/index/' + s.file);
-      return shardCache[s.file];
-    })).then(function (parts) {
-      var docs = [];
-      parts.forEach(function (p) { p.docs.forEach(function (d) { d._rover = rover; docs.push(d); }); });
-      return docs;
-    });
-  }
-  function resultCard(d, stems, rover) {
-    var rv = rover || d._rover;
+  /* ------------------------------------------------------------ image card */
+  function imageCard(d, rover) {
     var a = el('a', { class: 'result', href: MD.imageHref(d.i) });
-    var fig = el('figure', {}, [el('div', { class: 'tile' }, [MD.lazyImg(d.u, d.d || ('Raw image from ' + MD.cameraName(manifest, rv, d.c)))])]);
+    var fig = el('figure', {}, [el('div', { class: 'tile' }, [MD.lazyImg(d.u, d.d || ('Raw image from ' + MD.cameraName(manifest, rover, d.c)))])]);
     var cap = el('figcaption', {});
-    cap.appendChild(el('div', { class: 'meta', text: MD.ROVER_NAMES[rv] + ' \u00b7 Sol ' + d.s + ' \u00b7 ' + MD.cameraName(manifest, rv, d.c) }));
-    if (d.d) { var p = el('p', {}); MD.mark(p, d.d.length > 170 ? d.d.slice(0, 167).replace(/\s+\S*$/, '') + '\u2026' : d.d, stems); cap.appendChild(p); }
+    cap.appendChild(el('div', { class: 'meta', text: MD.ROVER_NAMES[rover] + ' \u00b7 Sol ' + d.s + ' \u00b7 ' + MD.cameraName(manifest, rover, d.c) }));
+    if (d.d) cap.appendChild(el('p', { text: d.d.length > 170 ? d.d.slice(0, 167).replace(/\s+\S*$/, '') + '\u2026' : d.d }));
     else cap.appendChild(el('p', { class: 'muted', text: 'Awaiting description' }));
     if (d.sample || d.p) cap.appendChild(el('span', { class: 'badge badge-sample', text: 'Sample' }));
     fig.appendChild(cap); a.appendChild(fig);
     return MD.reveal(a);
   }
-  function runSearch() {
-    var root = $('content'); root.innerHTML = '<p class="loading">Searching…</p>';
-    var rs = rovers();
-    Promise.all(rs.map(loadShards)).then(function (lists) {
-      var docs = [].concat.apply([], lists);
-      var cams = cameraSet();
-      if (cams) docs = docs.filter(function (d) { return cams.has(d.c); });
-      docs = docs.filter(function (d) { return inRange(d.s); });
-      var res = MDSearch.search(docs, state.q);
-      var stems = MDSearch.highlightStems(res.groups);
-      root.innerHTML = '';
-      if (!res.groups.length) { root.appendChild(el('p', { class: 'muted', text: 'Type a few words, for example “layered rocks”.' })); $('status').textContent = ''; return; }
-      $('status').textContent = res.results.length + ' result' + (res.results.length === 1 ? '' : 's') + ' for “' + state.q + '”' + (res.partial ? ' (partial matches: no image matched every word)' : '');
-      if (!res.results.length) {
-        root.appendChild(el('div', { class: 'empty' }, [el('p', { text: 'Nothing matched. Try simpler words like “rocks”, “sand”, “sky” or “wheel”, or clear the filters.' })]));
-        return;
-      }
-      var grid = el('div', { class: 'grid' }); root.appendChild(grid);
-      var shown = 0, btn = el('button', { type: 'button', class: 'btn ghost more', text: 'Show more results' });
-      function more() {
-        res.results.slice(shown, shown + PAGE).forEach(function (r) { grid.appendChild(resultCard(r.doc, stems)); });
-        shown += PAGE; btn.hidden = shown >= res.results.length;
-      }
-      root.appendChild(btn); btn.addEventListener('click', more); more();
-    }).catch(function (e) { root.innerHTML = ''; root.appendChild(el('p', { class: 'muted', text: 'Search failed to load: ' + e.message })); });
-  }
 
   function render() {
     syncControls();
     var solView = state.min !== '' && state.min === state.max;
-    document.querySelector('.hero').classList.toggle('compact', !!(state.q || solView));
-    if (state.q) runSearch();
-    else if (state.min !== '' && state.min === state.max) renderSol();
+    document.querySelector('.hero').classList.toggle('compact', solView);
+    if (solView) renderSol();
     else renderDiary();
   }
   function apply(push) {
     writeState(push); render();
-    if (push && (state.q || state.min !== '' || state.rover || state.camera)) {
+    if (push && (state.min !== '' || state.rover || state.camera)) {
       var f = $('filters'); if (f && f.scrollIntoView) f.scrollIntoView({ behavior: 'auto', block: 'start' });
     }
   }
 
   function init() {
     state = readState();
-    $('search-form').addEventListener('submit', function (e) { e.preventDefault(); state.q = $('q').value.trim(); apply(true); });
-    Array.prototype.forEach.call(document.querySelectorAll('.suggest button'), function (b) {
-      b.addEventListener('click', function () { state.q = b.getAttribute('data-q'); apply(true); window.scrollTo({ top: 0 }); });
-    });
     $('f-rover').addEventListener('change', function () { state.rover = this.value; state.camera = ''; apply(true); });
     $('f-camera').addEventListener('change', function () { state.camera = this.value; apply(true); });
     ['f-min', 'f-max'].forEach(function (id) {
       $(id).addEventListener('change', function () { state.min = $('f-min').value; state.max = $('f-max').value; apply(true); });
     });
-    $('f-clear').addEventListener('click', function () { state = { q: '', rover: '', camera: '', min: '', max: '' }; apply(true); });
+    $('f-clear').addEventListener('click', function () { state = { rover: '', camera: '', min: '', max: '' }; apply(true); });
     window.addEventListener('popstate', function () { state = readState(); render(); });
     render();
   }

@@ -1,6 +1,6 @@
 # Mars Diary
 
-**An open, searchable, plain-English archive of NASA Perseverance and Curiosity raw rover images.** Every image gets a short plain-language description and tags written by Grok, so you can search for *"layered rocks"*, *"wheel tracks"* or *"the helicopter"* instead of camera codes.
+**An open, plain-English archive of NASA Perseverance and Curiosity raw rover images.** Every image gets a short plain-language description and tags written by Grok, so you can see at a glance what is in a frame, e.g. *"layered rocks"*, *"wheel tracks"* or *"the helicopter"* instead of camera codes.
 
 **Live site:** https://marsdiary.app (also at https://davidadamshirley.github.io/mars-diary/; setup in [docs/custom-domain.md](docs/custom-domain.md))
 
@@ -13,7 +13,6 @@
 
 ## What it does
 - **Diary view:** latest sols first, one card per rover per sol, with the Earth date, camera chips, a thumbnail strip and a one-paragraph summary.
-- **Plain-English search** that runs entirely in your browser (stemming-lite plus a small synonym list: *helicopter → Ingenuity*, *dust devil → whirlwind*), with highlighted results.
 - **Filters:** rover, camera, sol range. Per-sol pages list every saved image.
 - **Image pages** with the large image, description, tags, NASA caption, credit line, links to NASA's raw image page and full-resolution file, and an honest provenance label.
 - **Map** (`map.html`): every described photo plotted at the rover's position when it was taken, clustered markers (click for the thumbnail, sol, Grok description and a link to the image page), both rovers' full drive paths and current positions, Jezero / Gale / whole-planet presets, free NASA Trek Mars basemaps. A 3D globe (`globe.html`, three.js) shows the same photos and drive paths on real Mars imagery with exaggerated MOLA elevation, with fly-to buttons for Jezero, Gale, Olympus Mons and Valles Marineris. Image pages link to it ("See on map") and show a small locator map. Positions come from NASA/JPL's public rover waypoint feeds (see [docs/map.md](docs/map.md)).
@@ -42,7 +41,7 @@ flowchart LR
   B -->|prepare_batch.py<br/>up to 20 undescribed, varied| P[pending/YYYY-MM-DD.json]
   P -->|Grok Bot routine<br/>views each image, writes results| R[results/YYYY-MM-DD.json]
   R -->|merge_results.py<br/>strict validation| B
-  B -->|build_index.py| C[data/index manifest + latest + search shards<br/>feed.xml + sitemap.xml]
+  B -->|build_index.py| C[data/index manifest + latest<br/>feed.xml + sitemap.xml]
   C --> D[Static site on Vercel (marsdiary.app)<br/>also GitHub Pages at /mars-diary/]
   A -. hot-linked images .-> D
 ```
@@ -58,7 +57,7 @@ Python 3.11+, standard library only at runtime. Optional: `pip install -r requir
 python3 scripts/fetch.py                       # new metadata since last run (writes data/state.json)
 python3 scripts/prepare_batch.py               # fetch + write pending/<today>.json (the batch for the Grok Bot routine)
 python3 scripts/merge_results.py --no-push     # validate + merge results/<today>.json, rebuild index, commit locally
-python3 scripts/build_index.py                 # manifest, search shards, map.json, feed.xml, sitemap.xml
+python3 scripts/build_index.py                 # manifest, latest, map.json, feed.xml, sitemap.xml
 python3 scripts/make_timelapse.py --auto      # optional: timelapse of the newest drive sol (needs ffmpeg + Pillow; see docs/timelapse.md)
 python3 scripts/locate.py                      # refresh NASA rover waypoints, place new images on the map, rebuild map.json
 pytest                                         # tests (needs: pip install -r requirements-dev.txt)
@@ -91,7 +90,7 @@ A push does not by itself update https://marsdiary.app: Git auto-deploy is not l
 ## Controlling cost and growth
 - `fetch.max_per_rover_per_run` (default 40) and `fetch.max_per_camera_per_sol` (default 4) cap how many **new** images are kept. **Tradeoff:** NASA publishes hundreds to thousands of raw frames per sol, so this archive is a *sample*, not a complete mirror. Images that are not selected are not saved. Raise the caps if you have the capacity.
 - `grokbot.batch_size` (default 20) caps how many images go to the Grok Bot routine per day, so the archive grows slowly and within your subscription's limits.
-- Only described images are searchable. With the optional `xai` provider each image is one Grok vision call billed to your xAI account.
+- With the optional `xai` provider each image is one Grok vision call billed to your xAI account.
 - NASA's Perseverance feed ignores sol filters and the recent feed can have gaps, so the fetcher pages through newest-first and stops at the last sol it saw.
 
 ## Backfill
@@ -106,9 +105,8 @@ Rate limited, resumable (completed sols are recorded in `data/backfill.json`; `-
 ```
 data/state.json                  newest sol seen per rover (incremental fetch)
 data/sols/<rover>/<sol>.json     every saved image for that sol, with its description + provenance, and an optional sol summary
-data/index/manifest.json         sols per rover, counts, cameras, search shard list
+data/index/manifest.json         sols per rover, counts, cameras
 data/index/latest.json           recent diary cards for the home page
-data/index/search-<rover>-<start sol>.json   compact search shards (100 sols each; described images only)
 feed.xml  sitemap.xml            generated by build_index.py using site.json's base_url
 site.json                        base_url + title; change base_url when a custom domain is attached
 ```

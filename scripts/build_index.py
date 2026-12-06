@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the static site data from data/sols/**: manifest, latest.json, search shards,
+"""Build the static site data from data/sols/**: manifest, latest.json,
 feed.xml, sitemap.xml and the canonical/og meta tags. Idempotent; safe to re-run."""
 from __future__ import annotations
 
@@ -18,11 +18,9 @@ from mdlib import oddities  # noqa: E402
 from mdlib.cameras import ROVERS, camera_long_name, camera_name, provenance_label  # noqa: E402
 from mdlib import mapdata  # noqa: E402
 from mdlib.common import ROOT, iter_sol_docs, read_json, utcnow_iso, write_json  # noqa: E402
-from mdlib.searchlib import token_string  # noqa: E402
 
 LATEST_SOLS_PER_ROVER = 30
 STRIP_SIZE = 6
-SHARD_SOLS = 100
 FEED_ENTRIES = 30
 SITEMAP_MAX_IMAGES = 45000
 
@@ -32,7 +30,7 @@ def load_site(root: Path) -> dict:
     s.setdefault("base_url", "https://davidadamshirley.github.io/mars-diary/")
     s["base_url"] = s["base_url"].rstrip("/") + "/"
     s.setdefault("title", "Mars Diary")
-    s.setdefault("description", "A searchable, plain-English archive of NASA Perseverance and Curiosity raw rover images.")
+    s.setdefault("description", "An open, plain-English archive of NASA Perseverance and Curiosity raw rover images.")
     return s
 
 
@@ -71,18 +69,6 @@ def card_for(doc: dict) -> dict:
     return e
 
 
-def search_doc(im: dict) -> dict:
-    d = im["description"]
-    doc = {"i": im["id"], "s": im["sol"], "c": im["camera"], "u": im["thumb"], "d": d["text"],
-            "g": d.get("tags", []),
-            "t": token_string(" ".join(d.get("tags", [])), " ".join(d.get("features", []))),
-            "x": token_string(d["text"]),
-            "k": token_string(camera_long_name(im["camera"]), camera_name(im["camera"]), im.get("title", ""))}
-    if d.get("source") == "sample":
-        doc["p"] = 1  # flag: sample (hand-written) description
-    return doc
-
-
 def build(root: Path, *, now: str | None = None) -> dict:
     root = Path(root)
     now = now or utcnow_iso()
@@ -91,11 +77,8 @@ def build(root: Path, *, now: str | None = None) -> dict:
     all_cards: dict[str, list] = {}
     feed_items = []
     sitemap_images = []
-    # clear old shards so removed data does not linger
-    for old in idx.glob("search-*.json"):
-        old.unlink()
     for rover, meta in ROVERS.items():
-        sols, cameras, shards = [], {}, {}
+        sols, cameras = [], {}
         tot = desc = 0
         for doc in iter_sol_docs(root, rover):
             if not doc["images"]:
@@ -109,22 +92,16 @@ def build(root: Path, *, now: str | None = None) -> dict:
             all_cards.setdefault(rover, []).append(card_for(doc))
             for im in doc["images"]:
                 if described(im):
-                    shards.setdefault(doc["sol"] // SHARD_SOLS * SHARD_SOLS, []).append(search_doc(im))
                     sitemap_images.append((im["id"], doc.get("earth_date")))
                     if im["description"].get("source") == "sample":
                         manifest["sample_images"] += 1
             if e["described"] or doc.get("summary"):
                 feed_items.append((doc, e))
-        shard_meta = []
-        for start, docs in sorted(shards.items()):
-            fname = f"search-{rover}-{start:05d}.json"
-            write_json(idx / fname, {"rover": rover, "docs": docs})
-            shard_meta.append({"file": fname, "sol_min": start, "sol_max": start + SHARD_SOLS - 1, "count": len(docs)})
         sols.sort(key=lambda s: -s["sol"])
         manifest["rovers"][rover] = {
             "name": meta["name"], "mission": meta["mission"], "total": tot, "described": desc,
             "sol_min": min((s["sol"] for s in sols), default=None), "sol_max": max((s["sol"] for s in sols), default=None),
-            "sols": sols, "shards": shard_meta,
+            "sols": sols,
             "cameras": [{"code": c, "name": camera_name(c), "long_name": camera_long_name(c), "count": n}
                         for c, n in sorted(cameras.items(), key=lambda kv: -kv[1])]}
         manifest["total_images"] += tot
@@ -207,7 +184,7 @@ def build_sitemap(images: list, site: dict, now: str) -> str:
 # --------------------------------------------------------------------- html meta
 
 OG_RE = re.compile(r"<!--seo:start-->.*?<!--seo:end-->", re.S)
-PAGES = {"index.html": ("Mars Diary: plain-English search of Mars rover images", ""),
+PAGES = {"index.html": ("Mars Diary: what the Mars rovers saw today", ""),
          "about.html": ("About Mars Diary", "about.html"),
          "map.html": ("Map of where on Mars each photo was taken | Mars Diary", "map.html"),
          "globe.html": ("Mars globe: where on Mars each photo was taken | Mars Diary", "globe.html"),
