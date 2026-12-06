@@ -12,18 +12,18 @@
 .ss-veil { position: absolute; inset: 0; z-index: 1; pointer-events: none; background: linear-gradient(rgba(0,0,0,.35), rgba(0,0,0,0) 35%, rgba(0,0,0,0) 55%, rgba(0,0,0,.8)); }
 .ss-now { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; padding: 1rem 1.3rem; pointer-events: none; }
 .ss-now .meta { margin: 0; font: 400 .72rem var(--body); letter-spacing: .2em; color: #fff; text-shadow: 0 1px 8px #000; }
-.ss-kind { margin: .25rem 0 0; font: 400 .62rem var(--body); letter-spacing: .22em; text-transform: uppercase; color: #ccc; text-shadow: 0 1px 8px #000; }
+.ss-kind { margin: .25rem 0 0; font: 400 .72rem var(--body); letter-spacing: .22em; text-transform: uppercase; color: #ccc; text-shadow: 0 1px 8px #000; }
 .ss-start { position: absolute; inset: 0; z-index: 4; width: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .8rem;
   background: rgba(0,0,0,.45); border: 0; color: #fff; cursor: pointer; }
 .ss-start:hover { background: rgba(0,0,0,.3); color: #fff; }
 .ss-start-icon { display: grid; place-items: center; width: 4.6rem; height: 4.6rem; border: 1px solid var(--line-strong); border-radius: 50%; font-size: 1.3rem; padding-left: .25rem; }
-.ss-start small { font-size: .7rem; letter-spacing: .12em; color: #bbb; text-transform: none; }
+.ss-start small { font-size: .72rem; letter-spacing: .12em; color: #bbb; text-transform: none; }
 .ss-start[hidden] { display: none; }
 
 .ss-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.6rem; padding: 1.2rem 0; border-bottom: 1px solid var(--line); }
 .ss-controls .btn { padding: .7rem 1.5rem; min-height: 44px; }
 .ss-controls .btn:disabled { opacity: .4; cursor: default; }
-.ss-controls label { font: 400 .68rem var(--body); letter-spacing: .2em; display: inline-flex; align-items: center; gap: .6rem; color: #ddd; min-height: 44px; }
+.ss-controls label { font: 400 .72rem var(--body); letter-spacing: .2em; display: inline-flex; align-items: center; gap: .6rem; color: #ddd; min-height: 44px; }
 .ss-vol input { width: 8rem; accent-color: #fff; }
 .ss-toggle input { width: 1.1rem; height: 1.1rem; accent-color: #fff; }
 .ss-select select { background: #000; color: #fff; border: 1px solid var(--line-strong); padding: .55rem .6rem; font: 400 .8rem var(--body); letter-spacing: .08em; text-transform: none; min-height: 44px; }
@@ -33,10 +33,10 @@
 .ss-desc.muted { color: var(--muted); }
 .ss-layers { list-style: none; margin: .8rem 0; padding: 0; display: grid; gap: .55rem; }
 .ss-layers li { display: grid; grid-template-columns: 10.5rem 1fr auto; gap: .8rem; align-items: center; font-size: .9rem; }
-.ss-layers .nm { font: 400 .68rem var(--body); letter-spacing: .18em; text-transform: uppercase; }
+.ss-layers .nm { font: 400 .72rem var(--body); letter-spacing: .18em; text-transform: uppercase; }
 .ss-layers .bar { height: 2px; background: rgba(255,255,255,.15); position: relative; }
 .ss-layers .bar i { position: absolute; left: 0; top: 0; bottom: 0; background: #fff; }
-.ss-layers .tag { font: 400 .55rem var(--body); letter-spacing: .2em; border: 1px solid var(--line); padding: .15rem .45rem; color: #ccc; }
+.ss-layers .tag { font: 400 .72rem var(--body); letter-spacing: .2em; border: 1px solid var(--line); padding: .15rem .45rem; color: #ccc; }
 .ss-layers .tag.real { border-color: #fff; color: #000; background: #fff; }
 .ss-layers .why { grid-column: 1 / -1; color: var(--muted); font-size: .78rem; margin-top: -.35rem; }
 .fine { font-size: .78rem; color: var(--muted); }
@@ -49,7 +49,7 @@
 .ss-list button img { width: 100%; height: 100%; object-fit: cover; opacity: .75; }
 .ss-list button[aria-current="true"] { border-color: #fff; }
 .ss-list button[aria-current="true"] img { opacity: 1; }
-.ss-list .lab { position: absolute; left: 0; right: 0; bottom: 0; padding: .2rem .4rem; font: 400 .55rem var(--body); letter-spacing: .14em; text-align: left; color: #fff; background: linear-gradient(transparent, rgba(0,0,0,.85)); text-transform: uppercase; }
+.ss-list .lab { position: absolute; left: 0; right: 0; bottom: 0; padding: .2rem .4rem; font: 400 .72rem var(--body); letter-spacing: .14em; text-align: left; color: #fff; background: linear-gradient(transparent, rgba(0,0,0,.85)); text-transform: uppercase; }
 
 .ss-explain { max-width: 46rem; padding-top: 1rem; border-top: 1px solid var(--line); }
 .ss-explain p, .ss-explain li { color: #dcdcdc; }

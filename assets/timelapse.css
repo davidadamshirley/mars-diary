@@ -15,12 +15,12 @@
   display: grid; place-items: center; transition: opacity .25s; pointer-events: none; }
 .tl-play::before { content: ""; border-style: solid; border-width: .45rem 0 .45rem .75rem; border-color: transparent transparent transparent #fff; margin-left: .15rem; }
 .tl-card.playing .tl-play { opacity: 0; }
-.tl-tag { position: absolute; right: .8rem; top: .7rem; font: 400 .6rem var(--body); letter-spacing: .2em; text-transform: uppercase; color: rgba(255,255,255,.85); text-shadow: 0 0 6px #000; pointer-events: none; }
+.tl-tag { position: absolute; right: .8rem; top: .7rem; font: 400 .72rem var(--body); letter-spacing: .2em; text-transform: uppercase; color: rgba(255,255,255,.85); text-shadow: 0 0 6px #000; pointer-events: none; }
 .tl-card figcaption { padding: 1.1rem .2rem 0; }
 .tl-card h2 { font: 400 clamp(.95rem, 2.6vw, 1.2rem) var(--head); letter-spacing: .24em; text-transform: uppercase; margin: 0 0 .4rem; }
 .tl-card .meta { margin: 0 0 .8rem; }
 .tl-card p.cap { margin: 0 0 1rem; max-width: 62ch; font-size: .95rem; line-height: 1.55; color: #e2e2e2; }
-.tl-links { display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; margin: 0; font: 400 .65rem var(--body); letter-spacing: .2em; text-transform: uppercase; }
+.tl-links { display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; margin: 0; font: 400 .72rem var(--body); letter-spacing: .2em; text-transform: uppercase; }
 .tl-links a { color: #d8d8d8; text-decoration: none; border-bottom: 1px solid var(--line); padding-bottom: .15rem; }
 .tl-links a:hover { color: #fff; border-bottom-color: #fff; }
 @media (prefers-reduced-motion: reduce) { .tl-media video { scroll-behavior: auto; } }

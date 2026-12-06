@@ -332,10 +332,6 @@ HEAD = """<!doctype html>
 {body}
   </main>
 
-  <footer class="site-footer">
-    <p>Mars Diary · Built by David Adam Shirley (<a href="https://x.com/xdas83" rel="noopener">@xdas83</a>) · <a href="https://github.com/davidadamshirley/mars-diary" rel="noopener">Open source (MIT)</a> · not affiliated with NASA</p>
-    <p class="fine">Images: NASA/JPL-Caltech, raw and unprocessed. Descriptions and summaries written by Grok from NASA raw images; they are not NASA text. <a href="index.html">Diary</a> · <a href="../about.html">About</a> · <a href="../feed.xml">RSS</a></p>
-  </footer>
 </body>
 </html>
 """

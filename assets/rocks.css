@@ -17,13 +17,13 @@
 .rk-photo { display: block; background: #0b0b0b; }
 .rk-photo img { width: 100%; max-height: 60vh; object-fit: contain; margin: 0 auto; }
 .rk-body { padding: 1.2rem clamp(1rem, 3vw, 1.6rem) 1.6rem; min-width: 0; }
-.rk-meta { font: 400 .65rem var(--body); letter-spacing: .2em; text-transform: uppercase; color: var(--muted); margin: 0 0 .6rem; }
+.rk-meta { font: 400 .72rem var(--body); letter-spacing: .2em; text-transform: uppercase; color: var(--muted); margin: 0 0 .6rem; }
 .rk-desc { margin: 0 0 .8rem; color: #e2e2e2; font-size: 1rem; line-height: 1.5; }
-.rk-score { display: inline-block; font: 400 .65rem var(--body); letter-spacing: .18em; text-transform: uppercase; border: 1px solid var(--line-strong); padding: .3rem .6rem; margin: 0 0 .8rem; }
-.rk-credit { font: 400 .62rem var(--body); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 0 0 1.2rem; }
+.rk-score { display: inline-block; font: 400 .72rem var(--body); letter-spacing: .18em; text-transform: uppercase; border: 1px solid var(--line-strong); padding: .3rem .6rem; margin: 0 0 .8rem; }
+.rk-credit { font: 400 .72rem var(--body); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 0 0 1.2rem; }
 .rk-credit a { display: inline-flex; align-items: center; min-height: 44px; min-width: 44px; }
 
-.rk-form label { display: block; font: 400 .62rem var(--body); letter-spacing: .22em; color: var(--muted); margin-bottom: .4rem; }
+.rk-form label { display: block; font: 400 .72rem var(--body); letter-spacing: .22em; color: var(--muted); margin-bottom: .4rem; }
 .rk-row { display: flex; gap: .6rem; }
 .rk-row input { flex: 1 1 auto; min-width: 0; min-height: 44px; background: #000; color: #fff; border: 1px solid var(--line-strong); border-radius: 0; padding: .5rem .8rem; font: 300 1rem var(--body); }
 .rk-row input:disabled { opacity: .5; }
@@ -47,7 +47,7 @@
 .rk-hall li { justify-content: flex-start; padding: .5rem 0; }
 .rk-hall .rk-thumb { flex: 0 0 auto; display: block; width: 64px; height: 48px; background: #111; }
 .rk-hall .rk-thumb img { width: 64px; height: 48px; object-fit: cover; }
-.rk-votes { flex: 0 0 auto; font: 400 .65rem var(--body); letter-spacing: .18em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
+.rk-votes { flex: 0 0 auto; font: 400 .72rem var(--body); letter-spacing: .18em; text-transform: uppercase; color: var(--muted); white-space: nowrap; }
 
 .rk-rules ul { padding-left: 1.2rem; max-width: 52rem; }
 .rk-rules li { margin-bottom: .9rem; color: #dcdcdc; }

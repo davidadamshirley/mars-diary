@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write the one shared site navigation into every page (root *.html, plan/*.html, science/*.html and diary/*.html).
+"""Write the one shared site navigation and footer into every page (root *.html, plan/*.html, science/*.html and diary/*.html).
 
 The nav list lives here, once. Run after adding a page or changing the list:
 
@@ -7,7 +7,7 @@ The nav list lives here, once. Run after adding a page or changing the list:
     python3 scripts/sync_nav.py --check    # exit 1 if any page is out of date (used by tests/test_nav.py)
 
 To add a page: append it to NAV below, create the .html file, run this script. Styles are in assets/nav.css and
-the hamburger toggle in assets/nav.js; both are linked from every page by this script.
+the hamburger toggle and dropdowns in assets/nav.js; both are linked from every page by this script.
 
 The same NAV list also drives the homepage section badges (the pill row directly under the hero photo on
 index.html). New nav destinations appear there automatically. Optional category/icon overrides live in
@@ -24,43 +24,80 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 
-# (label, target page relative to the site root)
+# The nav. Each entry is (label, target) for a plain link, or (label, [children]) for a dropdown group; a child is
+# (label, target) or (label, target, badge_label). Targets are page paths relative to the site root.
+# A child with a badge_label gets a homepage badge (its own label if the badge_label is the empty string "").
+# Group hubs (Science hub, Plan hub) are listed as the first child so every page stays reachable without JavaScript.
 NAV = [
     ("Diary", "diary/index.html"),
-    ("Map", "map.html"),
-    ("Globe", "globe.html"),
-    ("Timelapse", "timelapse.html"),
+    ("Explore", [
+        ("Map", "map.html", ""),
+        ("Globe", "globe.html", ""),
+        ("Timelapse", "timelapse.html", ""),
+        ("Rovers", "rovers.html", ""),
+        ("Live window", "window.html", "Window"),
+        ("Listen", "soundscape.html", ""),
+    ]),
     ("Missions", "missions.html"),
-    ("Detective", "detective.html"),
-    ("Rocks", "rocks.html"),
-    ("Window", "window.html"),
-    ("Listen", "soundscape.html"),
-    ("Rovers", "rovers.html"),
-    ("Plan", "plan/index.html"),
-    ("Science", "science/index.html"),
+    ("Community", [
+        ("Detective", "detective.html", ""),
+        ("Name that rock", "rocks.html", "Rocks"),
+        ("Citizen science", "science/citizen.html", ""),
+    ]),
+    ("Science", [
+        ("Science hub", "science/index.html", "Science"),
+        ("Mars clock", "science/clock.html"),
+        ("Rover weather", "science/weather.html"),
+        ("Distance and climb", "science/traverse.html"),
+        ("Camera guide", "science/cameras.html"),
+        ("Dust and seasons", "science/seasons.html"),
+    ]),
+    ("Plan", [
+        ("Plan hub", "plan/index.html", "Plan"),
+        ("Landing scout", "plan/landing.html"),
+        ("Base planner", "plan/base.html"),
+        ("Trip planner", "plan/trip.html"),
+    ]),
     ("About", "about.html"),
-    ("RSS", "feed.xml"),
 ]
 # Pages that highlight a different nav item than their own file name (image pages belong to no item).
-CURRENT_OVERRIDE = {"index.html": None, "image.html": None, "plan/base.html": "plan/index.html", "plan/landing.html": "plan/index.html", "plan/trip.html": "plan/index.html",
-                    **{f"science/{n}.html": "science/index.html" for n in ("clock", "weather", "traverse", "cameras", "seasons", "citizen")}}
+CURRENT_OVERRIDE = {"index.html": None, "image.html": None}
+# Footer-only links (not in the main nav).
+FOOTER_LINKS = [("Diary", "diary/index.html"), ("Science", "science/index.html"), ("About", "about.html"), ("RSS", "feed.xml")]
+
+
+def nav_items():
+    """Flat list of (group label or None, label, target, badge_label or None) in nav order."""
+    out = []
+    for entry in NAV:
+        if isinstance(entry[1], str):
+            out.append((None, entry[0], entry[1], entry[0]))
+        else:
+            for ch in entry[1]:
+                badge = None if len(ch) < 3 else (ch[2] or ch[0])
+                out.append((entry[0], ch[0], ch[1], badge))
+    return out
+
+
+def nav_targets() -> list[str]:
+    return [t for _, _, t, _ in nav_items()]
+
+
+def badge_items():
+    """(badge label, target) for each destination that has a homepage badge, in nav order."""
+    return [(b, t) for _, _, t, b in nav_items() if b]
+
 
 # Homepage badge category by target path. Missing entries are inferred by badge_category().
 BADGE_CATEGORY = {
     "diary/index.html": "diary",
-    "map.html": "explore",
-    "globe.html": "explore",
-    "timelapse.html": "explore",
-    "rovers.html": "explore",
-    "window.html": "explore",
+    "map.html": "explore", "globe.html": "explore", "timelapse.html": "explore", "rovers.html": "explore", "window.html": "explore",
     "missions.html": "missions",
-    "detective.html": "community",
-    "rocks.html": "community",
+    "detective.html": "community", "rocks.html": "community", "science/citizen.html": "community",
     "soundscape.html": "listen",
     "plan/index.html": "plan",
     "science/index.html": "science",
-    "about.html": "about",
-    "feed.xml": "about",
+    "about.html": "about", "feed.xml": "about",
 }
 
 # 24x24 stroke fragments (viewBox 0 0 24 24). Keyed by a short icon id from badge_icon_key().
@@ -140,7 +177,7 @@ def badge_icon_key(label: str, target: str) -> str:
         "science": "science",
         "about": "about",
         "rss": "rss", "feed": "rss",
-        "name that rock": "rock", "name-that-rock": "rock", "rock": "rock",
+        "name that rock": "rock", "rocks": "rock", "name-that-rock": "rock", "rock": "rock",
         "citizen": "citizen", "citizen science": "citizen",
     }
     return aliases.get(l) or aliases.get(base) or "page"
@@ -149,7 +186,7 @@ def badge_icon_key(label: str, target: str) -> str:
 def badges_html() -> str:
     """Homepage pill row, one badge per NAV entry, always as a complete start/end block."""
     items = []
-    for label, target in NAV:
+    for label, target in badge_items():
         cat = badge_category(label, target)
         icon = BADGE_ICONS[badge_icon_key(label, target)]
         items.append(
@@ -182,19 +219,74 @@ def sync_badges(rel: str, text: str) -> str:
     return text[: m.end()] + "\n\n" + block + text[m.end() :]
 
 
+CHEVRON = '<svg class="nav-chev" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2 4.2 6 8l4-3.8" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+FOOTER_RE = re.compile(r'[ \t]*<footer\b[^>]*\bsite-footer\b[^>]*>.*?</footer>[ \t]*\n?', re.S)
+COMPACT_FOOTER_PAGES = {"window.html"}
+
+
+def current_target(rel: str):
+    if rel.startswith("diary/"):          # every dated entry highlights Diary
+        return "diary/index.html"
+    return CURRENT_OVERRIDE.get(rel, rel)
+
+
 def nav_html(rel: str, indent: str) -> str:
     here = posixpath.dirname(rel) or "."
-    current = CURRENT_OVERRIDE.get(rel, rel)
-    if rel.startswith("diary/"):          # every dated entry highlights Diary
-        current = "diary/index.html"
-    links = []
-    for label, target in NAV:
-        href = posixpath.relpath(target, here)
-        cur = ' aria-current="page"' if target == current else ""
-        links.append(f'<a href="{href}"{cur}>{label}</a>')
+    current = current_target(rel)
+    parts = []
+    for entry in NAV:
+        label = entry[0]
+        if isinstance(entry[1], str):
+            cur = ' aria-current="page"' if entry[1] == current else ""
+            parts.append(f'<a href="{posixpath.relpath(entry[1], here)}"{cur}>{label}</a>')
+            continue
+        gid = re.sub(r"[^a-z0-9]+", "-", label.lower()).strip("-")
+        has_cur = any(ch[1] == current for ch in entry[1])
+        links = "".join(
+            f'<a href="{posixpath.relpath(ch[1], here)}"' + (' aria-current="page"' if ch[1] == current else "") + f">{ch[0]}</a>"
+            for ch in entry[1])
+        parts.append(
+            f'<div class="nav-group" data-group="{gid}">'
+            f'<button class="nav-group-btn" type="button" id="navbtn-{gid}" aria-expanded="false" aria-controls="navpanel-{gid}"'
+            + (' aria-current="true"' if has_cur else "") + f">{label}{CHEVRON}</button>"
+            f'<div class="nav-panel" id="navpanel-{gid}" role="group" aria-labelledby="navbtn-{gid}" data-label="{label}">{links}</div></div>')
     toggle = (f'{indent}<button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">'
               '<span class="bar-line"></span><span class="bar-line"></span><span class="bar-line"></span></button>')
-    return f'\n{toggle}\n{indent}<nav id="site-nav" aria-label="Main">{"".join(links)}</nav>\n  '
+    return f'\n{toggle}\n{indent}<nav id="site-nav" aria-label="Main">{"".join(parts)}</nav>\n  '
+
+
+def footer_html(rel: str) -> str:
+    here = posixpath.dirname(rel) or "."
+    credit = ("Raw images and data: NASA/JPL-Caltech and the instrument teams credited on each page. Raw images are unprocessed. "
+              "This site is not affiliated with NASA and is not endorsed by NASA.")
+    links = " ".join(f'<a href="{posixpath.relpath(t, here)}">{l}</a>' for l, t in FOOTER_LINKS)
+    if rel in COMPACT_FOOTER_PAGES:
+        return ('  <footer id="site-footer" class="site-footer compact">\n'
+                '    <p>Images: NASA/JPL-Caltech · this site is not affiliated with NASA · '
+                f'<a href="{posixpath.relpath("about.html", here)}">About</a> · <a href="https://www.jpl.nasa.gov/jpl-image-use-policy" rel="noopener">Image use policy</a></p>\n'
+                '  </footer>\n')
+    return ('  <footer id="site-footer" class="site-footer">\n'
+            f'    <p class="foot-credit">{credit}</p>\n'
+            '    <p>Built by David Adam Shirley (<a href="https://x.com/xdas83" rel="noopener">@xdas83</a>) · descriptions by Grok · '
+            '<a href="https://github.com/davidadamshirley/mars-diary" rel="noopener">Open source (MIT)</a> · '
+            '<a href="https://www.jpl.nasa.gov/jpl-image-use-policy" rel="noopener">JPL image use policy</a></p>\n'
+            f'    <p class="foot-links">{links}</p>\n'
+            '  </footer>\n')
+
+
+def sync_footer(rel: str, text: str) -> str:
+    new = footer_html(rel)
+    if FOOTER_RE.search(text):
+        return FOOTER_RE.sub(lambda m: new, text, count=1)
+    i = text.find("</main>")
+    if i != -1:
+        i += len("</main>")
+        return text[:i] + "\n" + new.rstrip("\n") + text[i:]
+    i = text.rfind("</body>")
+    if i == -1:
+        raise SystemExit(f"{rel}: no </body>")
+    j = text.rfind("\n", 0, i) + 1
+    return text[:j] + new + text[j:]
 
 
 def sync_text(rel: str, text: str) -> str:
@@ -202,10 +294,9 @@ def sync_text(rel: str, text: str) -> str:
     if not m:
         raise SystemExit(f"{rel}: no <header class=\"site-header|bar\"> found")
     inner = NAV_PART_RE.sub("", m.group(2)).rstrip()
-    indent = "    " if 'class="bar"' in m.group(1) else "    "
-    if 'class="bar"' in m.group(1):
-        indent = "      "
-    new_header = m.group(1) + inner + nav_html(rel, indent) + ("  " if 'class="bar"' in m.group(1) else "") + m.group(3)
+    bar = 'class="bar"' in m.group(1)
+    indent = "      " if bar else "    "
+    new_header = m.group(1) + inner + nav_html(rel, indent) + ("  " if bar else "") + m.group(3)
     text = text[:m.start()] + new_header + text[m.end():]
     # head: nav.css + nav.js right after the page's main stylesheet (idempotent)
     pre = "../" if "/" in rel else ""
@@ -216,7 +307,7 @@ def sync_text(rel: str, text: str) -> str:
         text, n = CSS_LINK_RE.subn(add, text, count=1)
         if not n:
             raise SystemExit(f"{rel}: could not find the main stylesheet link")
-    return sync_badges(rel, text)
+    return sync_footer(rel, sync_badges(rel, text))
 
 
 def main(argv=None) -> int:

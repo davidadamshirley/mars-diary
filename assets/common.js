@@ -75,8 +75,7 @@
 
   MD.footer = function () {
     var f = document.getElementById('site-footer');
-    if (!f) return;
-    f.innerHTML = '';
+    if (!f || f.children.length) return;   // normally written statically by scripts/sync_nav.py; this is only a fallback
     f.appendChild(MD.el('p', {}, [
       'Built by David Adam Shirley · descriptions by Grok · ',
       MD.el('a', { href: 'https://x.com/xdas83', rel: 'noopener', text: '@xdas83' }), ' · ',

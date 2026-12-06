@@ -25,11 +25,11 @@
 .sci .big { font: 300 clamp(2.2rem, 12vw, 4.4rem)/1 var(--head); letter-spacing: .06em; font-variant-numeric: tabular-nums; margin: .2rem 0 .4rem; }
 .sci .mid { font: 300 clamp(1.6rem, 7vw, 2.4rem)/1.1 var(--head); letter-spacing: .05em; font-variant-numeric: tabular-nums; }
 .sci .kv { display: grid; grid-template-columns: minmax(6.5rem, 1fr) auto; gap: .45rem 1rem; margin: .8rem 0 0; font-size: .95rem; }
-.sci .kv dt { font: 400 .7rem var(--body); letter-spacing: .16em; color: var(--muted); align-self: center; }
+.sci .kv dt { font: 400 .72rem var(--body); letter-spacing: .16em; color: var(--muted); align-self: center; }
 .sci .kv dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
 
 /* Provenance badges */
-.sci .tag { display: inline-block; font: 500 .62rem var(--body); letter-spacing: .16em; text-transform: uppercase; border: 1px solid var(--line-strong);
+.sci .tag { display: inline-block; font: 500 .72rem var(--body); letter-spacing: .16em; text-transform: uppercase; border: 1px solid var(--line-strong);
   border-radius: 999px; padding: .2rem .55rem; margin: 0 .35rem .35rem 0; vertical-align: middle; white-space: nowrap; }
 .sci .tag.measured { border-color: var(--ok); color: var(--ok); }
 .sci .tag.computed { border-color: var(--accent-2); color: var(--accent-2); }
@@ -42,7 +42,7 @@
 
 /* Tabs / toggles: 44px tap targets */
 .sci .seg { display: inline-flex; border: 1px solid var(--line-strong); border-radius: 999px; overflow: hidden; margin: 0 0 1rem; }
-.sci .seg button { border: 0; border-radius: 0; min-height: 44px; min-width: 44px; padding: 0 1rem; font-size: .7rem; }
+.sci .seg button { border: 0; border-radius: 0; min-height: 44px; min-width: 44px; padding: 0 1rem; font-size: .72rem; }
 .sci .seg button[aria-pressed="true"] { background: #fff; color: #000; }
 .sci .btn, .sci button { min-height: 44px; }
 .sci .links { list-style: none; padding: 0; margin: .4rem 0 0; }
@@ -54,7 +54,7 @@
 .sci table { border-collapse: collapse; width: 100%; font-size: .9rem; font-variant-numeric: tabular-nums; }
 .sci th, .sci td { padding: .6rem .7rem; text-align: right; border-bottom: 1px solid var(--line); white-space: nowrap; }
 .sci th:first-child, .sci td:first-child { text-align: left; }
-.sci th { font: 400 .66rem var(--body); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+.sci th { font: 400 .72rem var(--body); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
 .sci tr:last-child td { border-bottom: 0; }
 
 /* Charts */

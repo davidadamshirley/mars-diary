@@ -85,7 +85,7 @@ def test_page_wiring_credit_unofficial_note_and_nav():
     assert "Name That Rock" in html and "Unofficial" in html
     assert "NASA&rsquo;s science teams name the rocks and targets they study themselves" in html
     assert 'src="assets/rocks.js"' in html and 'href="assets/rocks.css"' in html
-    assert '<a href="rocks.html" aria-current="page">Rocks</a>' in html
+    assert '<a href="rocks.html" aria-current="page">Name that rock</a>' in html
     assert "not affiliated with NASA" in html
     js = (ROOT / "assets/rocks.js").read_text(encoding="utf-8")
     assert "textContent" in js and "innerHTML" not in js.replace("MD.footer", "")        # names are never inserted as HTML

@@ -31,13 +31,13 @@
 }
 .m-filter-row { display: flex; flex-wrap: wrap; gap: .5rem .55rem; align-items: center; }
 .m-filter-row .lab {
-  flex: 0 0 6.5rem; font: 400 .62rem var(--body); letter-spacing: .2em;
+  flex: 0 0 6.5rem; font: 400 .72rem var(--body); letter-spacing: .2em;
   text-transform: uppercase; color: var(--muted);
 }
 .m-chip {
   appearance: none; background: transparent; color: #e8e8e8;
   border: 1px solid var(--line); border-radius: 999px;
-  padding: .32rem .8rem; font: 400 .68rem var(--body); letter-spacing: .14em;
+  padding: .32rem .8rem; font: 400 .72rem var(--body); letter-spacing: .14em;
   text-transform: uppercase; cursor: pointer; display: inline-flex;
   align-items: center; gap: .4rem; line-height: 1.2;
 }
@@ -69,12 +69,12 @@
 }
 .tl-win span {
   position: absolute; top: 0; left: 50%; transform: translateX(-50%);
-  font: 400 .58rem var(--body); letter-spacing: .14em; text-transform: uppercase; color: #e0b08a;
+  font: 400 .72rem var(--body); letter-spacing: .14em; text-transform: uppercase; color: #e0b08a;
   white-space: nowrap;
 }
 .tl-year {
   position: absolute; top: 0; bottom: 0; transform: translateX(-50%);
-  font: 400 .62rem var(--body); letter-spacing: .18em; text-transform: uppercase; color: var(--muted);
+  font: 400 .72rem var(--body); letter-spacing: .18em; text-transform: uppercase; color: var(--muted);
   border-left: 1px solid rgba(255,255,255,.08); padding: .35rem 0 0 .45rem;
 }
 .tl-year:first-child { border-left: 0; }
@@ -85,7 +85,7 @@
 }
 .tl-today span {
   position: absolute; bottom: 0; left: .4rem; white-space: nowrap;
-  font: 400 .55rem var(--body); letter-spacing: .16em; text-transform: uppercase; color: #fff;
+  font: 400 .72rem var(--body); letter-spacing: .16em; text-transform: uppercase; color: #fff;
 }
 .tl-rows { display: flex; flex-direction: column; gap: .42rem; }
 .tl-row {
@@ -95,7 +95,7 @@
 .tl-row:hover .tl-bar, .tl-row:focus-visible .tl-bar { filter: brightness(1.18); }
 .tl-label {
   display: flex; align-items: center; gap: .4rem; justify-content: flex-end;
-  font: 400 .68rem var(--body); letter-spacing: .08em; text-transform: uppercase;
+  font: 400 .72rem var(--body); letter-spacing: .08em; text-transform: uppercase;
   white-space: nowrap; overflow: hidden;
 }
 .tl-label .name { overflow: hidden; text-overflow: ellipsis; }
@@ -110,7 +110,7 @@
 .tl-row.is-cancelled .tl-bar { opacity: .35; }
 .tl-row.is-hidden { display: none; }
 .tl-end {
-  font: 400 .55rem var(--body); letter-spacing: .12em; text-transform: uppercase; color: var(--muted);
+  font: 400 .72rem var(--body); letter-spacing: .12em; text-transform: uppercase; color: var(--muted);
   white-space: nowrap;
 }
 .tl-status { justify-self: start; }
@@ -132,17 +132,17 @@
 .m-card-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: .6rem 1rem; }
 .m-card-top > div:first-child { flex: 1 1 11rem; min-width: 0; }
 .m-card h2 { font-size: 1.55rem; letter-spacing: .14em; margin: .2rem 0 0; }
-.m-card .sub { color: var(--muted); font: 400 .68rem var(--body); letter-spacing: .16em; text-transform: uppercase; margin: 0; }
+.m-card .sub { color: var(--muted); font: 400 .72rem var(--body); letter-spacing: .16em; text-transform: uppercase; margin: 0; }
 .m-card .goal { margin: .2rem 0 0; color: #ececec; }
 .m-card .notes { margin: 0; color: #bdbdbd; font-size: .95rem; }
 .m-meta { display: grid; gap: .55rem 1.2rem; margin: .3rem 0; }
 @media (min-width: 540px) { .m-meta { grid-template-columns: 1fr 1fr; } }
 .m-meta div { border-top: 1px solid var(--line); padding-top: .45rem; }
-.m-meta dt { font: 400 .58rem var(--body); letter-spacing: .18em; color: var(--muted); margin: 0 0 .15rem; }
+.m-meta dt { font: 400 .72rem var(--body); letter-spacing: .18em; color: var(--muted); margin: 0 0 .15rem; }
 .m-meta dd { margin: 0; font-size: .95rem; color: #e8e8e8; }
 .m-meta .maybe { color: #e8b86d; }
 .pill {
-  display: inline-block; font: 400 .58rem var(--body); letter-spacing: .16em;
+  display: inline-block; font: 400 .72rem var(--body); letter-spacing: .16em;
   text-transform: uppercase; border: 1px solid var(--line); padding: .22rem .55rem; color: #ddd;
   white-space: nowrap;
 }
@@ -163,7 +163,7 @@
   max-width: var(--max); margin: 2.4rem auto 0; color: #bdbdbd; font-size: .88rem;
 }
 .m-legend h2, .m-credit h2 {
-  font: 400 .7rem var(--body); letter-spacing: .22em; margin: 0 0 .8rem;
+  font: 400 .72rem var(--body); letter-spacing: .22em; margin: 0 0 .8rem;
   padding-top: 1.4rem; border-top: 1px solid var(--line);
 }
 .m-legend ul { margin: 0; padding-left: 1.2rem; }

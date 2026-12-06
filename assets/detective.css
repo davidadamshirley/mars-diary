@@ -15,12 +15,12 @@
 .det-card { display: grid; gap: 0; border: 1px solid var(--line); background: #050505; }
 .det-photo { display: block; background: #0b0b0b; position: relative; }
 .det-photo img { width: 100%; max-height: 72vh; object-fit: contain; margin: 0 auto; }
-.det-rank { position: absolute; left: 0; top: 0; background: #000; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: .4rem .9rem; font: 400 .65rem var(--body); letter-spacing: .24em; text-transform: uppercase; }
+.det-rank { position: absolute; left: 0; top: 0; background: #000; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: .4rem .9rem; font: 400 .72rem var(--body); letter-spacing: .24em; text-transform: uppercase; }
 .det-body { padding: 1.6rem clamp(1.1rem, 3vw, 2.2rem) 2rem; }
-.det-meta { font: 400 .65rem var(--body); letter-spacing: .2em; text-transform: uppercase; color: var(--muted); margin: 0 0 1rem; }
+.det-meta { font: 400 .72rem var(--body); letter-spacing: .2em; text-transform: uppercase; color: var(--muted); margin: 0 0 1rem; }
 .det-meta a { color: inherit; }
 .det-reason { font: 300 clamp(1.25rem, 3vw, 1.8rem)/1.35 var(--body); margin: 0 0 1.6rem; max-width: 32em; }
-.det-score { display: inline-block; font: 400 .65rem var(--body); letter-spacing: .24em; text-transform: uppercase; margin: 0 0 .8rem; border: 1px solid var(--line-strong); padding: .3rem .7rem; }
+.det-score { display: inline-block; font: 400 .72rem var(--body); letter-spacing: .24em; text-transform: uppercase; margin: 0 0 .8rem; border: 1px solid var(--line-strong); padding: .3rem .7rem; }
 .det-score b { font: 400 1.1rem var(--head); letter-spacing: .1em; margin-left: .4rem; }
 
 .det-vote { display: flex; flex-wrap: wrap; gap: .8rem; margin: 1.4rem 0 .8rem; }
@@ -29,24 +29,24 @@
 .det-vote button:disabled { opacity: .45; cursor: default; }
 .det-vote button[aria-pressed="true"]:disabled { opacity: 1; }
 .det-tags { display: flex; flex-wrap: wrap; gap: .5rem .7rem; list-style: none; padding: 0; margin: 0 0 .4rem; }
-.det-tags button { padding: .4rem .8rem; font-size: .6rem; letter-spacing: .16em; border-color: var(--line); color: #d0d0d0; text-transform: uppercase; }
+.det-tags button { padding: .4rem .8rem; font-size: .72rem; letter-spacing: .16em; border-color: var(--line); color: #d0d0d0; text-transform: uppercase; }
 .det-tags button[aria-pressed="true"] { border-color: #fff; background: #fff; color: #000; }
 .det-tags button:disabled { opacity: .45; cursor: default; }
 .det-help { font-size: .8rem; color: var(--muted); margin: .2rem 0 0; min-height: 1.2rem; }
 
 .det-compare { margin: 1.8rem 0 0; display: grid; gap: .9rem; }
 .det-row { display: grid; grid-template-columns: 4.6rem 1fr; align-items: center; gap: 1rem; }
-.det-row > span { font: 400 .62rem var(--body); letter-spacing: .22em; text-transform: uppercase; color: var(--muted); }
+.det-row > span { font: 400 .72rem var(--body); letter-spacing: .22em; text-transform: uppercase; color: var(--muted); }
 .det-bar { position: relative; height: 1.5rem; background: #1a1a1a; display: flex; overflow: hidden; border: 1px solid var(--line); }
 .det-bar i { display: block; height: 100%; }
 .det-bar .yes { background: #fff; }
 .det-bar .no { background: #555; }
 .det-bar .grok { background: #fff; }
-.det-bar em { position: absolute; left: .6rem; top: 0; font: 400 .62rem/1.5rem var(--body); font-style: normal; letter-spacing: .16em; mix-blend-mode: difference; color: #fff; text-transform: uppercase; }
+.det-bar em { position: absolute; left: .6rem; top: 0; font: 400 .72rem/1.5rem var(--body); font-style: normal; letter-spacing: .16em; mix-blend-mode: difference; color: #fff; text-transform: uppercase; }
 .det-crowdtags { font-size: .8rem; color: var(--muted); margin: .5rem 0 0; }
 
 .det-table { width: 100%; border-collapse: collapse; }
-.det-table th { font: 400 .6rem var(--body); letter-spacing: .22em; text-transform: uppercase; color: var(--muted); text-align: left; padding: .6rem .8rem .6rem 0; border-bottom: 1px solid var(--line-strong); }
+.det-table th { font: 400 .72rem var(--body); letter-spacing: .22em; text-transform: uppercase; color: var(--muted); text-align: left; padding: .6rem .8rem .6rem 0; border-bottom: 1px solid var(--line-strong); }
 .det-table td { padding: .8rem .8rem .8rem 0; border-bottom: 1px solid var(--line); vertical-align: middle; font-size: .95rem; }
 .det-table img { width: 96px; height: 72px; object-fit: cover; background: #111; }
 .det-table .num { font-variant-numeric: tabular-nums; white-space: nowrap; }
