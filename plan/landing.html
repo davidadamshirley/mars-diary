@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Starship Landing Site Scout | Mars Diary</title>
+  <meta name="description" content="An open screening tool that ranks candidate Starship landing sites on Mars from public orbital data: elevation, slope, relief, subsurface ice and sunlight. Adjust the weights and see the ranking change.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://marsdiary.app/plan/landing.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mars Diary">
+  <meta property="og:title" content="Starship Landing Site Scout | Mars Diary">
+  <meta property="og:description" content="An open screening tool that ranks candidate Starship landing sites on Mars from public orbital data: elevation, slope, relief, subsurface ice and sunlight. Adjust the weights and see the ranking change.">
+  <meta property="og:url" content="https://marsdiary.app/plan/landing.html">
+  <meta property="og:image" content="https://marsdiary.app/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500&family=Barlow+Condensed:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="../assets/style.css">
+  <link rel="stylesheet" href="../assets/vendor/leaflet.css">
+  <link rel="stylesheet" href="../assets/plan/plan.css">
+  <link rel="stylesheet" href="../assets/plan/landing.css">
+  <script>document.documentElement.className="js"</script>
+</head>
+<body class="plan-page scout-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header solid">
+    <a class="brand" href="../index.html" aria-label="Mars Diary home">
+      <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#fff" stroke-width="1.2"/><path d="M5 20c6-3 10 2 22-3" fill="none" stroke="#fff" stroke-width="1.2"/></svg>
+      <span>Mars Diary</span>
+    </a>
+    <nav aria-label="Main"><a href="../index.html">Diary</a><a href="../map.html">Map</a><a href="../timelapse.html">Timelapse</a><a href="../missions.html">Missions</a><a href="index.html" aria-current="page">Plan</a><a href="../detective.html">Detective</a><a href="../window.html">Window</a><a href="../soundscape.html">Listen</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <div class="scout-intro">
+      <p class="eyebrow">Plan &middot; Starship landing sites</p>
+      <h1>Landing Site Scout</h1>
+      <p class="lede">Rank the candidate sites for the first Starship landings on Mars by what matters to you. Everything is computed in your browser from public orbital data. This is a screening tool, not a mission decision: <a href="#method">read the methodology</a> for what it does and does not cover.</p>
+      <noscript><p class="lede">The scout needs JavaScript. The <a href="../data/plan/landing/sites.json">site data</a> and <a href="#method">methodology</a> are readable without it.</p></noscript>
+    </div>
+
+    <div class="scout-map">
+      <div id="map" role="application" aria-label="Map of Mars with candidate landing sites and an optional suitability heatmap"></div>
+      <section id="panel" class="panel" aria-labelledby="panel-title">
+        <div class="panel-bar">
+          <h2 id="panel-title">Weights &amp; layers</h2>
+          <button type="button" id="panel-toggle" class="panel-toggle" aria-expanded="true" aria-controls="panel-body" aria-label="Collapse controls">&minus;</button>
+        </div>
+        <div id="panel-body" class="panel-body">
+          <fieldset class="sliders"><legend>Importance (0&ndash;100)</legend>
+            <div class="sl"><label for="w-safety">Landing safety</label><output id="o-w-safety" for="w-safety">40</output><input id="w-safety" type="range" min="0" max="100" step="1" value="40" data-def="40"></div>
+            <div class="sl"><label for="w-ice">Ice resources</label><output id="o-w-ice" for="w-ice">30</output><input id="w-ice" type="range" min="0" max="100" step="1" value="30" data-def="30"></div>
+            <div class="sl"><label for="w-power">Solar power</label><output id="o-w-power" for="w-power">20</output><input id="w-power" type="range" min="0" max="100" step="1" value="20" data-def="20"></div>
+            <div class="sl"><label for="w-study">Study depth</label><output id="o-w-study" for="w-study">10</output><input id="w-study" type="range" min="0" max="100" step="1" value="10" data-def="10"></div>
+          </fieldset>
+          <details class="adv"><summary>Advanced: safety sub-weights</summary>
+            <div class="sl"><label for="s-elevation">Elevation</label><output id="o-s-elevation" for="s-elevation">50</output><input id="s-elevation" type="range" min="0" max="100" step="1" value="50" data-def="50"></div>
+            <div class="sl"><label for="s-slope">Slope</label><output id="o-s-slope" for="s-slope">30</output><input id="s-slope" type="range" min="0" max="100" step="1" value="30" data-def="30"></div>
+            <div class="sl"><label for="s-relief">Relief</label><output id="o-s-relief" for="s-relief">20</output><input id="s-relief" type="range" min="0" max="100" step="1" value="20" data-def="20"></div>
+          </details>
+          <div class="grp"><button type="button" id="reset">Reset weights</button></div>
+          <div class="grp"><label for="layer">Map layer</label>
+            <select id="layer"><option value="off">Off</option><option value="combined" selected>Combined score</option><option value="elevation">Elevation</option><option value="slope">Slope</option><option value="relief">Relief (0.5&deg; cell)</option><option value="ice">Ice</option><option value="power">Solar power</option></select></div>
+          <div class="legend" aria-hidden="true"><span>low</span><i id="legend-bar"></i><span>high</span></div>
+          <p class="fine" id="layer-note">Heatmap: 0.5&deg; (~30 km) cells, 60&deg;S&ndash;60&deg;N only (the SWIM ice-map coverage). Study depth is not mapped. Hatched bands are outside coverage.</p>
+          <label class="chk"><input type="checkbox" id="show-ref"> Show past landers for comparison</label>
+          <div class="grp" role="group" aria-label="Fly to"><button type="button" data-fly="AP">Arcadia</button><button type="button" data-fly="EM">Erebus</button><button type="button" data-fly="PM">Phlegra</button><button type="button" data-fly="all">All</button></div>
+          <div class="grp" role="group" aria-label="Basemap"><button type="button" class="chip" data-base="viking" aria-pressed="true">Viking colour</button><button type="button" class="chip" data-base="mola" aria-pressed="false">MOLA elevation</button></div>
+          <ul class="key" aria-label="Marker colours"><li><i class="mk g-starship-primary"></i>Starship prime</li><li><i class="mk g-starship-secondary"></i>Starship secondary</li><li><i class="mk g-human-ez"></i>NASA 2015 EZ</li><li><i class="mk g-reference"></i>Past lander</li></ul>
+        </div>
+      </section>
+      <div id="map-msg" class="map-msg" role="status" hidden></div>
+      <div id="map-sel" class="map-sel" hidden></div>
+    </div>
+
+    <p id="live" class="sr-only" aria-live="polite"></p>
+    <section class="ranked" aria-labelledby="rank-title">
+      <div class="rank-head"><h2 id="rank-title">Ranked sites</h2><p id="rank-sum" class="muted"></p></div>
+      <p id="load-msg" class="muted" role="status">Loading site data&hellip;</p>
+      <ol id="cards" class="cards"></ol>
+    </section>
+
+    <div id="cmp-bar" class="cmp-bar" hidden><span id="cmp-count"></span><button type="button" id="cmp-open" aria-controls="cmp" aria-expanded="false">Compare (<span id="cmp-n">0</span>)</button><button type="button" id="cmp-clear">Clear</button></div>
+    <section id="cmp" class="cmp" role="dialog" aria-modal="false" aria-labelledby="cmp-title" tabindex="-1" hidden>
+      <div class="cmp-head"><h2 id="cmp-title">Compare sites</h2><button type="button" id="cmp-close">Close</button></div>
+      <div id="cmp-body"></div>
+    </section>
+
+    <section id="method" class="method" aria-labelledby="method-title">
+      <h2 id="method-title">Methodology</h2>
+      <h3>What this is</h3>
+      <p>An open screening tool built from public orbital data. It ranks a short list of candidate sites using a few numbers that are easy to compute globally. It is not a mission decision. Real Starship site selection needs slopes at 10 m scale, HiRISE rock counts, radar reflectivity and load-bearing checks, none of which are fully covered here.</p>
+      <h3>Scoring</h3>
+      <p>Each factor is turned into a score from 0 (worst) to 1 (best). You set four group weights (defaults: landing safety 40, ice resources 30, solar power 20, study depth 10). Safety is the weighted mean of its available sub-scores using the sub-weights (defaults: elevation 50, slope 30, relief 20).</p>
+      <pre class="formula">safety = &Sigma;(w_sub &middot; score_sub) / &Sigma;(w_sub)   over sub-scores that exist
+total  = &Sigma;(W_g &middot; score_g) / &Sigma;(W_g over groups with a score) &times; 100   (1 decimal)</pre>
+      <p>A factor with no data is skipped and the remaining weights are renormalised; each card says which factor was missing (for example, ice is missing for Phoenix because it lies outside SWIM coverage).</p>
+      <dl class="defs">
+        <dt>Elevation</dt><dd><code>clamp((&minus;1000 &minus; elev_m) / 3000)</code>: &minus;1 km scores 0, &minus;4 km scores 1. Starship selection used sites below &minus;2 km, with below &minus;3 km preferred (Golombek et al. 2021). Lower is better because there is more atmosphere to slow the vehicle. Source: MOLA.</dd>
+        <dt>Slope</dt><dd><code>clamp(1 &minus; meanSlope / 3&deg;)</code> where meanSlope is the mean slope within 10 km of the site, from MOLA at 16 pixels per degree (about a 3.7 km baseline). This is <strong>not</strong> the 10 m-scale slope that Starship requires (under 5&deg;); a smooth plain can look gentle at 3.7 km and still be rough at 10 m, and the reverse.</dd>
+        <dt>Relief</dt><dd><code>clamp(1 &minus; relief / 1000 m)</code>: elevation range within 10 km of the site. In the heatmap, relief is computed per 0.5&deg; cell, so it is harsher than the per-site 10 km value.</dd>
+        <dt>Ice</dt><dd><code>clamp(0.5&middot;Ci(0&ndash;1 m) + 0.3&middot;Ci(1&ndash;5 m) + 0.2&middot;Ci(&gt;5 m), 0..1)</code> using the maximum SWIM ice consistency within 10 km of the site. Ci runs from &minus;1 to +1; positive means the datasets are consistent with ice at that depth. Shallower ice is weighted more because it is easier to reach.</dd>
+        <dt>Solar power</dt><dd>Annual mean daily top-of-atmosphere insolation at the site latitude divided by the equatorial maximum (178.6 W/m&sup2;). Dust, season-specific cloud and terrain shading are not included.</dd>
+        <dt>Study depth</dt><dd>1.0 for a Starship prime site or an actual past landing site, 0.8 for a Starship secondary site, 0.5 for a 2015 NASA human Exploration Zone proposal. This is an <strong>editorial proxy</strong> for how well characterised a site is, not a physical measurement. Set its weight to 0 to remove it.</dd>
+      </dl>
+      <h3>Data resolution limits</h3>
+      <p>The heatmap uses 0.5&deg; cells (about 30 km) and covers 60&deg;S&ndash;60&deg;N only. Per-site values use a 10 km radius. Neither can see boulders, small craters or soft ground. Site coordinates for some proposals are approximate, and are marked as such on the card.</p>
+      <h3>Not yet included</h3>
+      <ul>
+        <li><strong>Rock abundance.</strong> TES/IRTM rock-abundance maps could not be obtained as numeric data. HiRISE boulder counts are pending a Grok Bot batch.</li>
+        <li>Thermal inertia and dust cover.</li>
+        <li>Dust storms (they cut solar power and add risk during entry).</li>
+        <li>Communications and orbital geometry.</li>
+        <li>Radar reflectivity and bearing strength.</li>
+      </ul>
+      <h3>Published engineering constraints</h3>
+      <p>From Golombek et al. 2021 for Starship: elevation below &minus;2 km (below &minus;3 km preferred); latitude below 40&deg;; slopes under 5&deg; at 10 m scale; under a 5% chance of hitting a rock taller than 0.5 m; a radar-reflective, load-bearing surface; and nearby water ice. Cards flag sites that fall outside the elevation or latitude limits.</p>
+      <h3>How Grok is used</h3>
+      <p>Grok writes a plain-English assessment of each site from the computed factors, and will count boulders in HiRISE tiles through the owner&rsquo;s Grok Bot subscription batch. No paid API is used. Those notes appear on the cards when the batch results are merged into <code>data/plan/landing/grok_notes.json</code>; until then each card shows a pending message. Grok output is an interpretation of the numbers, not a new measurement.</p>
+      <h3>Sources</h3>
+      <ul id="sources" class="sources"><li class="muted">Loading&hellip;</li></ul>
+      <p class="fine">Download the data: <a href="../data/plan/landing/sites.json">sites.json</a> &middot; <a href="../data/plan/landing/sources.json">sources.json</a> &middot; <a href="../data/plan/landing/grid.json">grid.json</a> (with PNG factor grids). The code is open source: <a href="https://github.com/davidadamshirley/mars-diary" rel="noopener">github.com/davidadamshirley/mars-diary</a>.</p>
+    </section>
+  </main>
+  <script src="../assets/vendor/leaflet.js" defer></script>
+  <script src="../assets/plan/landing.js" defer></script>
+</body>
+</html>

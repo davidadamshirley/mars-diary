@@ -1,0 +1,67 @@
+{
+ "golombek2021": {
+  "title": "Golombek M. et al. (2021) SpaceX Starship Landing Sites on Mars. 52nd Lunar and Planetary Science Conference, Abstract 2420",
+  "url": "https://www.hou.usra.edu/meetings/lpsc2021/pdf/2420.pdf",
+  "used_for": "Candidate site list (prime and secondary sites, coordinates, published elevations), engineering constraints (elevation below -2 km, latitude under 40 degrees, slopes under 5 degrees at 10 m, rock hazard), published per-site notes"
+ },
+ "swim": {
+  "title": "Subsurface Water Ice Mapping (SWIM) on Mars, SWIM4MIM data products: Combined Ice Consistency maps 0-1 m, 1-5 m and >5 m (Planetary Science Institute / NASA Mars Exploration Program)",
+  "url": "https://swim.psi.edu/SWIM4MIMProducts.php",
+  "used_for": "Ice factor (GeoTIFF, 3 km per pixel, 60S-60N)"
+ },
+ "morgan2021": {
+  "title": "Morgan G. A. et al. (2021) Availability of subsurface water-ice resources in the northern mid-latitudes of Mars. Nature Astronomy 5, 230-236",
+  "url": "https://doi.org/10.1038/s41550-020-01290-z",
+  "used_for": "SWIM method and interpretation of the ice consistency value"
+ },
+ "mola": {
+  "title": "MGS MOLA Mission Experiment Gridded Data Record (MEGDR), 16 pixels per degree topography, megt90n000eb (Smith et al., PDS Geosciences Node)",
+  "url": "https://pds-geosciences.wustl.edu/mgs/mgs-m-mola-5-megdr-l3-v1/mgsl_300x/meg016/",
+  "used_for": "Elevation relative to the areoid, slope (about 3.7 km baseline) and relief within 10 km"
+ },
+ "insolation": {
+  "title": "Top-of-atmosphere insolation computed from Mars orbital elements (semi-major axis 1.52368 AU, eccentricity 0.0934, obliquity 25.19 degrees, perihelion at Ls 251 degrees, solar constant 1361 W/m2)",
+  "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/marsfact.html",
+  "used_for": "Power factor: annual mean of the daily mean sunlight at the site latitude, no dust or atmosphere"
+ },
+ "plaut2015": {
+  "title": "Plaut J. J. (2015) A Resource-rich, Scientifically Compelling Exploration Zone for Human Missions at Deuteronilus Mensae, Mars. First Landing Site/Exploration Zone Workshop for Human Missions to the Surface of Mars, Abstract 1044",
+  "url": "https://www.hou.usra.edu/meetings/explorationzone2015/pdf/1044.pdf",
+  "used_for": "Deuteronilus Mensae candidate"
+ },
+ "gallegos2015": {
+  "title": "Gallegos Z. E. and Newsom H. E. (2015) A Human Exploration Zone in the Protonilus Mensae Region of Mars. First Landing Site/Exploration Zone Workshop, Abstract 1053",
+  "url": "https://www.hou.usra.edu/meetings/explorationzone2015/pdf/1053.pdf",
+  "used_for": "Protonilus Mensae candidate"
+ },
+ "davila2015": {
+  "title": "Davila A. et al. (2015) The Hebrus Valles Exploration Zone: Access to the Martian Surface and Subsurface. First Landing Site/Exploration Zone Workshop, Abstract 1012",
+  "url": "https://www.hou.usra.edu/meetings/explorationzone2015/pdf/1012.pdf",
+  "used_for": "Hebrus Valles candidate"
+ },
+ "bussey2016": {
+  "title": "Bussey B. and Hoffman S. J. (2016) Human Mars Landing Site and Impacts on Mars Surface Operations (NASA NTRS 20160001040)",
+  "url": "https://ntrs.nasa.gov/api/citations/20160001040/downloads/20160001040.pdf",
+  "used_for": "Summary of the 2015 Exploration Zone workshop proposals"
+ },
+ "hirise_ESP_093950_2205": {
+  "title": "HiRISE ESP_093950_2205: Candidate Landing Site for SpaceX Starship in Arcadia Planitia (NASA/JPL-Caltech/UArizona)",
+  "url": "https://www.uahirise.org/ESP_093950_2205",
+  "used_for": "Image near AP-9"
+ },
+ "hirise_ESP_093858_2205": {
+  "title": "HiRISE ESP_093858_2205: Candidate Landing Site for SpaceX Starship East of Arcadia Planitia (NASA/JPL-Caltech/UArizona)",
+  "url": "https://hirise.lpl.arizona.edu/ESP_093858_2205",
+  "used_for": "Image near EM-16"
+ },
+ "nssdc_landers": {
+  "title": "NASA NSSDC / mission pages: landing coordinates of Viking 1 and 2, Phoenix, InSight, Perseverance; CNSA Zhurong landing coordinates as published",
+  "url": "https://nssdc.gsfc.nasa.gov/planetary/mars_mileposts.html",
+  "used_for": "Reference (past lander) sites for calibrating the score"
+ },
+ "trek": {
+  "title": "NASA Solar System Treks: Mars Viking MDIM 2.1 colour mosaic and MOLA colour shaded relief tiles",
+  "url": "https://trek.nasa.gov/mars/",
+  "used_for": "Basemap"
+ }
+}

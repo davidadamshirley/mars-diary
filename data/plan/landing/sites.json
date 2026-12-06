@@ -1,0 +1,619 @@
+[
+ {
+  "id": "PM-1",
+  "name": "Phlegra Montes PM-1",
+  "region": "Phlegra Montes",
+  "lat": 35.23,
+  "lon_e": 163.95,
+  "group": "starship-primary",
+  "pub_elev_km": -3.2,
+  "published_notes": "Lowest latitude and elevation of the Phlegra group, clear association with lobate debris aprons (buried glacial ice), well developed polygons, highest SWIM geomorphic ice score.",
+  "src": [
+   "golombek2021"
+  ],
+  "lon": 163.95,
+  "factors": {
+   "elevation_m": -3127,
+   "elevation_mean10_m": -3101,
+   "slope_mean10_deg": 2.66,
+   "slope_max10_deg": 12.93,
+   "relief10_m": 493,
+   "insolation_wm2": 149.7,
+   "ice_0_1": 0.243,
+   "ice_0_1_max10": 0.274,
+   "ice_1_5": 0.643,
+   "ice_1_5_max10": 0.857,
+   "ice_5": 0.5,
+   "ice_5_max10": 0.5
+  },
+  "scores": {
+   "elevation": 0.709,
+   "slope": 0.113,
+   "relief": 0.507,
+   "study": 1.0,
+   "ice": 0.494,
+   "power": 0.838
+  },
+  "ice_index": 0.494,
+  "flags": []
+ },
+ {
+  "id": "AP-1",
+  "name": "Arcadia Planitia AP-1",
+  "region": "Arcadia Planitia",
+  "lat": 39.8,
+  "lon_e": 202.1,
+  "group": "starship-primary",
+  "pub_elev_km": -3.9,
+  "published_notes": "On the sinuous unit. Appears to be the safest site, with a moderate combined SWIM ice score.",
+  "src": [
+   "golombek2021"
+  ],
+  "lon": -157.9,
+  "factors": {
+   "elevation_m": -3919,
+   "elevation_mean10_m": -3934,
+   "slope_mean10_deg": 0.21,
+   "slope_max10_deg": 0.41,
+   "relief10_m": 43,
+   "insolation_wm2": 142.2,
+   "ice_0_1": 0.434,
+   "ice_0_1_max10": 0.517,
+   "ice_1_5": 0.551,
+   "ice_1_5_max10": 0.557,
+   "ice_5": 0.1,
+   "ice_5_max10": 0.108
+  },
+  "scores": {
+   "elevation": 0.973,
+   "slope": 0.93,
+   "relief": 0.957,
+   "study": 1.0,
+   "ice": 0.447,
+   "power": 0.796
+  },
+  "ice_index": 0.447,
+  "flags": []
+ },
+ {
+  "id": "AP-9",
+  "name": "Arcadia Planitia AP-9",
+  "region": "Arcadia Planitia",
+  "lat": 40.02,
+  "lon_e": 203.35,
+  "group": "starship-primary",
+  "pub_elev_km": -3.9,
+  "published_notes": "On the sinuous unit. Thickest ice from radar returns and geomorphology indicating shallow ice; highest combined SWIM ice score, but appears slightly rocky and rough.",
+  "src": [
+   "golombek2021",
+   "hirise_ESP_093950_2205"
+  ],
+  "lon": -156.65,
+  "factors": {
+   "elevation_m": -3901,
+   "elevation_mean10_m": -3904,
+   "slope_mean10_deg": 0.08,
+   "slope_max10_deg": 0.26,
+   "relief10_m": 21,
+   "insolation_wm2": 141.8,
+   "ice_0_1": 0.577,
+   "ice_0_1_max10": 0.64,
+   "ice_1_5": 0.5,
+   "ice_1_5_max10": 0.929,
+   "ice_5": 0.676,
+   "ice_5_max10": 0.727
+  },
+  "scores": {
+   "elevation": 0.967,
+   "slope": 0.973,
+   "relief": 0.979,
+   "study": 1.0,
+   "ice": 0.744,
+   "power": 0.794
+  },
+  "ice_index": 0.744,
+  "flags": [
+   "At the edge of the 40 degree latitude limit used for Starship solar power and thermal design"
+  ]
+ },
+ {
+  "id": "EM-16",
+  "name": "Erebus Montes EM-16",
+  "region": "Erebus Montes",
+  "lat": 39.89,
+  "lon_e": 192.03,
+  "group": "starship-primary",
+  "pub_elev_km": -3.9,
+  "published_notes": "Clear association with a lobate debris apron and nearby brain terrain; strongest radar return for shallow ice and highest combined SWIM score of the Erebus sites.",
+  "src": [
+   "golombek2021",
+   "hirise_ESP_093858_2205"
+  ],
+  "lon": -167.97,
+  "factors": {
+   "elevation_m": -3895,
+   "elevation_mean10_m": -3903,
+   "slope_mean10_deg": 1.02,
+   "slope_max10_deg": 2.27,
+   "relief10_m": 252,
+   "insolation_wm2": 142.0,
+   "ice_0_1": 0.444,
+   "ice_0_1_max10": 0.506,
+   "ice_1_5": 0.307,
+   "ice_1_5_max10": 0.857,
+   "ice_5": 0.05,
+   "ice_5_max10": 0.5
+  },
+  "scores": {
+   "elevation": 0.965,
+   "slope": 0.66,
+   "relief": 0.748,
+   "study": 1.0,
+   "ice": 0.61,
+   "power": 0.795
+  },
+  "ice_index": 0.61,
+  "flags": []
+ },
+ {
+  "id": "AP-8",
+  "name": "Arcadia Planitia AP-8",
+  "region": "Arcadia Planitia",
+  "lat": 40.75,
+  "lon_e": 201.3,
+  "group": "starship-secondary",
+  "pub_elev_km": -3.9,
+  "published_notes": "Adjacent to the sinuous unit. Appears the safest of its group, with the highest neutron and combined SWIM ice scores.",
+  "src": [
+   "golombek2021"
+  ],
+  "lon": -158.7,
+  "factors": {
+   "elevation_m": -3936,
+   "elevation_mean10_m": -3926,
+   "slope_mean10_deg": 0.15,
+   "slope_max10_deg": 0.43,
+   "relief10_m": 32,
+   "insolation_wm2": 140.5,
+   "ice_0_1": 0.576,
+   "ice_0_1_max10": 0.607,
+   "ice_1_5": 0.442,
+   "ice_1_5_max10": 0.6,
+   "ice_5": 0.295,
+   "ice_5_max10": 0.349
+  },
+  "scores": {
+   "elevation": 0.979,
+   "slope": 0.95,
+   "relief": 0.968,
+   "study": 0.8,
+   "ice": 0.553,
+   "power": 0.787
+  },
+  "ice_index": 0.553,
+  "flags": [
+   "Poleward of the 40 degree latitude limit used for Starship solar power and thermal design"
+  ]
+ },
+ {
+  "id": "EM-15",
+  "name": "Erebus Montes EM-15",
+  "region": "Erebus Montes",
+  "lat": 39.75,
+  "lon_e": 195.62,
+  "group": "starship-secondary",
+  "pub_elev_km": -3.9,
+  "published_notes": "Associated with a prominent but less extensive lobate debris apron; well developed polygons, nearby brain terrain, appears smooth.",
+  "src": [
+   "golombek2021"
+  ],
+  "lon": -164.38,
+  "factors": {
+   "elevation_m": -3611,
+   "elevation_mean10_m": -3897,
+   "slope_mean10_deg": 1.74,
+   "slope_max10_deg": 6.15,
+   "relief10_m": 601,
+   "insolation_wm2": 142.2,
+   "ice_0_1": 0.385,
+   "ice_0_1_max10": 0.488,
+   "ice_1_5": 0.358,
+   "ice_1_5_max10": 0.787,
+   "ice_5": 0.251,
+   "ice_5_max10": 0.26
+  },
+  "scores": {
+   "elevation": 0.87,
+   "slope": 0.42,
+   "relief": 0.399,
+   "study": 0.8,
+   "ice": 0.532,
+   "power": 0.796
+  },
+  "ice_index": 0.532,
+  "flags": []
+ },
+ {
+  "id": "PM-7",
+  "name": "Phlegra Montes PM-7",
+  "region": "Phlegra Montes",
+  "lat": 36.43,
+  "lon_e": 162.16,
+  "group": "starship-secondary",
+  "pub_elev_km": -2.3,
+  "published_notes": "Adjacent to lineated valley fill (attributed to glacial flow); appeared the safest of the Phlegra sites.",
+  "src": [
+   "golombek2021"
+  ],
+  "lon": 162.16,
+  "factors": {
+   "elevation_m": -2155,
+   "elevation_mean10_m": -2007,
+   "slope_mean10_deg": 4.14,
+   "slope_max10_deg": 8.43,
+   "relief10_m": 1234,
+   "insolation_wm2": 147.8,
+   "ice_0_1": 0.213,
+   "ice_0_1_max10": 0.276,
+   "ice_1_5": 0.429,
+   "ice_1_5_max10": 0.857,
+   "ice_5": 0.5,
+   "ice_5_max10": 0.5
+  },
+  "scores": {
+   "elevation": 0.385,
+   "slope": 0.0,
+   "relief": 0.0,
+   "study": 0.8,
+   "ice": 0.495,
+   "power": 0.827
+  },
+  "ice_index": 0.495,
+  "flags": []
+ },
+ {
+  "id": "DM-EZ",
+  "name": "Deuteronilus Mensae EZ",
+  "region": "Deuteronilus Mensae",
+  "lat": 41.0,
+  "lon_e": 22.0,
+  "group": "human-ez",
+  "approx_center": true,
+  "published_notes": "Proposed human Exploration Zone (box 39-43N, 20-24E; point is the box centre) beside a lobate debris apron that radar shows is mostly nearly pure water ice hundreds of metres thick, under 0.5-10 m of overburden. Golombek et al. (2021) note Deuteronilus Mensae looked too rocky in the HiRISE images they reviewed.",
+  "src": [
+   "plaut2015",
+   "golombek2021"
+  ],
+  "lon": 22.0,
+  "factors": {
+   "elevation_m": -3287,
+   "elevation_mean10_m": -3424,
+   "slope_mean10_deg": 4.55,
+   "slope_max10_deg": 11.32,
+   "relief10_m": 1368,
+   "insolation_wm2": 140.1,
+   "ice_0_1": 0.336,
+   "ice_0_1_max10": 0.399,
+   "ice_1_5": 0.429,
+   "ice_1_5_max10": 0.857,
+   "ice_5": 0.5,
+   "ice_5_max10": 0.5
+  },
+  "scores": {
+   "elevation": 0.762,
+   "slope": 0.0,
+   "relief": 0.0,
+   "study": 0.5,
+   "ice": 0.557,
+   "power": 0.784
+  },
+  "ice_index": 0.557,
+  "flags": [
+   "Poleward of the 40 degree latitude limit used for Starship solar power and thermal design"
+  ]
+ },
+ {
+  "id": "PN-EZ",
+  "name": "Protonilus Mensae EZ",
+  "region": "Protonilus Mensae",
+  "lat": 42.187,
+  "lon_e": 48.062,
+  "group": "human-ez",
+  "published_notes": "Proposed human Exploration Zone centre (48.062E, 42.187N) among ice-rich mid-latitude terrain.",
+  "src": [
+   "gallegos2015"
+  ],
+  "lon": 48.062,
+  "factors": {
+   "elevation_m": -435,
+   "elevation_mean10_m": -1041,
+   "slope_mean10_deg": 5.18,
+   "slope_max10_deg": 13.47,
+   "relief10_m": 1379,
+   "insolation_wm2": 138.0,
+   "ice_0_1": 0.152,
+   "ice_0_1_max10": 0.258,
+   "ice_1_5": 0.429,
+   "ice_1_5_max10": 0.857,
+   "ice_5": 0.5,
+   "ice_5_max10": 0.5
+  },
+  "scores": {
+   "elevation": 0.0,
+   "slope": 0.0,
+   "relief": 0.0,
+   "study": 0.5,
+   "ice": 0.486,
+   "power": 0.772
+  },
+  "ice_index": 0.486,
+  "flags": [
+   "Above the -2 km elevation limit used for Starship site selection",
+   "Poleward of the 40 degree latitude limit used for Starship solar power and thermal design"
+  ]
+ },
+ {
+  "id": "HV-EZ",
+  "name": "Hebrus Valles EZ",
+  "region": "Hebrus Valles",
+  "lat": 20.083,
+  "lon_e": 126.633,
+  "group": "human-ez",
+  "published_notes": "Proposed human Exploration Zone centred on the middle reaches of Hebrus Valles, aimed at possible subsurface caverns; slope at the landing site under 1 degree, relatively low thermal inertia surface materials.",
+  "src": [
+   "davila2015"
+  ],
+  "lon": 126.633,
+  "factors": {
+   "elevation_m": -3597,
+   "elevation_mean10_m": -3606,
+   "slope_mean10_deg": 0.17,
+   "slope_max10_deg": 0.43,
+   "relief10_m": 36,
+   "insolation_wm2": 168.9,
+   "ice_0_1": 0.025,
+   "ice_0_1_max10": 0.025,
+   "ice_1_5": 0.0,
+   "ice_1_5_max10": 0.0,
+   "ice_5": 0.0,
+   "ice_5_max10": 0.0
+  },
+  "scores": {
+   "elevation": 0.866,
+   "slope": 0.943,
+   "relief": 0.964,
+   "study": 0.5,
+   "ice": 0.013,
+   "power": 0.946
+  },
+  "ice_index": 0.013,
+  "flags": []
+ },
+ {
+  "id": "VL1",
+  "name": "Viking 1 (landed 1976)",
+  "region": "Chryse Planitia",
+  "lat": 22.27,
+  "lon_e": 312.05,
+  "group": "reference",
+  "published_notes": "Reference: actual landing site, for calibrating the score.",
+  "src": [
+   "nssdc_landers"
+  ],
+  "lon": -47.95,
+  "factors": {
+   "elevation_m": -3628,
+   "elevation_mean10_m": -3634,
+   "slope_mean10_deg": 0.22,
+   "slope_max10_deg": 0.47,
+   "relief10_m": 55,
+   "insolation_wm2": 166.7,
+   "ice_0_1": -0.373,
+   "ice_0_1_max10": -0.279,
+   "ice_1_5": -0.429,
+   "ice_1_5_max10": 0.214,
+   "ice_5": 0.0,
+   "ice_5_max10": 0.0
+  },
+  "scores": {
+   "elevation": 0.876,
+   "slope": 0.927,
+   "relief": 0.945,
+   "study": 1.0,
+   "ice": 0.0,
+   "power": 0.933
+  },
+  "ice_index": -0.075,
+  "flags": []
+ },
+ {
+  "id": "VL2",
+  "name": "Viking 2 (landed 1976)",
+  "region": "Utopia Planitia",
+  "lat": 47.64,
+  "lon_e": 134.29,
+  "group": "reference",
+  "published_notes": "Reference: actual landing site, for calibrating the score.",
+  "src": [
+   "nssdc_landers"
+  ],
+  "lon": 134.29,
+  "factors": {
+   "elevation_m": -4500,
+   "elevation_mean10_m": -4506,
+   "slope_mean10_deg": 0.17,
+   "slope_max10_deg": 0.53,
+   "relief10_m": 64,
+   "insolation_wm2": 127.9,
+   "ice_0_1": 0.416,
+   "ice_0_1_max10": 0.447,
+   "ice_1_5": 0.643,
+   "ice_1_5_max10": 0.857,
+   "ice_5": 0.5,
+   "ice_5_max10": 0.5
+  },
+  "scores": {
+   "elevation": 1.0,
+   "slope": 0.943,
+   "relief": 0.936,
+   "study": 1.0,
+   "ice": 0.581,
+   "power": 0.716
+  },
+  "ice_index": 0.581,
+  "flags": [
+   "Poleward of the 40 degree latitude limit used for Starship solar power and thermal design"
+  ]
+ },
+ {
+  "id": "PHX",
+  "name": "Phoenix (landed 2008)",
+  "region": "Vastitas Borealis",
+  "lat": 68.22,
+  "lon_e": 234.25,
+  "group": "reference",
+  "published_notes": "Reference: actual landing site. Dug up water ice a few centimetres down. Outside SWIM coverage (60S-60N).",
+  "src": [
+   "nssdc_landers"
+  ],
+  "lon": -125.75,
+  "factors": {
+   "elevation_m": -4110,
+   "elevation_mean10_m": -4120,
+   "slope_mean10_deg": 0.55,
+   "slope_max10_deg": 1.94,
+   "relief10_m": 105,
+   "insolation_wm2": 90.8,
+   "ice_0_1": null,
+   "ice_0_1_max10": null,
+   "ice_1_5": null,
+   "ice_1_5_max10": null,
+   "ice_5": null,
+   "ice_5_max10": null
+  },
+  "scores": {
+   "elevation": 1.0,
+   "slope": 0.817,
+   "relief": 0.895,
+   "study": 1.0,
+   "ice": null,
+   "power": 0.508
+  },
+  "ice_index": null,
+  "flags": [
+   "Poleward of the 40 degree latitude limit used for Starship solar power and thermal design",
+   "Outside SWIM ice-map coverage (60S-60N)"
+  ]
+ },
+ {
+  "id": "INS",
+  "name": "InSight (landed 2018)",
+  "region": "Elysium Planitia",
+  "lat": 4.502,
+  "lon_e": 135.623,
+  "group": "reference",
+  "published_notes": "Reference: actual landing site, for calibrating the score.",
+  "src": [
+   "nssdc_landers"
+  ],
+  "lon": 135.623,
+  "factors": {
+   "elevation_m": -2600,
+   "elevation_mean10_m": -2616,
+   "slope_mean10_deg": 0.25,
+   "slope_max10_deg": 0.48,
+   "relief10_m": 71,
+   "insolation_wm2": 178.1,
+   "ice_0_1": -0.116,
+   "ice_0_1_max10": -0.054,
+   "ice_1_5": 0.0,
+   "ice_1_5_max10": 0.429,
+   "ice_5": 0.0,
+   "ice_5_max10": 0.0
+  },
+  "scores": {
+   "elevation": 0.533,
+   "slope": 0.917,
+   "relief": 0.929,
+   "study": 1.0,
+   "ice": 0.102,
+   "power": 0.997
+  },
+  "ice_index": 0.102,
+  "flags": []
+ },
+ {
+  "id": "ZHR",
+  "name": "Zhurong (landed 2021)",
+  "region": "Utopia Planitia",
+  "lat": 25.066,
+  "lon_e": 109.925,
+  "group": "reference",
+  "published_notes": "Reference: actual landing site, for calibrating the score.",
+  "src": [
+   "nssdc_landers"
+  ],
+  "lon": 109.925,
+  "factors": {
+   "elevation_m": -4113,
+   "elevation_mean10_m": -4116,
+   "slope_mean10_deg": 0.32,
+   "slope_max10_deg": 0.49,
+   "relief10_m": 101,
+   "insolation_wm2": 163.6,
+   "ice_0_1": -0.049,
+   "ice_0_1_max10": -0.011,
+   "ice_1_5": 0.0,
+   "ice_1_5_max10": 0.214,
+   "ice_5": 0.0,
+   "ice_5_max10": 0.0
+  },
+  "scores": {
+   "elevation": 1.0,
+   "slope": 0.893,
+   "relief": 0.899,
+   "study": 1.0,
+   "ice": 0.059,
+   "power": 0.916
+  },
+  "ice_index": 0.059,
+  "flags": []
+ },
+ {
+  "id": "M20",
+  "name": "Perseverance (landed 2021)",
+  "region": "Jezero crater",
+  "lat": 18.4447,
+  "lon_e": 77.4508,
+  "group": "reference",
+  "published_notes": "Reference: actual landing site, for calibrating the score.",
+  "src": [
+   "nssdc_landers"
+  ],
+  "lon": 77.4508,
+  "factors": {
+   "elevation_m": -2568,
+   "elevation_mean10_m": -2530,
+   "slope_mean10_deg": 1.7,
+   "slope_max10_deg": 6.2,
+   "relief10_m": 318,
+   "insolation_wm2": 170.4,
+   "ice_0_1": -0.191,
+   "ice_0_1_max10": -0.128,
+   "ice_1_5": 0.0,
+   "ice_1_5_max10": 0.429,
+   "ice_5": 0.0,
+   "ice_5_max10": 0.0
+  },
+  "scores": {
+   "elevation": 0.523,
+   "slope": 0.433,
+   "relief": 0.682,
+   "study": 1.0,
+   "ice": 0.065,
+   "power": 0.954
+  },
+  "ice_index": 0.065,
+  "flags": []
+ }
+]
