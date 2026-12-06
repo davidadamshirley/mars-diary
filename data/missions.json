@@ -1,0 +1,627 @@
+{
+  "as_of": "2026-12-06",
+  "as_of_label": "6 December 2026",
+  "title": "Future Mars missions",
+  "intro": "A timeline of Mars missions that are on the way, confirmed, being built, seriously proposed, delayed or cancelled, from late 2026 onward. Dates are agency targets or official statements, not guarantees. Checked against public sources on 6 December 2026.",
+  "windows": [
+    {
+      "id": "2026",
+      "label": "Late 2026 window",
+      "start": "2026-09-01",
+      "end": "2027-01-15",
+      "note": "Earth and Mars line up for a lower-energy transfer roughly every 26 months. This window has already been used: Japan launched MMX on 20 October 2026, and NASA's ESCAPADE spacecraft left Earth's neighbourhood after flybys on 7 and 9 November 2026."
+    },
+    {
+      "id": "2028",
+      "label": "Late 2028 window",
+      "start": "2028-09-01",
+      "end": "2029-02-01",
+      "note": "The next minimum-energy opportunity is in late 2028 and early 2029. ESA has cited possible Rosalind Franklin launch opportunities in September and December 2028. Exact open and close dates vary by trajectory and are approximate here."
+    },
+    {
+      "id": "2031",
+      "label": "Early 2031 window",
+      "start": "2031-02-01",
+      "end": "2031-05-15",
+      "note": "The following window is in early 2031, roughly February to April. There is no minimum-energy Mars transfer window in calendar 2030. Dates are approximate."
+    }
+  ],
+  "countries": [
+    {
+      "id": "us",
+      "name": "United States",
+      "flag": "assets/vendor/flag-icons/us.svg"
+    },
+    {
+      "id": "eu",
+      "name": "European Union",
+      "flag": "assets/vendor/flag-icons/eu.svg"
+    },
+    {
+      "id": "cn",
+      "name": "China",
+      "flag": "assets/vendor/flag-icons/cn.svg"
+    },
+    {
+      "id": "jp",
+      "name": "Japan",
+      "flag": "assets/vendor/flag-icons/jp.svg"
+    },
+    {
+      "id": "in",
+      "name": "India",
+      "flag": "assets/vendor/flag-icons/in.svg"
+    },
+    {
+      "id": "fr",
+      "name": "France",
+      "flag": "assets/vendor/flag-icons/fr.svg"
+    },
+    {
+      "id": "de",
+      "name": "Germany",
+      "flag": "assets/vendor/flag-icons/de.svg"
+    }
+  ],
+  "types": [
+    {
+      "id": "orbiter",
+      "label": "Orbiter"
+    },
+    {
+      "id": "lander",
+      "label": "Lander"
+    },
+    {
+      "id": "rover",
+      "label": "Rover"
+    },
+    {
+      "id": "helicopter",
+      "label": "Helicopter"
+    },
+    {
+      "id": "sample_return",
+      "label": "Sample return"
+    },
+    {
+      "id": "moon",
+      "label": "Moon of Mars"
+    },
+    {
+      "id": "cargo",
+      "label": "Cargo"
+    },
+    {
+      "id": "transfer",
+      "label": "Transfer vehicle"
+    }
+  ],
+  "statuses": [
+    {
+      "id": "en_route",
+      "label": "En route"
+    },
+    {
+      "id": "confirmed",
+      "label": "Confirmed"
+    },
+    {
+      "id": "in_development",
+      "label": "In development"
+    },
+    {
+      "id": "under_protest",
+      "label": "Under protest"
+    },
+    {
+      "id": "proposed",
+      "label": "Proposed"
+    },
+    {
+      "id": "cancelled",
+      "label": "Cancelled"
+    }
+  ],
+  "excluded": [
+    "The UAE Hope probe is already in Mars orbit (mission extended to 2028). The Emirates Mission to the Asteroid Belt, planned for launch in 2028, is not a Mars mission.",
+    "International Mars Ice Mapper (I-MIM) is omitted: NASA withdrew funding in 2022, and no clear agency status was found for 2025–2026.",
+    "A crewed SpaceX Starship flight to Mars has no date on the company's Mars page, so it is not listed as a separate mission."
+  ],
+  "missions": [
+    {
+      "id": "escapade",
+      "name": "ESCAPADE",
+      "short_name": "ESCAPADE",
+      "subtitle": "Blue and Gold, twin orbiters",
+      "agencies": [
+        "NASA",
+        "UC Berkeley",
+        "Rocket Lab"
+      ],
+      "countries": [
+        "us"
+      ],
+      "type": "orbiter",
+      "status": "en_route",
+      "launch": {
+        "label": "13 November 2025",
+        "date": "2025-11-13",
+        "year": 2025,
+        "uncertain": false,
+        "note": "Launched on Blue Origin's New Glenn from Cape Canaveral. After a loiter orbit around Earth–Sun L2, the spacecraft used powered Earth flybys on 7 and 9 November 2026 to set course for Mars."
+      },
+      "arrival": {
+        "label": "7 and 9 September 2027",
+        "date": "2027-09-07",
+        "year": 2027,
+        "uncertain": false,
+        "note": "NASA plans Mars orbit insertion burns on 7 and 9 September 2027, about 11 minutes each. Science operations are expected to begin in June 2028."
+      },
+      "goal": "Two identical orbiters will study how the solar wind interacts with Mars' magnetic environment and how that interaction drives the loss of the planet's atmosphere.",
+      "notes": "The spacecraft are on a 10-month cruise after the November 2026 flybys. This will be NASA's first coordinated two-spacecraft science mission in Mars orbit.",
+      "bar_start": "2025-11-13",
+      "bar_end": "2027-09-09",
+      "window": "2026",
+      "sources": [
+        {
+          "title": "NASA Science: ESCAPADE mission",
+          "url": "https://science.nasa.gov/mission/escapade/"
+        },
+        {
+          "title": "NASA: ESCAPADE completes powered Earth flybys (9 Nov 2026)",
+          "url": "https://science.nasa.gov/science-research/heliophysics/nasas-escapade-completes-powered-earth-flybys-now-en-route-to-mars/"
+        }
+      ]
+    },
+    {
+      "id": "mmx",
+      "name": "MMX",
+      "short_name": "MMX",
+      "subtitle": "Martian Moons eXploration",
+      "agencies": [
+        "JAXA",
+        "NASA",
+        "CNES",
+        "DLR"
+      ],
+      "countries": [
+        "jp",
+        "us",
+        "fr",
+        "de"
+      ],
+      "type": "moon",
+      "status": "en_route",
+      "launch": {
+        "label": "20 October 2026, 04:41:03 JST",
+        "date": "2026-10-20",
+        "year": 2026,
+        "uncertain": false,
+        "note": "Launched on H3 flight No. 10 from Tanegashima Space Center. Spacecraft separation was confirmed about 71 minutes after liftoff."
+      },
+      "arrival": {
+        "label": "2027",
+        "date": "2027-08-01",
+        "year": 2027,
+        "uncertain": true,
+        "note": "JAXA says the trip to the Martian system takes about a year, with Mars orbit insertion targeted in Japanese fiscal year 2027 (April 2027 to March 2028). An exact arrival day has not been published on JAXA's English mission pages."
+      },
+      "return_to_earth": {
+        "label": "2031",
+        "year": 2031,
+        "uncertain": false,
+        "note": "After observations and two planned Phobos landings, MMX is to leave the Martian system in 2030 and return a sample capsule to Earth in 2031, with recovery planned in Australia."
+      },
+      "goal": "Collect at least 10 grams of material from Phobos, return it to Earth, and study both of Mars' moons.",
+      "notes": "This is a JAXA-led mission with contributions from NASA, France's CNES and Germany's DLR, including the IDEFIX rover. Sample return from the Martian system would be a first.",
+      "bar_start": "2026-10-20",
+      "bar_end": "2031-06-30",
+      "window": "2026",
+      "sources": [
+        {
+          "title": "JAXA: MMX launch result, H3 flight No. 10 (20 Oct 2026)",
+          "url": "https://global.jaxa.jp/press/2026/10/20261020-1_e.html"
+        },
+        {
+          "title": "JAXA: MMX mission site",
+          "url": "https://www.mmx.jaxa.jp/en/index.html"
+        }
+      ]
+    },
+    {
+      "id": "rosalind-franklin",
+      "name": "Rosalind Franklin",
+      "short_name": "Rosalind Franklin",
+      "subtitle": "ExoMars rover",
+      "agencies": [
+        "ESA",
+        "NASA"
+      ],
+      "countries": [
+        "eu",
+        "us"
+      ],
+      "type": "rover",
+      "status": "confirmed",
+      "launch": {
+        "label": "No earlier than late 2028",
+        "date": "2028-10-01",
+        "year": 2028,
+        "uncertain": true,
+        "note": "ESA cites possible launch opportunities in September and December 2028, on a NASA-provided SpaceX Falcon Heavy from Kennedy Space Center. The cruise is planned to last about two years, longer than a typical six-to-nine-month transfer, so the rover lands in northern-hemisphere spring."
+      },
+      "arrival": {
+        "label": "2030",
+        "date": "2030-06-01",
+        "year": 2030,
+        "uncertain": true,
+        "note": "ESA's target landing year is 2030, at Oxia Planum. A precise landing date has not been set."
+      },
+      "goal": "Land a rover at Oxia Planum and drill up to two metres below the surface to search for signs of past or present life.",
+      "notes": "ESA is building the spacecraft, landing platform and rover. NASA is providing the launch, braking engines, radioisotope heater units, and parts of the MOMA instrument. NASA approved its support project for implementation on 16 April 2026. ESA member states secured full mission funding at the November 2025 ministerial council.",
+      "bar_start": "2028-09-01",
+      "bar_end": "2030-12-01",
+      "window": "2028",
+      "sources": [
+        {
+          "title": "ESA: ExoMars Rosalind Franklin mission",
+          "url": "https://explorationscience.esa.int/project/exomars-rosalind-franklin-rfm/"
+        },
+        {
+          "title": "NASA: implementation start for Rosalind Franklin support (16 Apr 2026)",
+          "url": "https://science.nasa.gov/blogs/mars-rosa/2026/04/16/nasa-begins-implementation-for-esas-rosalind-franklin-mission-to-mars/"
+        }
+      ]
+    },
+    {
+      "id": "tianwen-3",
+      "name": "Tianwen-3",
+      "short_name": "Tianwen-3",
+      "subtitle": "Mars sample return",
+      "agencies": [
+        "CNSA"
+      ],
+      "countries": [
+        "cn"
+      ],
+      "type": "sample_return",
+      "status": "in_development",
+      "launch": {
+        "label": "Around 2028",
+        "date": "2028-10-01",
+        "year": 2028,
+        "uncertain": true,
+        "note": "Chief scientist Hou Zengqian said in July 2025 that the mission is scheduled to launch around 2028, using two launches. The spacecraft would take seven to eight months to reach Mars."
+      },
+      "arrival": {
+        "label": "Around 2029",
+        "date": "2029-06-01",
+        "year": 2029,
+        "uncertain": true,
+        "note": "Implied by a seven-to-eight-month cruise after a 2028 launch. China has not published an exact arrival date. The mission is to operate on Mars for about a year."
+      },
+      "return_to_earth": {
+        "label": "Around 2031",
+        "year": 2031,
+        "uncertain": true,
+        "note": "The official target, stated in July 2025, is to return at least 500 grams of Martian samples by around 2031. In September 2026 Hou said Tianwen-3 was expected to become the world's first Mars sample-return mission."
+      },
+      "goal": "Collect Martian surface and subsurface samples, including with a drill up to two metres deep and a drone, and bring at least 500 grams back to Earth to search for signs of past life.",
+      "notes": "The mission will not carry a rover. From more than 80 candidate landing sites, all between 17° and 30° north, the team had narrowed the list to 19, with three finalists to be chosen by the end of 2026. Hou said in 2025 that some key technologies were still under development. Exact launch months remain unofficial.",
+      "bar_start": "2028-09-01",
+      "bar_end": "2031-12-01",
+      "window": "2028",
+      "sources": [
+        {
+          "title": "Xinhua: Hou Zengqian on Tianwen-3 plan (22 Jul 2025)",
+          "url": "https://english.news.cn/20250723/e5c3ab616f224f7cb8d64f60dbd2088b/c.html"
+        },
+        {
+          "title": "Xinhua: Tianwen-3 science goals (4 Sep 2026)",
+          "url": "https://english.news.cn/20260904/216710be9abe4c748042c28851ac194c/c.html"
+        }
+      ]
+    },
+    {
+      "id": "sr1-freedom",
+      "name": "SR-1 Freedom",
+      "short_name": "SR-1 Freedom",
+      "subtitle": "Space Reactor-1",
+      "agencies": [
+        "NASA",
+        "U.S. Department of Energy"
+      ],
+      "countries": [
+        "us"
+      ],
+      "type": "transfer",
+      "status": "in_development",
+      "launch": {
+        "label": "Late 2028 (target)",
+        "date": "2028-10-01",
+        "year": 2028,
+        "uncertain": true,
+        "note": "NASA is targeting a late 2028 launch. In November 2026 the agency locked in key elements of the spacecraft design after a review at NASA Glenn."
+      },
+      "arrival": {
+        "label": "Around 2029–2030",
+        "date": "2029-10-01",
+        "year": 2029,
+        "uncertain": true,
+        "note": "NASA says SR-1 will deliver the SkyFall capsule to Martian orbit, then restart its fission reactor to collect more performance data in deep space. SkyFall's helicopters are planned to reach the surface in autumn 2030, after a Mars flyby in 2029 and a second approach. A precise SR-1 arrival date has not been published."
+      },
+      "goal": "Demonstrate nuclear electric propulsion beyond Earth orbit and deliver the SkyFall helicopter capsule to Mars.",
+      "notes": "After launch the reactor is to run for an initial period, then shut down while solar arrays power the cruise to Mars. This spacecraft and SkyFall share the same launch. Some design details, including reactor power and operating life, were still being evaluated in November 2026.",
+      "bar_start": "2028-09-01",
+      "bar_end": "2030-11-01",
+      "window": "2028",
+      "sources": [
+        {
+          "title": "NASA: SR-1 Freedom mission architecture (24 Nov 2026)",
+          "url": "https://www.nasa.gov/general/nasa-locks-in-sr1-freedom-mission-architecture/"
+        },
+        {
+          "title": "NASA: Space Reactor-1 Freedom",
+          "url": "https://www.nasa.gov/mission/space-reactor-1-freedom/"
+        }
+      ]
+    },
+    {
+      "id": "skyfall",
+      "name": "SkyFall",
+      "short_name": "SkyFall",
+      "subtitle": "Three Mars helicopters",
+      "agencies": [
+        "NASA",
+        "AeroVironment"
+      ],
+      "countries": [
+        "us"
+      ],
+      "type": "helicopter",
+      "status": "in_development",
+      "launch": {
+        "label": "Late 2028",
+        "date": "2028-10-01",
+        "year": 2028,
+        "uncertain": true,
+        "note": "NASA lists a late 2028 launch. SkyFall is to ride on SR-1 Freedom. The mission was announced at NASA's Ignition event on 24 March 2026."
+      },
+      "arrival": {
+        "label": "Autumn 2030",
+        "date": "2030-10-01",
+        "year": 2030,
+        "uncertain": true,
+        "note": "NASA says that after the cruise and an initial Mars flyby in 2029, the helicopters will land after a second Mars approach in autumn 2030. The landing site has not been chosen."
+      },
+      "goal": "Deploy three Ingenuity-class helicopters to map subsurface ice, study geology and climate, and scout future landing sites from the air.",
+      "notes": "AeroVironment is co-designing and co-manufacturing the helicopters with JPL. NASA says they will be released in mid-air and will not need a rover as a communications relay. The landing site will be chosen later.",
+      "bar_start": "2028-09-01",
+      "bar_end": "2030-11-01",
+      "window": "2028",
+      "sources": [
+        {
+          "title": "NASA Science: SkyFall",
+          "url": "https://science.nasa.gov/mission/skyfall/"
+        },
+        {
+          "title": "NASA JPL: SkyFall",
+          "url": "https://www.jpl.nasa.gov/missions/skyfall/"
+        }
+      ]
+    },
+    {
+      "id": "mtn",
+      "name": "Mars Telecommunications Network",
+      "short_name": "MTN",
+      "subtitle": "Relay orbiter",
+      "agencies": [
+        "NASA",
+        "Blue Origin"
+      ],
+      "countries": [
+        "us"
+      ],
+      "type": "orbiter",
+      "status": "under_protest",
+      "launch": {
+        "label": "In time to operate at Mars by 2030",
+        "date": "2028-12-31",
+        "year": 2028,
+        "uncertain": true,
+        "note": "NASA's contract, announced on 1 September 2026, requires Blue Origin to deliver the orbiter to NASA no later than 31 December 2028. NASA said the network is expected to be operational at Mars by 2030. A launch date has not been announced."
+      },
+      "arrival": {
+        "label": "Operational by 2030 (target)",
+        "date": "2030-06-01",
+        "year": 2030,
+        "uncertain": true,
+        "note": "NASA's stated target for operations at Mars. The path and launch window could change if the contract protest delays the work."
+      },
+      "goal": "Place a high-bandwidth communications and navigation orbiter at Mars to relay data for spacecraft on and around the planet.",
+      "notes": "NASA selected Blue Origin on a firm-fixed-price contract worth up to about $700 million. Rocket Lab protested the award in September 2026. NASA then suspended work on the contract, as required, until the protest is resolved. The outcome was still pending as of 6 December 2026, so the 2028 delivery date may slip.",
+      "bar_start": "2028-09-01",
+      "bar_end": "2030-12-01",
+      "window": "2028",
+      "sources": [
+        {
+          "title": "NASA: Blue Origin selected for Mars Telecommunications Network (1 Sep 2026)",
+          "url": "https://www.nasa.gov/news-release/nasa-selects-blue-origin-as-mars-telecommunications-network-provider/"
+        },
+        {
+          "title": "SpaceNews: Rocket Lab protests the award (12 Sep 2026)",
+          "url": "https://spacenews.com/rocket-lab-protests-nasa-award-of-mars-telecom-orbiter-contract/"
+        }
+      ]
+    },
+    {
+      "id": "aeolus",
+      "name": "Relativity Mars orbiter (Aeolus)",
+      "short_name": "Aeolus",
+      "subtitle": "Commercial science orbiter",
+      "agencies": [
+        "Relativity Space",
+        "NASA"
+      ],
+      "countries": [
+        "us"
+      ],
+      "type": "orbiter",
+      "status": "in_development",
+      "launch": {
+        "label": "2028 (target)",
+        "date": "2028-10-01",
+        "year": 2028,
+        "uncertain": true,
+        "note": "NASA and Relativity Space announced the partnership on 17 June 2026. Both NASA and Relativity have given 2028 as the target launch year. A launch month has not been published."
+      },
+      "arrival": {
+        "label": "Not yet announced",
+        "year": 2029,
+        "uncertain": true,
+        "note": "No official arrival date has been published. A 2028 launch in the late-2028 window would typically arrive in 2029."
+      },
+      "goal": "Fly a privately developed Mars science orbiter carrying NASA's Aeolus instruments to measure winds, temperatures, dust and clouds, and to map shallow subsurface ice.",
+      "notes": "NASA is providing the Aeolus instrument suite, built at Ames Research Center, under a reimbursable Space Act Agreement. Relativity is providing the spacecraft, rocket and cruise operations. Relativity also describes a shallow radar sounder and an onboard data-relay computer as part of the mission. NASA has said it will support instrument operations for at least one Martian year.",
+      "bar_start": "2028-09-01",
+      "bar_end": "2029-12-01",
+      "window": "2028",
+      "sources": [
+        {
+          "title": "NASA: public-private partnership for Aeolus (17 Jun 2026)",
+          "url": "https://www.nasa.gov/news-release/nasa-announces-public-private-partnership-to-advance-mars-science/"
+        },
+        {
+          "title": "Relativity Space: Interplanetary Sciences Program",
+          "url": "https://www.relativityspace.com/interplanetary"
+        }
+      ]
+    },
+    {
+      "id": "starship-mars",
+      "name": "Starship cargo to Mars",
+      "short_name": "Starship",
+      "subtitle": "SpaceX",
+      "agencies": [
+        "SpaceX"
+      ],
+      "countries": [
+        "us"
+      ],
+      "type": "cargo",
+      "status": "proposed",
+      "launch": {
+        "label": "No earlier than 2028",
+        "date": "2028-11-01",
+        "year": 2028,
+        "uncertain": true,
+        "note": "SpaceX's Mars page says uncrewed cargo flights to the Martian surface for research, development and exploration start no earlier than 2028. No launch date inside that window has been published."
+      },
+      "arrival": {
+        "label": "Not announced",
+        "year": 2029,
+        "uncertain": true,
+        "note": "SpaceX has not given an arrival date. A late-2028 departure would typically arrive in 2029. A crewed Starship flight to Mars has no date on the company's Mars page."
+      },
+      "goal": "Land uncrewed Starship cargo on Mars for research, development and exploration, as the first step toward a lasting presence.",
+      "notes": "This is a company target, not a confirmed government mission. In February 2026 Reuters reported that SpaceX had told investors it would prioritise the Moon first. Orbital refuelling, which a Mars flight would need, had not been demonstrated as of late 2026. Starship reached orbit on Flight 14 (28 September 2026) and the tower caught a Ship on Flight 15 (14 November 2026).",
+      "bar_start": "2028-09-01",
+      "bar_end": "2029-09-01",
+      "window": "2028",
+      "sources": [
+        {
+          "title": "SpaceX: Mission Mars (cargo flights no earlier than 2028)",
+          "url": "https://www.spacex.com/mars"
+        },
+        {
+          "title": "Reuters: SpaceX delays Mars plans to focus on the Moon (6 Feb 2026)",
+          "url": "https://www.reuters.com/science/spacex-delays-mars-plans-focus-moon-wsj-reports-2026-02-06/"
+        }
+      ]
+    },
+    {
+      "id": "isro-mlm",
+      "name": "Mars Lander Mission",
+      "short_name": "Mangalyaan-2",
+      "subtitle": "ISRO, also called Mangalyaan-2",
+      "agencies": [
+        "ISRO"
+      ],
+      "countries": [
+        "in"
+      ],
+      "type": "lander",
+      "status": "proposed",
+      "launch": {
+        "label": "Uncertain (often cited as 2030)",
+        "date": "2031-03-01",
+        "year": 2031,
+        "uncertain": true,
+        "note": "ISRO's 2025–26 annual report does not give a launch year. Some 2025 remarks by ISRO's chairman were reported as pointing to 2030, but there is no minimum-energy Mars transfer window in calendar 2030. The neighbouring windows are late 2028 and early 2031. Treat any 2030 date as unverified."
+      },
+      "arrival": {
+        "label": "Not announced",
+        "year": 2031,
+        "uncertain": true,
+        "note": "No official arrival date has been published."
+      },
+      "goal": "Follow India's first Mars orbiter with a lander mission to study the Martian surface, the near-surface environment, and Sun–Mars interactions.",
+      "notes": "The Space Commission approved the mission in February 2025. The 2025–26 Department of Space annual report said it was still awaiting Union Cabinet approval, which releases funding. On 5 December 2026, ISRO chairman V. Narayanan again listed a Mars lander among future missions. The official name is Mars Lander Mission; Mangalyaan-2 is the popular name.",
+      "bar_start": "2031-02-01",
+      "bar_end": "2031-12-01",
+      "window": "2031",
+      "sources": [
+        {
+          "title": "ISRO / Department of Space Annual Report 2025–26 (PDF, p. on space science missions)",
+          "url": "https://www.isro.gov.in/media_isro/pdf/AnnualReport/Annual_Report_2025_26_Eng_29042026_Rev.pdf"
+        },
+        {
+          "title": "DT Next: ISRO chairman lists a Mars lander among future missions (5 Dec 2026)",
+          "url": "https://www.dtnext.in/news/national/nvs-03-big-progress-towards-desi-navigation-system-isro"
+        }
+      ]
+    },
+    {
+      "id": "msr",
+      "name": "Mars Sample Return",
+      "short_name": "MSR",
+      "subtitle": "NASA and ESA campaign",
+      "agencies": [
+        "NASA",
+        "ESA"
+      ],
+      "countries": [
+        "us",
+        "eu"
+      ],
+      "type": "sample_return",
+      "status": "cancelled",
+      "launch": {
+        "label": "Cancelled",
+        "year": 2026,
+        "uncertain": false,
+        "note": "The campaign had been aimed at returning Perseverance's cached samples in the 2030s. It has no launch date."
+      },
+      "arrival": {
+        "label": "—",
+        "uncertain": false
+      },
+      "goal": "This NASA–ESA plan would have brought the rock and soil samples collected by Perseverance back to Earth.",
+      "notes": "NASA's official mission page says the project was cancelled when the 2026 U.S. federal budget eliminated funding for it, and instead allocated $110 million for “future Mars missions,” including continued work on technologies developed as part of MSR. The samples Perseverance has already cached remain on Mars. There is no approved replacement mission as of 6 December 2026.",
+      "bar_start": null,
+      "bar_end": null,
+      "window": null,
+      "sources": [
+        {
+          "title": "NASA Science: Mars Sample Return (cancelled)",
+          "url": "https://science.nasa.gov/mission/mars-sample-return/"
+        },
+        {
+          "title": "Science / AAAS: Congress declines to support the existing program (6 Jan 2026)",
+          "url": "https://www.science.org/content/article/nasa-s-mars-sample-return-mission-dead"
+        }
+      ]
+    }
+  ]
+}

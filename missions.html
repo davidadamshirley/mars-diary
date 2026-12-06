@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Future Mars missions | Mars Diary</title>
+  <meta name="description" content="A timeline of planned, approved and proposed Mars missions from late 2026 onward, with sources, as of 6 December 2026.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <!--seo:start-->
+  <link rel="canonical" href="https://marsdiary.app/missions.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mars Diary">
+  <meta property="og:title" content="Future Mars missions | Mars Diary">
+  <meta property="og:description" content="A timeline of planned, approved and proposed Mars missions from late 2026 onward, with sources, as of 6 December 2026.">
+  <meta property="og:url" content="https://marsdiary.app/missions.html">
+  <meta property="og:image" content="https://marsdiary.app/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" type="application/rss+xml" title="Mars Diary" href="feed.xml">
+  <!--seo:end-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500&family=Barlow+Condensed:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/missions.css">
+  <script>document.documentElement.className="js"</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Mars Diary home">
+      <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#fff" stroke-width="1.2"/><path d="M5 20c6-3 10 2 22-3" fill="none" stroke="#fff" stroke-width="1.2"/></svg>
+      <span>Mars Diary</span>
+    </a>
+    <nav aria-label="Main"><a href="index.html">Diary</a><a href="map.html">Map</a><a href="timelapse.html">Timelapse</a><a href="missions.html" aria-current="page">Missions</a><a href="about.html">About</a><a href="feed.xml">RSS</a></nav>
+  </header>
+
+  <main id="main" class="missions-page" tabindex="-1">
+    <div class="intro">
+      <p class="eyebrow" id="m-asof">As of 6 December 2026</p>
+      <h1>Future Mars missions</h1>
+      <p class="lede" id="m-lede">A timeline of Mars missions that are on the way, confirmed, being built, seriously proposed, delayed or cancelled. Dates are agency targets or official statements, checked on 6 December 2026.</p>
+    </div>
+
+    <div id="m-filters" class="m-filters" aria-label="Filters"></div>
+    <p id="m-count" class="m-count">Loading missions&hellip;</p>
+    <p id="m-empty" class="m-empty">No missions match these filters.</p>
+
+    <div class="tl-scroll" id="m-timeline"></div>
+    <div id="m-cards" class="m-cards"></div>
+
+    <section class="m-legend" aria-labelledby="windows-title">
+      <h2 id="windows-title">Launch windows</h2>
+      <ul id="m-windows"></ul>
+    </section>
+
+    <section class="m-credit" aria-labelledby="credit-title">
+      <h2 id="credit-title">Sources and credit</h2>
+      <p>Facts on this page come from official agency pages and reputable news, listed on each card. The list is a snapshot as of 6 December 2026 and will go out of date; see <a href="docs/missions.md">how to update it</a>. This site is not affiliated with NASA, ESA, JAXA, CNSA, ISRO, SpaceX or the other organisations named.</p>
+      <p>Country flags are a local subset of <a href="https://github.com/lipis/flag-icons" rel="noopener">flag-icons</a> (MIT licence). The European Union flag stands for ESA-led missions.</p>
+      <p>Not listed, on purpose:</p>
+      <ul id="m-excluded"></ul>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+  <noscript><p class="banner" style="position:static">The missions timeline needs JavaScript to load <a href="data/missions.json">data/missions.json</a>.</p></noscript>
+  <script src="assets/common.js"></script>
+  <script src="assets/missions.js"></script>
+</body>
+</html>

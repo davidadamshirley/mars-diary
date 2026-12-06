@@ -16,6 +16,7 @@
 - **Filters:** rover, camera, sol range. Per-sol pages list every saved image.
 - **Image pages** with the large image, description, tags, NASA caption, credit line, links to NASA's raw image page and full-resolution file, and an honest provenance label.
 - **Map** (`map.html`): every described photo plotted at the rover's position when it was taken, clustered markers (click for the thumbnail, sol, Grok description and a link to the image page), both rovers' full drive paths and current positions, Jezero / Gale / whole-planet presets, free NASA Trek Mars basemaps. Image pages link to it ("See on map") and show a small locator map. Positions come from NASA/JPL's public rover waypoint feeds (see [docs/map.md](docs/map.md)).
+- **Future missions timeline** (`missions.html`): a visual timeline of planned, approved and proposed Mars missions from late 2026 onward (as of 6 December 2026), with country flags, status pills, launch-window bands and source links. The facts live in [`data/missions.json`](data/missions.json); see [docs/missions.md](docs/missions.md).
 - **Timelapse** (`timelapse.html`): short clips built from one rover camera's frames on one sol, in time order. Curiosity clips show its drive (the numbered traverse navigation-camera images it takes while driving); Perseverance's raw feed has no drive frames, so its clips show the frames taken at its stops. Built by `scripts/make_timelapse.py` with ffmpeg from NASA's free raw-image feeds; clip, poster and WebP fallback are each under 5 MB. See [docs/timelapse.md](docs/timelapse.md). Clips are unprocessed NASA/JPL-Caltech raw images.
 - **RSS feed** (`feed.xml`), `sitemap.xml`, Open Graph tags, favicon, responsive, keyboard-accessible, dark, cinematic design. Image `alt` text is the description. Images are hot-linked from NASA and **never stored in this repo**; the only NASA-derived files committed are the small timelapse clips in `assets/timelapse/`.
 
@@ -111,6 +112,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT
 ## Credits and licence
 - Code: [MIT](LICENSE), © 2026 David Adam Shirley ([@xdas83](https://x.com/xdas83)).
 - Images and image metadata: **NASA/JPL-Caltech** (with credited partners such as MSSS, ASU, LANL/CNES/IRAP). NASA imagery is generally not copyrighted; see the [JPL image use policy](https://www.jpl.nasa.gov/jpl-image-use-policy). Raw images are unprocessed. **This project is not affiliated with or endorsed by NASA.**
+- Country flags on the missions timeline are a local subset of [flag-icons](https://github.com/lipis/flag-icons) (MIT).
+- Mission-timeline facts are taken from official agency pages and reputable news, cited on each card, as of 6 December 2026.
 - Back to the [portfolio](https://davidadamshirley.github.io/portfolio/).
 
 ## CI workflows

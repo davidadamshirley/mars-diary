@@ -191,7 +191,7 @@ def build_feed(items: list, site: dict, now: str) -> str:
 def build_sitemap(images: list, site: dict, now: str) -> str:
     base = site["base_url"]
     day = now[:10]
-    urls = [(base, day), (base + "about.html", day), (base + "map.html", day), (base + "timelapse.html", day)]
+    urls = [(base, day), (base + "about.html", day), (base + "map.html", day), (base + "missions.html", day), (base + "timelapse.html", day)]
     for iid, d in images[:SITEMAP_MAX_IMAGES]:
         urls.append((f"{base}image.html?id={quote(iid, safe='')}", d or day))
     out = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
@@ -207,6 +207,7 @@ OG_RE = re.compile(r"<!--seo:start-->.*?<!--seo:end-->", re.S)
 PAGES = {"index.html": ("Mars Diary: plain-English search of Mars rover images", ""),
          "about.html": ("About Mars Diary", "about.html"),
          "map.html": ("Map of where on Mars each photo was taken | Mars Diary", "map.html"),
+         "missions.html": ("Future Mars missions | Mars Diary", "missions.html"),
          "timelapse.html": ("Timelapse: rover's-eye drives | Mars Diary", "timelapse.html"),
          "image.html": ("Mars rover image | Mars Diary", "image.html")}
 
