@@ -118,10 +118,10 @@
 /* ---------------------------------------------- cards */
 .m-cards {
   max-width: var(--max); margin: 0 auto; display: grid; gap: 1rem;
-  grid-template-columns: 1fr;
+  grid-template-columns: minmax(0, 1fr);
 }
 @media (min-width: 820px) {
-  .m-cards { grid-template-columns: 1fr 1fr; }
+  .m-cards { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
 }
 .m-card {
   border: 1px solid var(--line); padding: 1.3rem 1.25rem 1.2rem;
@@ -129,7 +129,8 @@
   scroll-margin-top: 6rem;
 }
 .m-card.is-hidden { display: none; }
-.m-card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; }
+.m-card-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: .6rem 1rem; }
+.m-card-top > div:first-child { flex: 1 1 11rem; min-width: 0; }
 .m-card h2 { font-size: 1.55rem; letter-spacing: .14em; margin: .2rem 0 0; }
 .m-card .sub { color: var(--muted); font: 400 .68rem var(--body); letter-spacing: .16em; text-transform: uppercase; margin: 0; }
 .m-card .goal { margin: .2rem 0 0; color: #ececec; }
@@ -189,7 +190,7 @@
   .tl-end { display: none; }
   .m-filters { gap: .85rem; }
   .m-filter-row .lab { flex: 0 0 100%; }
-  .m-cards { grid-template-columns: 1fr; }
+  .m-cards { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 540px) {
