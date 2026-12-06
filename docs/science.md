@@ -55,5 +55,5 @@ Re-check Shapes before a later reprint; volunteer workflows can finish when thei
 
 ## Navigation
 
-The header nav on every science page is written by `scripts/sync_nav.py` (the `Science` entry points at
-`science/index.html`; sub-pages highlight it). After editing a science page's header, run `python3 scripts/sync_nav.py`.
+The header nav and footer on every page are written by `scripts/sync_nav.py` (the `Science` dropdown lists the hub and the five
+science pages; the current page and its group get `aria-current`). After editing a science page's header, run `python3 scripts/sync_nav.py`.
