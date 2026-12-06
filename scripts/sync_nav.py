@@ -37,7 +37,7 @@ NAV = [
 ]
 # Pages that highlight a different nav item than their own file name (image pages belong to no item).
 CURRENT_OVERRIDE = {"image.html": None, "plan/base.html": "plan/index.html", "plan/landing.html": "plan/index.html", "plan/trip.html": "plan/index.html",
-                    **{f"science/{n}.html": "science/index.html" for n in ("clock", "weather", "traverse", "cameras", "seasons")}}
+                    **{f"science/{n}.html": "science/index.html" for n in ("clock", "weather", "traverse", "cameras", "seasons", "citizen")}}
 
 HEADER_RE = re.compile(r'(<header class="(?:site-header[^"]*|bar)"[^>]*>)(.*?)(</header>)', re.S)
 NAV_PART_RE = re.compile(r'\s*<button class="nav-toggle".*?</button>|\s*<nav\b.*?</nav>|\s*<a class="navlink"[^>]*>.*?</a>', re.S)

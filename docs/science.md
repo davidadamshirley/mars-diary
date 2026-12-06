@@ -1,6 +1,6 @@
 # Science pages
 
-`science/` holds five pages built on free public NASA/JPL data. Everything runs in the browser except the Earth–Mars
+`science/` holds pages built on free public NASA/JPL data, plus a citizen-science directory. Everything runs in the browser except the Earth–Mars
 distance, which needs a small server function because JPL Horizons sends no CORS header.
 
 | Page | Data | Label on page |
@@ -10,6 +10,7 @@ distance, which needs a small server function because JPL Horizons sends no CORS
 | `science/traverse.html` | MMGIS waypoint GeoJSON for M20 and MSL (`mars.nasa.gov/mmgis-maps/...`, CORS open) | Measured |
 | `science/cameras.html` | Static, from NASA instrument pages and PIA16799 / PIA16800 | Reference |
 | `science/seasons.html` | Ls from Mars24, NASA's 2019 list of global dust storms, Lemmon et al. tau archive (linked) | Computed, Reference, Archive |
+| `science/citizen.html` | Official joinable projects only (Cloudspotting on Mars, Cloudspotting on Mars: Shapes, HiWish), checked 6 Dec 2026 against project pages and the Zooniverse API | Reference |
 
 ## Mars clock
 
@@ -38,6 +39,15 @@ estimate it. No key, no storage, free on the Hobby plan. Tests: `tests/science/m
 - Curiosity's `dist_km` field is not monotonic over history, so the distance chart is the running sum of per-drive
   `dist_m`. The headline total is NASA's latest `dist_km`.
 - Rover local times use the landing-site coordinates, not the rover's current position (a difference under a minute).
+
+
+## Citizen science
+
+`science/citizen.html` lists only projects verified as accepting public volunteers on 6 December 2026:
+Cloudspotting on Mars (NASA JPL, Zooniverse), Cloudspotting on Mars: Shapes (CSUSB/JPL, MAVEN; re-checked live
+via the Zooniverse API the same day), and HiWish (University of Arizona HiRISE). A short note records that
+AI4Mars and Planet Four (including Terrains and Ridges) have finished and are not offered as joinable.
+Re-check Shapes before a later reprint; volunteer workflows can finish when their data is complete.
 
 ## Tests
 

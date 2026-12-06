@@ -9,7 +9,7 @@ import pytest
 
 from conftest import ROOT
 
-PAGES = ["index.html", "clock.html", "weather.html", "traverse.html", "cameras.html", "seasons.html"]
+PAGES = ["index.html", "clock.html", "weather.html", "traverse.html", "cameras.html", "seasons.html", "citizen.html"]
 
 
 @pytest.mark.parametrize("name", PAGES)
@@ -57,3 +57,31 @@ def test_science_node_tests():
     tests = sorted(str(p) for p in (ROOT / "tests/science").glob("*.test.js"))
     r = subprocess.run(["node", "--test", *tests], cwd=ROOT, capture_output=True, text=True, timeout=120)
     assert r.returncode == 0, r.stdout[-3000:] + r.stderr[-2000:]
+
+
+def test_citizen_science_lists_only_active_projects():
+    html = (ROOT / "science/citizen.html").read_text(encoding="utf-8")
+    assert "Citizen science" in html
+    joins = {
+        "https://www.zooniverse.org/projects/marek-slipski/cloudspotting-on-mars",
+        "https://www.zooniverse.org/projects/matteocrismani/cloudspotting-on-mars-shapes",
+        "https://www.uahirise.org/hiwish/",
+    }
+    for url in joins:
+        assert f'class="btn" href="{url}"' in html, url
+        assert ">Join</a>" in html
+    # Finished projects are noted, but must not be offered as something to join.
+    for name in ("AI4Mars", "Planet Four"):
+        assert name in html
+    finished_join = (
+        "hiro-ono/ai4mars",
+        "mschwamb/planet-four",
+        "planet-four-terrains",
+        "planet-four-ridges",
+    )
+    for chunk in re.findall(r'<a class="btn" href="([^"]+)"', html):
+        assert not any(f in chunk for f in finished_join), chunk
+    assert "no longer accepting classifications" in html
+    assert "science/citizen.html" in (ROOT / "science/index.html").read_text(encoding="utf-8") or 'href="citizen.html"' in (ROOT / "science/index.html").read_text(encoding="utf-8")
+    hub = (ROOT / "science/index.html").read_text(encoding="utf-8")
+    assert 'href="citizen.html"' in hub
