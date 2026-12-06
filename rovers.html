@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meet the rovers: 3D Perseverance and Curiosity | Mars Diary</title>
+  <meta name="description" content="Spin and zoom 3D models of NASA's Perseverance and Curiosity rovers, tap the parts to learn what they do, and jump to photos from each camera.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <!--seo:start-->
+  <link rel="canonical" href="https://marsdiary.app/rovers.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mars Diary">
+  <meta property="og:title" content="Meet the rovers: 3D Perseverance and Curiosity | Mars Diary">
+  <meta property="og:description" content="An open, searchable, plain-English archive of NASA Perseverance and Curiosity raw rover images.">
+  <meta property="og:url" content="https://marsdiary.app/rovers.html">
+  <meta property="og:image" content="https://marsdiary.app/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" type="application/rss+xml" title="Mars Diary" href="feed.xml">
+  <!--seo:end-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500&family=Barlow+Condensed:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/rovers.css">
+  <script>document.documentElement.className="js"</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Mars Diary home">
+      <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#fff" stroke-width="1.2"/><path d="M5 20c6-3 10 2 22-3" fill="none" stroke="#fff" stroke-width="1.2"/></svg>
+      <span>Mars Diary</span>
+    </a>
+    <nav aria-label="Main"><a href="index.html">Diary</a><a href="map.html">Map</a><a href="timelapse.html">Timelapse</a><a href="missions.html">Missions</a><a href="detective.html">Detective</a><a href="window.html">Window</a><a href="soundscape.html">Listen</a><a href="rovers.html" aria-current="page">Rovers</a><a href="about.html">About</a><a href="feed.xml">RSS</a></nav>
+  </header>
+
+  <main id="main" class="rv-page" tabindex="-1">
+    <section class="rv-hero">
+      <p class="eyebrow">Meet the rovers</p>
+      <h1>Perseverance &amp; Curiosity</h1>
+      <p class="rv-intro">Two NASA rovers have been taking the photos in this diary. Drag to spin each one, scroll or pinch to zoom, and tap a numbered dot to learn what that part is, what it does, and one fact. Camera dots link to that camera&rsquo;s photos in the archive.</p>
+      <p class="rv-jump"><a href="#perseverance">Perseverance</a><a href="#curiosity">Curiosity</a><a href="#compare">Side by side</a><a href="#sources">Sources</a></p>
+    </section>
+
+    <section id="perseverance" class="rv-rover" aria-labelledby="h-perseverance">
+      <div class="rv-head"><h2 id="h-perseverance">Perseverance</h2><p class="meta">Mars 2020 &middot; Jezero Crater</p></div>
+      <div class="rv-grid">
+        <div class="rv-stage">
+          <p class="rv-loading">Loading 3D model&hellip;</p><p class="rv-fail">The 3D viewer needs WebGL. Pick a part from the list to read about it.</p>
+          <div class="rv-tools"><button type="button" class="rv-spin" aria-pressed="true">Auto-rotate</button><button type="button" class="rv-reset">Reset view</button></div>
+          <p class="rv-hint">Drag to spin &middot; scroll or pinch to zoom &middot; tap a dot</p>
+        </div>
+        <aside class="rv-panel" aria-label="Perseverance parts">
+          <div class="rv-detail" aria-live="polite"></div>
+          <ol class="rv-parts" aria-label="All parts"></ol>
+        </aside>
+      </div>
+      <p class="rv-note">NASA&rsquo;s model shows the mast folded down on the deck, so the camera &ldquo;head&rdquo; sits low. Dots on the belly are best seen from below: drag to tilt up.</p>
+    </section>
+
+    <section id="curiosity" class="rv-rover" aria-labelledby="h-curiosity">
+      <div class="rv-head"><h2 id="h-curiosity">Curiosity</h2><p class="meta">Mars Science Laboratory &middot; Gale Crater</p></div>
+      <div class="rv-grid">
+        <div class="rv-stage">
+          <p class="rv-loading">Loading 3D model&hellip;</p><p class="rv-fail">The 3D viewer needs WebGL. Pick a part from the list to read about it.</p>
+          <div class="rv-tools"><button type="button" class="rv-spin" aria-pressed="true">Auto-rotate</button><button type="button" class="rv-reset">Reset view</button></div>
+          <p class="rv-hint">Drag to spin &middot; scroll or pinch to zoom &middot; tap a dot</p>
+        </div>
+        <aside class="rv-panel" aria-label="Curiosity parts">
+          <div class="rv-detail" aria-live="polite"></div>
+          <ol class="rv-parts" aria-label="All parts"></ol>
+        </aside>
+      </div>
+      <p class="rv-note">This is NASA&rsquo;s &ldquo;static&rdquo; Curiosity model with the robotic arm held out in front. Dots marked &ldquo;inside&rdquo; show the outside of the body above the part.</p>
+    </section>
+
+    <noscript><p class="banner" style="position:static">The 3D viewers need JavaScript. The facts below and the <a href="#sources">sources</a> work without it.</p></noscript>
+
+    <section id="compare" class="rv-compare-wrap" aria-labelledby="h-compare">
+      <h2 id="h-compare">Side by side</h2>
+      <table class="rv-compare">
+        <thead><tr><th scope="col"><span class="sr-only">Fact</span></th><th scope="col">Perseverance</th><th scope="col">Curiosity</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Launch</th><td data-r="Perseverance">30 July 2020 <sup><a href="#src-1">[1]</a></sup></td><td data-r="Curiosity">26 November 2011 <sup><a href="#src-5">[5]</a></sup></td></tr>
+          <tr><th scope="row">Landing</th><td data-r="Perseverance">18 February 2021 <sup><a href="#src-1">[1]</a></sup></td><td data-r="Curiosity">6 August 2012 (Universal Time) <sup><a href="#src-8">[8]</a></sup></td></tr>
+          <tr><th scope="row">Landing site</th><td data-r="Perseverance">Jezero Crater, 28 miles (45 kilometers) wide, on the western edge of Isidis Planitia. Scientists believe it once held a lake and a river delta. <sup><a href="#src-1">[1]</a></sup></td><td data-r="Curiosity">Gale Crater, about the size of Connecticut and Rhode Island combined. The touchdown site, Bradbury Landing, is near the foot of the layered Mount Sharp (Aeolis Mons). <sup><a href="#src-8">[8]</a></sup></td></tr>
+          <tr><th scope="row">Mission goal</th><td data-r="Perseverance">Seek signs of ancient life and collect samples of rock and regolith for possible return to Earth. <sup><a href="#src-1">[1]</a></sup></td><td data-r="Curiosity">Determine whether Mars was ever able to support microbial life. <sup><a href="#src-5">[5]</a></sup></td></tr>
+          <tr><th scope="row">Size</th><td data-r="Perseverance">About 10 feet (3 meters) long, 9 feet (2.7 meters) wide and 7 feet (2.2 meters) tall <sup><a href="#src-2">[2]</a></sup></td><td data-r="Curiosity">About 10 feet long, 9 feet wide and 7 feet tall, not including the arm <sup><a href="#src-5">[5]</a></sup></td></tr>
+          <tr><th scope="row">Mass</th><td data-r="Perseverance">2,260 pounds (1,025 kilograms) <sup><a href="#src-2">[2]</a></sup></td><td data-r="Curiosity">1,982 pounds (899 kilograms) in Earth gravity; 743 pounds (337 kilograms) in Mars gravity <sup><a href="#src-5">[5]</a></sup></td></tr>
+          <tr><th scope="row">Robotic arm</th><td data-r="Perseverance">7 feet (2.1 meters) <sup><a href="#src-2">[2]</a></sup></td><td data-r="Curiosity">About 7 feet (2.1 meters) <sup><a href="#src-7">[7]</a></sup></td></tr>
+          <tr><th scope="row">Power</th><td data-r="Perseverance">Radioisotope generator (MMRTG): about 110 watts at launch, declining a few percent per year <sup><a href="#src-2">[2]</a></sup></td><td data-r="Curiosity">Radioisotope generator (MMRTG): about 110 watts at launch <sup><a href="#src-8">[8]</a></sup></td></tr>
+          <tr><th scope="row">Wheels</th><td data-r="Perseverance">Six aluminum wheels, 20.7 inches (52.5 centimeters) across <sup><a href="#src-2">[2]</a></sup></td><td data-r="Curiosity">Six aluminum wheels, about 20 inches (0.5 meters) across <sup><a href="#src-7">[7]</a></sup></td></tr>
+          <tr><th scope="row">Distance driven</th><td data-r="Perseverance">45.22 kilometers (28.10 miles) on sol 2006, 11 October 2026, a record for any vehicle on another world <sup><a href="#src-9">[9]</a></sup></td><td data-r="Curiosity">More than 38.07 kilometers (23.65 miles) as of 11 October 2026 <sup><a href="#src-9">[9]</a></sup></td></tr>
+        </tbody>
+      </table>
+      <p class="rv-fine">Distances are NASA&rsquo;s figures for 11 October 2026, so both rovers have driven farther since. Live positions: <a href="https://mars.nasa.gov/maps/location/?mission=M20" rel="noopener">Perseverance</a> &middot; <a href="https://mars.nasa.gov/maps/location/?mission=MSL" rel="noopener">Curiosity</a> (NASA). See also this site&rsquo;s <a href="map.html">map</a>.</p>
+    </section>
+
+    <section id="sources" class="rv-sources" aria-labelledby="h-sources">
+      <h2 id="h-sources">Sources and credits</h2>
+      <p class="rv-fine">Every fact on this page comes from the NASA and JPL pages below. Where NASA&rsquo;s own pages differ slightly (for example the length of Curiosity&rsquo;s arm), the more specific figure is used.</p>
+      <ol class="rv-srclist">
+        <li id="src-1"><a href="https://science.nasa.gov/mission/mars-2020-perseverance/" rel="noopener">NASA Science: Mars 2020 Perseverance Rover</a></li>
+        <li id="src-2"><a href="https://science.nasa.gov/mission/mars-2020-perseverance/rover-components/" rel="noopener">NASA Science: Perseverance rover components</a></li>
+        <li id="src-3"><a href="https://science.nasa.gov/mission/mars-2020-perseverance/science-instruments/" rel="noopener">NASA Science: Perseverance science instruments</a></li>
+        <li id="src-4"><a href="https://science.nasa.gov/mission/mars-2020-perseverance/ingenuity-mars-helicopter/" rel="noopener">NASA Science: Ingenuity Mars Helicopter</a></li>
+        <li id="src-5"><a href="https://science.nasa.gov/mission/msl-curiosity/" rel="noopener">NASA Science: Mars Science Laboratory, Curiosity Rover</a></li>
+        <li id="src-6"><a href="https://science.nasa.gov/mission/msl-curiosity/science-instruments/" rel="noopener">NASA Science: Curiosity science instruments</a></li>
+        <li id="src-7"><a href="https://mars.nasa.gov/multimedia/interactives/learncuriosity/index-2.html" rel="noopener">NASA/JPL: Learn About Me, Curiosity</a></li>
+        <li id="src-8"><a href="https://mars.nasa.gov/system/downloadable_items/44743_MSL_Fact_Sheet.pdf" rel="noopener">NASA/JPL: Mars Science Laboratory/Curiosity fact sheet (PDF)</a></li>
+        <li id="src-9"><a href="https://www.jpl.nasa.gov/news/nasas-perseverance-sets-off-world-record-for-total-distance-driven/" rel="noopener">JPL: NASA&rsquo;s Perseverance Sets Off-World Record for Total Distance Driven (12 October 2026)</a></li>
+        <li id="src-10"><a href="https://www.jpl.nasa.gov/news/109-million-names-now-aboard-nasas-perseverance-mars-rover/" rel="noopener">JPL: 10.9 Million Names Now Aboard NASA&rsquo;s Perseverance Mars Rover (26 March 2020)</a></li>
+      </ol>
+      <h3>3D models</h3>
+      <ul class="rv-srclist rv-models">
+        <li><strong>Perseverance:</strong> &ldquo;Mars 2020 Perseverance Rover.glb&rdquo;, NASA/JPL-Caltech, from <a href="https://science.nasa.gov/3d-resources/mars-2020-perseverance-rover/" rel="noopener">NASA 3D Resources</a> (<a href="https://github.com/nasa/NASA-3D-Resources" rel="noopener">GitHub mirror</a>). Unmodified, 4.99 MB.</li>
+        <li><strong>Curiosity:</strong> &ldquo;Curiosity Rover, 3D Model&rdquo; (static glTF), NASA/JPL-Caltech, from <a href="https://science.nasa.gov/resource/curiosity-rover-3d-model/" rel="noopener">NASA Science</a>. Re-compressed for the web with Draco and WebP textures (11.9 MB to 0.72 MB); shape and look unchanged.</li>
+        <li>NASA 3D Resources are free to download and use under the <a href="https://www.nasa.gov/nasa-brand-center/images-and-media" rel="noopener">NASA images and media usage guidelines</a>. Credit: <strong>NASA/JPL-Caltech</strong>. This site is not affiliated with or endorsed by NASA.</li>
+        <li>Viewer: Google <a href="https://modelviewer.dev" rel="noopener">&lt;model-viewer&gt;</a> (Apache-2.0, includes three.js and the Draco decoder, MIT/Apache-2.0), served from this site. Hotspot positions are hand-placed and approximate.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+  <script type="module" src="assets/vendor/model-viewer.min.js"></script>
+  <script src="assets/common.js"></script>
+  <script src="assets/rovers.js"></script>
+</body>
+</html>
