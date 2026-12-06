@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write the one shared site navigation into every page (root *.html and plan/*.html).
+"""Write the one shared site navigation into every page (root *.html, plan/*.html and science/*.html).
 
 The nav list lives here, once. Run after adding a page or changing the list:
 
@@ -31,11 +31,13 @@ NAV = [
     ("Listen", "soundscape.html"),
     ("Rovers", "rovers.html"),
     ("Plan", "plan/index.html"),
+    ("Science", "science/index.html"),
     ("About", "about.html"),
     ("RSS", "feed.xml"),
 ]
 # Pages that highlight a different nav item than their own file name (image pages belong to no item).
-CURRENT_OVERRIDE = {"image.html": None, "plan/base.html": "plan/index.html", "plan/landing.html": "plan/index.html", "plan/trip.html": "plan/index.html"}
+CURRENT_OVERRIDE = {"image.html": None, "plan/base.html": "plan/index.html", "plan/landing.html": "plan/index.html", "plan/trip.html": "plan/index.html",
+                    **{f"science/{n}.html": "science/index.html" for n in ("clock", "weather", "traverse", "cameras", "seasons")}}
 
 HEADER_RE = re.compile(r'(<header class="(?:site-header[^"]*|bar)"[^>]*>)(.*?)(</header>)', re.S)
 NAV_PART_RE = re.compile(r'\s*<button class="nav-toggle".*?</button>|\s*<nav\b.*?</nav>|\s*<a class="navlink"[^>]*>.*?</a>', re.S)
@@ -43,7 +45,7 @@ CSS_LINK_RE = re.compile(r'(?P<ind>[ \t]*)<link rel="stylesheet" href="(?P<pre>(
 
 
 def pages() -> list[Path]:
-    return sorted(ROOT.glob("*.html")) + sorted((ROOT / "plan").glob("*.html"))
+    return sorted(ROOT.glob("*.html")) + sorted((ROOT / "plan").glob("*.html")) + sorted((ROOT / "science").glob("*.html"))
 
 
 def nav_html(rel: str, indent: str) -> str:

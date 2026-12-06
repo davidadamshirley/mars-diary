@@ -42,3 +42,8 @@ estimate it. No key, no storage, free on the Hobby plan. Tests: `tests/science/m
 ## Tests
 
 `pytest` runs `tests/test_science.py`, which also runs `node --test tests/science/*.test.js`.
+
+## Navigation
+
+The header nav on every science page is written by `scripts/sync_nav.py` (the `Science` entry points at
+`science/index.html`; sub-pages highlight it). After editing a science page's header, run `python3 scripts/sync_nav.py`.
