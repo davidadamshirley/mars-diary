@@ -104,7 +104,7 @@
     if (!b) return;
     if (manifest && manifest.sample_images > 0) {
       b.hidden = false;
-      b.textContent = 'Launch sample: descriptions are examples until the first Grok batch runs.';
+      b.textContent = 'Some descriptions are still labelled samples from the launch demo. Images in the first Grok batch are labelled “Described by Grok”.'
     }
   };
 

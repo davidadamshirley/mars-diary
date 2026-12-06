@@ -7,7 +7,7 @@
 ![screenshot](docs/screenshot.png)
 ![image page](docs/screenshot-image.png)
 
-> **Sample data notice.** The repository ships with 50 real recent NASA image records whose descriptions were **written by hand for the demo** (provider `sample`). The site labels them as such. Real Grok descriptions appear once the first Grok Bot batch has run and been merged.
+> **Sample data notice.** The repository ships with 50 real recent NASA image records whose descriptions were **written by hand for the demo** (provider `sample`). The site labels them as such. The first Grok Bot batch (20 images, 6 Dec 2026) is merged and labelled “Described by Grok”; remaining sample descriptions stay clearly labelled.
 
 ## What it does
 - **Diary view:** latest sols first, one card per rover per sol, with the Earth date, camera chips, a thumbnail strip and a one-paragraph summary.
