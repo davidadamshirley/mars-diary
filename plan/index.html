@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plan | Mars Diary</title>
+  <meta name="description" content="Planning tools for getting people to Mars: trip planner, landing sites and bases, built on public NASA and JPL data.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="canonical" href="https://marsdiary.app/plan/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500&family=Barlow+Condensed:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="../assets/style.css">
+  <style>
+    .plan-hub { max-width: 1100px; margin: 0 auto; padding: 6rem var(--pad) 5rem; }
+    .plan-hub h1 { font-size: clamp(2.2rem, 7vw, 4.4rem); letter-spacing: .2em; }
+    .plan-hub .lede { max-width: 44rem; color: #d6d6d6; margin: 1rem 0 2.5rem; }
+    .plan-cards { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1px; background: rgba(255,255,255,.2); border: 1px solid rgba(255,255,255,.2); }
+    .plan-cards li { background: #000; }
+    .plan-cards a { display: block; padding: 1.6rem 1.5rem 1.8rem; text-decoration: none; height: 100%; }
+    .plan-cards a:hover { background: #111; }
+    .plan-cards h2 { font-size: 1.15rem; letter-spacing: .26em; margin-bottom: .7rem; }
+    .plan-cards p { margin: 0; color: #bdbdbd; font-size: .95rem; line-height: 1.55; }
+  </style>
+  <script>document.documentElement.className="js"</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header solid">
+    <a class="brand" href="../index.html" aria-label="Mars Diary home">
+      <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#fff" stroke-width="1.2"/><path d="M5 20c6-3 10 2 22-3" fill="none" stroke="#fff" stroke-width="1.2"/></svg>
+      <span>Mars Diary</span>
+    </a>
+    <nav aria-label="Main"><a href="../index.html">Diary</a><a href="../map.html">Map</a><a href="../timelapse.html">Timelapse</a><a href="index.html" aria-current="page">Plan</a><a href="../about.html">About</a><a href="../feed.xml">RSS</a></nav>
+  </header>
+  <main id="main" class="plan-hub" tabindex="-1">
+    <h1>Plan</h1>
+    <p class="lede">Tools for the practical side of getting to Mars, built on public NASA and JPL data and free to run. Each one states its method, its sources and its limits.</p>
+    <ul class="plan-cards" id="plan-cards">
+      <li><a href="trip.html"><h2>Trip planner</h2><p>Pick a launch window and date; see the real transfer orbit in 3D, a porkchop plot, trip time, launch energy and what a Starship-class ship would need.</p></a></li>
+    </ul>
+  </main>
+</body>
+</html>
