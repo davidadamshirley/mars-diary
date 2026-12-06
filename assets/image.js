@@ -42,6 +42,10 @@
       var tags = el('ul', { class: 'chips tags', 'aria-label': 'Tags' });
       (d.tags || []).forEach(function (t) { tags.appendChild(el('li', {}, [el('a', { href: 'index.html?q=' + encodeURIComponent(t), text: t })])); });
       main.appendChild(tags);
+      if (typeof d.oddity_score === 'number' && d.oddity_score >= 6) {   // 6 = FLAG_MIN in scripts/mdlib/oddities.py
+        main.appendChild(el('a', { class: 'badge badge-flag', href: 'detective.html', title: 'Grok scored this ' + d.oddity_score + '/10 for unusualness', text: 'Grok flagged this \u00b7 ' + d.oddity_score + '/10' }));
+        if (d.oddity_reason) main.appendChild(el('p', { class: 'flag-reason', text: d.oddity_reason }));
+      }
     } else {
       main.appendChild(el('p', { class: 'desc', text: 'Awaiting a description.' }));
       main.appendChild(el('p', { class: 'muted', text: 'Each day a capped batch of images is described by Grok, so some images wait their turn.' }));

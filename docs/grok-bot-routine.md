@@ -17,7 +17,7 @@ Run `prepare` shortly **before** the routine fires and `merge` some time **after
 ```
 (Routine scheduled at about 06:15 in this example.) Both commands are idempotent. `prepare` re-run on the same day leaves an unprocessed pending file untouched; `merge` with no results file just reports that the routine has not run yet. Use `NO_PUSH=1 scripts/daily_batch.sh merge` to commit locally only, and `MERGE_ALL=1` to merge every waiting results file.
 
-The public site is hosted on **Vercel** (Hobby) at https://marsdiary.app, project `prj_QZQXCebnaxxiA0PcBOmWBSfmikIZ`. Git auto-deploy is not linked, so a push alone does not update the live site. After a successful `merge` (and any other change that should go live), the Grok Bot / agent run that performed the merge must also create a **production** deployment with the Vercel connector: `user-Vercel` tool `create_deployment`, project `prj_QZQXCebnaxxiA0PcBOmWBSfmikIZ`, team `team_EOOqf6fxAK0VB8SvsSd6KdVW`. Deploy the static site files (`index.html`, `about.html`, `image.html`, `assets/`, `data/`, `feed.xml`, `sitemap.xml`, `site.json`). Never print tokens. `scripts/merge_results.py` prints this reminder after a successful push.
+The public site is hosted on **Vercel** (Hobby) at https://marsdiary.app, project `prj_QZQXCebnaxxiA0PcBOmWBSfmikIZ`. Git auto-deploy is not linked, so a push alone does not update the live site. After a successful `merge` (and any other change that should go live), the Grok Bot / agent run that performed the merge must also create a **production** deployment with the Vercel connector: `user-Vercel` tool `create_deployment`, project `prj_QZQXCebnaxxiA0PcBOmWBSfmikIZ`, team `team_EOOqf6fxAK0VB8SvsSd6KdVW`. Deploy the static site files (`index.html`, `about.html`, `image.html`, `detective.html`, `assets/`, `data/`, `feed.xml`, `sitemap.xml`, `site.json`) **and** the voting functions (`api/`, `package.json`); leaving `api/` out would switch the Detective votes off. The votes live in the project's Vercel Blob store (`BLOB_READ_WRITE_TOKEN` is already set on the project); see [docs/detective.md](detective.md). Never print tokens. `scripts/merge_results.py` prints this reminder after a successful push.
 
 The routine must be able to read `pending/YYYY-MM-DD.json` and write `results/YYYY-MM-DD.json` on the box (or in whatever shared location you configure with `grokbot.pending_dir` / `grokbot.results_dir` in `config.yml`). The `results_path` field inside each pending file is the absolute path to write.
 
@@ -53,6 +53,13 @@ Written by `scripts/prepare_batch.py`. Up to `grokbot.batch_size` (default 20) u
       "image_url": "https://mars.nasa.gov/msl-raw-images/msss/05094/mahli/3000000123MR0001230000000E01_DXXX.jpg",
       "nasa_caption": "This raw image was taken by MAHLI onboard NASA's Mars rover Curiosity on Sol 5094.",
       "page_url": "https://mars.nasa.gov/raw_images/987654"
+    },
+    {
+      "id": "perseverance-2057-EXAMPLE_ID_OF_A_SCORE_ONLY_ITEM",
+      "rover": "perseverance", "sol": 2057, "earth_date": "2026-12-03", "camera": "SHERLOC_WATSON",
+      "camera_name": "Sherloc Watson", "image_url": "https://example.invalid/already-described.jpg",
+      "nasa_caption": "", "page_url": "", "score_only": true,
+      "description": "The description Grok already wrote for this image (context only; do not rewrite it)."
     }
   ]
 }
@@ -75,7 +82,14 @@ Written by the routine. `generated_at` is stored as the description timestamp. `
       "description": "A flat, sandy plain with scattered pale rocks stretches towards a low, hazy horizon. Part of the rover's deck appears at the bottom edge of the frame.",
       "tags": ["sandy plain", "pale rocks", "horizon", "rover deck", "navcam view"],
       "features": ["rocks", "sand", "horizon", "rover hardware"],
-      "quality": "ok"
+      "quality": "ok",
+      "oddity_score": 2,
+      "oddity_reason": "Ordinary sandy ground with scattered pale rocks."
+    },
+    {
+      "id": "perseverance-2057-EXAMPLE_ID_OF_A_SCORE_ONLY_ITEM",
+      "oddity_score": 8,
+      "oddity_reason": "A rock face with unusual spherical pits that look unlike the surrounding rocks."
     },
     {
       "id": "curiosity-5094-3000000123MR0001230000000E01_DXXX",
@@ -93,6 +107,12 @@ Written by the routine. `generated_at` is stored as the description timestamp. `
 }
 ```
 
+### Oddity scores (Citizen Mars Detective)
+
+Every result also carries `oddity_score` (integer 0-10) and `oddity_reason` (one line, 8-160 characters) so the site can show Grok's daily picks of unusual photos on `detective.html`. 0 = ordinary ground or sky; 3-5 = mildly interesting; 6 or more = **flagged** ("Grok flagged this"); 9-10 = very unusual (odd rock shapes, tracks or marks, cloud or dust shapes, strange textures, unexpected objects). Judge only what is visible, the same way as for descriptions: no claims about life, water or origin. Scores are one model's opinion of one JPEG; the site says so.
+
+`pending` items with `"score_only": true` are images Grok **already described** before oddity scoring existed. For these, return only `id`, `oddity_score` and `oddity_reason` (no new description). `prepare` adds up to `grokbot.oddity_backfill_per_batch` (default 20) of them to each batch until every Grok-described image has a real score. Nothing is ever scored by a script or by guesswork: images without a score are simply not on the Detective page.
+
 ### Validation (enforced by `scripts/merge_results.py`)
 Invalid items are **rejected and reported**, never merged; valid items in the same file still are.
 
@@ -101,6 +121,7 @@ Invalid items are **rejected and reported**, never merged; valid items in the sa
 - `tags`: 3-10 strings, all lowercase, no duplicates
 - `features`: zero or more, each from the vocabulary below
 - `quality`: one of `ok`, `dark`, `blurry`, `partial`
+- `oddity_score` / `oddity_reason`: both or neither (the prompt asks for both); score is an integer 0-10 (not a string, not a boolean); reason 8-160 characters, at most 2 short sentences. A bad value rejects the whole item so it is retried later. `score_only` pending items must return both fields and are only accepted for images that already have a Grok description and no score yet
 - `skipped: true` (with a `reason`) is reported and left undescribed, to be retried in a later batch
 - file-level: `generated_at` required; `date` (if present) must match the pending file
 - `summaries` (optional): `rover` + `sol` must appear in the pending file; 40-700 chars, 1-4 sentences; an existing real summary is never overwritten
@@ -134,6 +155,15 @@ You are the Mars Diary describer. Work only with the two files named below.
    calibration target, drill hole, shadow, horizon, close-up
 6. Add "quality": one of "ok", "dark", "blurry", "partial"
    (partial = mostly empty, cropped, or a calibration frame).
+6b. Add "oddity_score": an INTEGER from 0 to 10 for how unusual the photo looks compared with a typical
+   rover photo, and "oddity_reason": ONE short line (8 to 160 characters) saying what is unusual, or
+   why it is ordinary. 0-2 ordinary ground, sky or hardware; 3-5 mildly interesting; 6-8 clearly unusual
+   (odd rock shape or texture, tracks or marks, unusual cloud or dust shape, unexpected object);
+   9-10 very rare. Be strict: most images should score 0-3. Describe only what is visible; do not claim
+   life, water or an origin.
+6c. Items with "score_only": true were described before. Do NOT write a description for them: output
+   only {"id": "<id>", "oddity_score": N, "oddity_reason": "<one line>"} (the "description" field in the
+   pending item is only context).
 7. If an image cannot be opened or viewed, do not guess: output
    {"id": "<id>", "skipped": true, "reason": "<short reason>"} for that item.
 8. Optional: if three or more items share the same rover and sol, add one entry to "summaries":

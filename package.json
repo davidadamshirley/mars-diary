@@ -1,0 +1,9 @@
+{
+  "name": "mars-diary",
+  "private": true,
+  "description": "Static site; the api/ folder holds the Citizen Mars Detective vote functions (Vercel Functions + Vercel Blob).",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test tests/api/detective.test.js" },
+  "dependencies": { "@vercel/blob": "^2.9.0" }
+}

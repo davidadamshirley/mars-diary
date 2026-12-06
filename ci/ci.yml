@@ -16,6 +16,8 @@ jobs:
         with:
           node-version: "20"
       - run: pip install -r requirements-dev.txt
+      - name: Detective vote function tests
+        run: node --test tests/api/detective.test.js
       - name: Unit tests, site smoke test, JS/Python stemmer parity
         run: pytest
       - name: Index is up to date (rebuild must not change committed output)

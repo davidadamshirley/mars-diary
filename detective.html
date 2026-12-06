@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Citizen Mars Detective: Grok's oddest Mars photos | Mars Diary</title>
+  <meta name="description" content="Each day Grok flags the Mars rover photos that look most unusual. Vote whether you agree, and download the open dataset of Mars oddities.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <!--seo:start-->
+  <link rel="canonical" href="https://marsdiary.app/detective.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mars Diary">
+  <meta property="og:title" content="Citizen Mars Detective: Grok's oddest Mars photos | Mars Diary">
+  <meta property="og:description" content="An open, searchable, plain-English archive of NASA Perseverance and Curiosity raw rover images.">
+  <meta property="og:url" content="https://marsdiary.app/detective.html">
+  <meta property="og:image" content="https://marsdiary.app/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" type="application/rss+xml" title="Mars Diary" href="feed.xml">
+  <!--seo:end-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500&family=Barlow+Condensed:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/detective.css">
+  <script>document.documentElement.className="js"</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Mars Diary home">
+      <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#fff" stroke-width="1.2"/><path d="M5 20c6-3 10 2 22-3" fill="none" stroke="#fff" stroke-width="1.2"/></svg>
+      <span>Mars Diary</span>
+    </a>
+    <nav aria-label="Main"><a href="index.html">Diary</a><a href="detective.html" aria-current="page">Detective</a><a href="about.html">About</a><a href="feed.xml">RSS</a></nav>
+  </header>
+  <main id="main" class="detective" tabindex="-1">
+    <section class="det-hero">
+      <p class="eyebrow">Citizen science, loosely speaking</p>
+      <h1>Citizen Mars Detective</h1>
+      <p class="det-lede">Every day Grok looks through the new rover photos and flags the few that look most unusual. You vote: <em>Interesting</em> or <em>Just a rock</em>. Then you can compare Grok&rsquo;s eye with the crowd&rsquo;s.</p>
+    </section>
+
+    <section aria-labelledby="picks-title">
+      <h2 id="picks-title" class="det-h">Today&rsquo;s picks <span id="picks-date" class="muted"></span></h2>
+      <div id="status" class="det-note" role="status" aria-live="polite">Loading&hellip;</div>
+      <div id="picks" class="det-picks"></div>
+    </section>
+
+    <section aria-labelledby="board-title">
+      <h2 id="board-title" class="det-h">Most-voted oddities</h2>
+      <div id="board"><p class="muted">Loading&hellip;</p></div>
+    </section>
+
+    <section aria-labelledby="data-title" class="det-data">
+      <h2 id="data-title" class="det-h">Download the dataset</h2>
+      <p>Grok&rsquo;s score and reason for every scored image, plus the visitors&rsquo; votes. Open data under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>: use it, remix it, just credit &ldquo;Mars Diary Oddities, marsdiary.app/detective.html&rdquo;.</p>
+      <p class="det-links">
+        <a class="btn" id="dl-csv" href="api/dataset?format=csv" download>CSV with votes</a>
+        <a class="btn" id="dl-json" href="api/dataset?format=json" download>JSON with votes</a>
+        <a class="btn ghost" href="data/oddities/oddities.csv" download>Grok only (CSV)</a>
+        <a class="btn ghost" href="data/oddities/oddities.json" download>Grok only (JSON)</a>
+      </p>
+      <p class="fine"><span id="data-count">0</span> scored images in the dataset. <a href="data/oddities/README.md">Column notes and licence</a>.</p>
+    </section>
+
+    <section aria-labelledby="about-title" class="det-explain">
+      <h2 id="about-title" class="det-h">How this works, honestly</h2>
+      <ul>
+        <li><strong>Grok&rsquo;s score is an opinion.</strong> Once a day a scheduled Grok Bot routine looks at each new photo and gives it an unusualness score from 0 (ordinary ground) to 10, with a one-line reason. Photos scoring 6 or more are flagged. It can be wrong: a shadow can look like an object, and a real oddity can look dull in one JPEG.</li>
+        <li><strong>Nothing is scored by a script.</strong> Images without a score from Grok are not on this page.</li>
+        <li><strong>Votes are a casual crowd signal.</strong> They are anonymous counts. You can vote once per photo in this browser; there is also a rate limit. Someone determined could still stuff the ballot, so don&rsquo;t read the counts as a measurement.</li>
+        <li><strong>Privacy.</strong> No account, cookie or tracking. The only thing stored in your browser is which photos you voted on. The server stores only counts, and tags come from a fixed list so nobody can post text.</li>
+        <li><strong>Not science.</strong> Raw images are unprocessed. Real findings come from the mission teams at NASA/JPL. This site is not affiliated with NASA.</li>
+      </ul>
+    </section>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <script src="assets/common.js"></script>
+  <script src="assets/detective.js"></script>
+</body>
+</html>

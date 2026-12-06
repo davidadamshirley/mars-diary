@@ -10,3 +10,5 @@ venv/
 .DS_Store
 pending/
 results/
+node_modules/
+.vercel/

@@ -189,3 +189,8 @@ mark { background: #fff; color: #000; padding: 0 .12em; }
 .locator .leaflet-container { height: 100%; background: #0b0807; }
 .loc-pin { background: none; border: 0; }
 .loc-pin i { display: block; width: 12px; height: 12px; margin: 6px; border-radius: 50%; border: 2px solid #000; box-shadow: 0 0 0 1px #fff, 0 0 10px rgba(255,255,255,.6); }
+
+/* Citizen Mars Detective badge (image pages) */
+.badge-flag { border-color: #fff; color: #fff; text-decoration: none; }
+.badge-flag:hover { background: #fff; color: #000; }
+.flag-reason { margin: .6rem 0 1.6rem; max-width: 36rem; font-size: .95rem; color: #d0d0d0; }

@@ -20,6 +20,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import build_index  # noqa: E402
 from mdlib import mapdata  # noqa: E402
+from mdlib.oddities import REASON_MAX, REASON_MIN, valid_score  # noqa: E402
 from mdlib.common import (FEATURE_VOCAB, QUALITIES, ROOT, load_config, load_sol, read_json,  # noqa: E402
                           resolve_dir, save_sol, split_id, utcnow_iso, write_json)
 
@@ -32,6 +33,38 @@ DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 def sentence_count(text: str) -> int:
     return len([s for s in re.split(r"(?<=[.!?])\s+", text.strip()) if s.strip()])
+
+
+def validate_oddity(it, *, required: bool = False):
+    """Citizen Mars Detective fields. Returns ({oddity_score, oddity_reason} | None, reason | None).
+
+    Both fields together, or neither (unless `required`). Score: integer 0-10. Reason: one line, 8-160 chars.
+    """
+    has_s, has_r = it.get("oddity_score") is not None, it.get("oddity_reason") is not None
+    if not has_s and not has_r:
+        return (None, "missing oddity_score and oddity_reason") if required else (None, None)
+    if has_s != has_r:
+        return None, "oddity_score and oddity_reason must be given together"
+    if not valid_score(it["oddity_score"]):
+        return None, f"oddity_score {it['oddity_score']!r} is not an integer 0-10"
+    reason = it["oddity_reason"]
+    if not isinstance(reason, str):
+        return None, "oddity_reason must be a string"
+    reason = " ".join(reason.split())
+    if not REASON_MIN <= len(reason) <= REASON_MAX:
+        return None, f"oddity_reason length {len(reason)} not in {REASON_MIN}-{REASON_MAX}"
+    if reason[0] in "=+-@":
+        return None, "oddity_reason must start with a letter or digit"
+    if sentence_count(reason) > 2:
+        return None, "oddity_reason must be one line (at most 2 short sentences)"
+    return {"oddity_score": it["oddity_score"], "oddity_reason": reason}, None
+
+
+def validate_score_only(it):
+    """A `score_only` pending item: an image Grok already described, scored for oddity now."""
+    if it.get("skipped") is True:
+        return None, f"skipped by routine: {str(it.get('reason') or 'no reason given')[:120]}"
+    return validate_oddity(it, required=True)
 
 
 def validate_item(it, pending_ids: set[str]):
@@ -67,7 +100,12 @@ def validate_item(it, pending_ids: set[str]):
         return None, f"features outside vocabulary: {bad}"
     if it.get("quality") not in QUALITIES:
         return None, f"quality {it.get('quality')!r} not in {'|'.join(QUALITIES)}"
-    return {"text": desc, "tags": tags, "features": list(dict.fromkeys(feats)), "quality": it["quality"]}, None
+    odd, why = validate_oddity(it)
+    if why:
+        return None, why
+    clean = {"text": desc, "tags": tags, "features": list(dict.fromkeys(feats)), "quality": it["quality"]}
+    clean.update(odd or {})
+    return clean, None
 
 
 def validate_summary(s, rovers_sols: set[tuple]):
@@ -95,20 +133,27 @@ def merge_one(root: Path, pending: dict, results: dict, log=print) -> dict:
     entries = results.get("results")
     if not isinstance(entries, list):
         raise ValueError("results file has no 'results' list")
-    rejected, good, seen = [], {}, set()
+    rejected, good, scores, seen = [], {}, {}, set()
     for it in entries:
         iid = it.get("id") if isinstance(it, dict) else None
         if iid in seen:
             rejected.append((iid, "duplicate id"))
             continue
         seen.add(iid)
+        if isinstance(it, dict) and (items.get(iid) or {}).get("score_only"):
+            clean, why = validate_score_only(it)
+            if clean:
+                scores[iid] = clean
+            else:
+                rejected.append((iid, why))
+            continue
         clean, why = validate_item(it, set(items))
         if clean:
             good[iid] = clean
         else:
             rejected.append((iid, why))
     docs: dict[tuple, dict] = {}
-    merged = 0
+    merged = scored = 0
     for iid, clean in good.items():
         rover, sol, _ = split_id(iid)
         doc = docs.setdefault((rover, sol), load_sol(root, rover, sol))
@@ -122,6 +167,18 @@ def merge_one(root: Path, pending: dict, results: dict, log=print) -> dict:
         im["description"] = {**clean, "source": "ai", "provider": PROVIDER, "label": LABEL,
                              "model": MODEL, "generated_at": generated_at}
         merged += 1
+    for iid, odd in scores.items():
+        rover, sol, _ = split_id(iid)
+        doc = docs.setdefault((rover, sol), load_sol(root, rover, sol))
+        im = next((i for i in doc["images"] if i["id"] == iid), None)
+        d = (im or {}).get("description") or {}
+        if im is None or d.get("source") != "ai":
+            rejected.append((iid, "score_only item has no Grok description to attach to"))
+        elif d.get("oddity_score") is not None:
+            rejected.append((iid, "already scored"))
+        else:
+            d.update(odd)
+            scored += 1
     nsum = 0
     batch_sols = {(i["rover"], i["sol"]) for i in items.values()}
     for s in results.get("summaries") or []:
@@ -140,7 +197,7 @@ def merge_one(root: Path, pending: dict, results: dict, log=print) -> dict:
         save_sol(root, doc)
     for iid, why in rejected:
         log(f"  REJECTED {iid}: {why}")
-    return {"merged": merged, "rejected": rejected, "summaries": nsum}
+    return {"merged": merged, "scored": scored, "rejected": rejected, "summaries": nsum}
 
 
 def git(root: Path, *args, runner=subprocess.run):
@@ -210,9 +267,9 @@ def run(root: Path, cfg: dict, dates: list[str] | None, *, push: bool = True, ru
             log(f"{date}: results file invalid, nothing merged: {e}")
             status = 1
             continue
-        log(f"{date}: merged {out['merged']}, summaries {out['summaries']}, rejected {len(out['rejected'])}")
+        log(f"{date}: merged {out['merged']}, oddity scores added {out['scored']}, summaries {out['summaries']}, rejected {len(out['rejected'])}")
         archive(pdir, date, pp, rp, out["rejected"])
-        total += out["merged"]
+        total += out["merged"] + out["scored"]
         last = date
     if last is None:
         return status

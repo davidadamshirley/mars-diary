@@ -48,6 +48,17 @@ def select_images(root: Path, n: int, skip: set[str]) -> list[tuple[dict, dict]]
     return out
 
 
+def select_score_backfill(root: Path, n: int, skip: set[str]) -> list[tuple[dict, dict]]:
+    """Images Grok already described but has not yet scored for oddity (newest first). Real scores only."""
+    out = []
+    for doc in sorted(iter_sol_docs(root), key=lambda d: (-d["sol"], d["rover"])):
+        for im in doc["images"]:
+            d = im.get("description") or {}
+            if d.get("source") == "ai" and d.get("oddity_score") is None and im["id"] not in skip:
+                out.append((doc, im))
+    return out[:n]
+
+
 def make_item(doc: dict, im: dict) -> dict:
     return {"id": im["id"], "rover": doc["rover"], "sol": doc["sol"],
             "earth_date": im.get("earth_date") or doc.get("earth_date"),
@@ -70,14 +81,18 @@ def prepare(root: Path, cfg: dict, *, today: str | None = None, fetch=None, log=
     if fetch:
         fetch()
     n = int(cfg["grokbot"]["batch_size"])
-    chosen = select_images(root, n, pending_ids(pdir))
-    if not chosen:
+    skip = pending_ids(pdir)
+    chosen = select_images(root, n, skip)
+    backfill = select_score_backfill(root, int(cfg["grokbot"].get("oddity_backfill_per_batch", 20)), skip)
+    if not chosen and not backfill:
         log("no undescribed images to put in a batch")
         return None
     items = [make_item(d, i) for d, i in chosen]
+    # Extra score-only items: Grok scores images it described before oddity scoring existed (no new description).
+    items += [{**make_item(d, i), "score_only": True, "description": i["description"]["text"]} for d, i in backfill]
     write_json(path, {"schema": SCHEMA, "date": today, "created_at": utcnow_iso(),
                       "results_path": str(rdir / f"{today}.json"), "items": items}, pretty=True)
-    log(f"wrote {len(items)} items")
+    log(f"wrote {len(items)} items ({len(backfill)} score-only)")
     return path
 
 
