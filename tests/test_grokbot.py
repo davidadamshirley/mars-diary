@@ -178,3 +178,22 @@ def test_validators_edges():
     assert not ok(tags=[f"t{i}" for i in range(11)]) and not ok(description="x" * 401)
     assert not ok(description="One. Two. Three. Four sentences are too many for this limit okay.")
     assert ok(features=[])
+
+
+def test_merge_diary_entries_optional_field(tmp_root):
+    prep(tmp_root)
+    entry = {"rover": "perseverance", "sol": 100, "headline": "Pale rocks and pits near the rover",
+             "text": "Perseverance looked at pale rocks and sandy ground. A close-up showed small dark pits on one rock."}
+    bad = [{"rover": "perseverance", "sol": 5, "text": entry["text"]}, {"rover": "perseverance", "sol": 100, "text": "Too short."},
+           {"rover": "perseverance", "sol": 100, "text": entry["text"], "headline": "x"}]
+    write_results(tmp_root, "2026-12-06", [good("perseverance-100-IMG0001")], diary_entries=[entry, *bad])
+    out = []
+    M.run(tmp_root, cfg(), None, push=False, runner=FakeGit(), log=out.append)
+    d = load_sol(tmp_root, "perseverance", 100)["diary"]
+    assert d["text"] == entry["text"] and d["headline"] == entry["headline"]
+    assert d["source"] == "ai" and d["provider"] == "grok-bot" and d["label"] == "Written by Grok from NASA raw images"
+    assert sum("diary:perseverance" in o for o in out) == 3 and any("not in pending" in o for o in out)
+    # never overwritten, and the field stays optional
+    again = M.merge_one(tmp_root, json.loads((tmp_root / "pending" / "done" / "2026-12-06.pending.json").read_text()) if (tmp_root / "pending" / "done" / "2026-12-06.pending.json").exists() else {"items": [{"id": "perseverance-100-IMG0001", "rover": "perseverance", "sol": 100}]},
+                        {"generated_at": "2026-12-07T00:00:00Z", "results": [], "diary_entries": [{**entry, "text": "Different words entirely. A second sentence follows here to pass the length check, as it needs eighty characters."}]}, log=lambda *_: None)
+    assert any("already exists" in why for _, why in again["rejected"]) and load_sol(tmp_root, "perseverance", 100)["diary"]["text"] == entry["text"]

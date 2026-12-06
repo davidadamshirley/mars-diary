@@ -23,6 +23,7 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500&family=Barlow+Condensed:wght@300;400;500&display=swap">
   <link rel="stylesheet" href="assets/style.css">
   <link rel="stylesheet" href="assets/nav.css">
+  <link rel="stylesheet" href="assets/diary/diary.css">
   <script src="assets/nav.js" defer></script>
   <script>document.documentElement.className="js"</script>
 </head>
@@ -34,7 +35,7 @@
       <span>Mars Diary</span>
     </a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span class="bar-line"></span><span class="bar-line"></span><span class="bar-line"></span></button>
-    <nav id="site-nav" aria-label="Main"><a href="index.html" aria-current="page">Diary</a><a href="map.html">Map</a><a href="globe.html">Globe</a><a href="timelapse.html">Timelapse</a><a href="missions.html">Missions</a><a href="detective.html">Detective</a><a href="window.html">Window</a><a href="soundscape.html">Listen</a><a href="rovers.html">Rovers</a><a href="plan/index.html">Plan</a><a href="science/index.html">Science</a><a href="about.html">About</a><a href="feed.xml">RSS</a></nav>
+    <nav id="site-nav" aria-label="Main"><a href="diary/index.html">Diary</a><a href="map.html">Map</a><a href="globe.html">Globe</a><a href="timelapse.html">Timelapse</a><a href="missions.html">Missions</a><a href="detective.html">Detective</a><a href="window.html">Window</a><a href="soundscape.html">Listen</a><a href="rovers.html">Rovers</a><a href="plan/index.html">Plan</a><a href="science/index.html">Science</a><a href="about.html">About</a><a href="feed.xml">RSS</a></nav>
   </header>
 
   <section class="hero" aria-labelledby="hero-title">
@@ -48,6 +49,15 @@
     <p class="hero-credit">Image: NASA/JPL-Caltech</p>
     <div id="sample-banner" class="banner" role="note" hidden></div>
   </section>
+
+  <!--diary:start-->
+  <section class="today" aria-labelledby="today-h">
+    <p class="eyebrow">Latest diary entry</p>
+    <h2 id="today-h"><a href="diary/2026-12-05.html">5 December 2026</a></h2>
+    <p class="today-who">Curiosity sol 5094 · 11 images · 4 described by Grok</p>
+    <p class="today-links"><a class="btn" href="diary/index.html">Read today's entry</a> <a class="btn ghost" href="diary/index.html#archive">Archive</a></p>
+  </section>
+  <!--diary:end-->
 
   <form id="filters" class="filters" aria-label="Filters">
     <label>Rover

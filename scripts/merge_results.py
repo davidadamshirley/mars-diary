@@ -28,6 +28,7 @@ PROVIDER = "grok-bot"
 LABEL = "Described by Grok"
 MODEL = "grok (Grok Bot)"
 SUMMARY_LABEL = "Summarised by Grok"
+DIARY_LABEL = "Written by Grok from NASA raw images"
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 
@@ -122,6 +123,30 @@ def validate_summary(s, rovers_sols: set[tuple]):
     return text, None
 
 
+def validate_diary_entry(s, rovers_sols: set[tuple]):
+    """Optional per-sol diary paragraph (`diary_entries` in the results file). Returns ({text, headline?} | None, reason | None)."""
+    if not isinstance(s, dict):
+        return None, "not an object"
+    rover, sol, text = s.get("rover"), s.get("sol"), s.get("text")
+    if not isinstance(sol, int) or isinstance(sol, bool) or (rover, sol) not in rovers_sols:
+        return None, "rover/sol not in pending batch"
+    if not isinstance(text, str):
+        return None, "missing text"
+    text = " ".join(text.split())
+    if not 80 <= len(text) <= 1200 or not 2 <= sentence_count(text) <= 8:
+        return None, "diary entry must be 80-1200 chars and 2-8 sentences"
+    out = {"text": text}
+    head = s.get("headline")
+    if head is not None:
+        if not isinstance(head, str):
+            return None, "headline must be a string"
+        head = " ".join(head.split())
+        if not 8 <= len(head) <= 90 or head[0] in "=+-@" or sentence_count(head) > 1:
+            return None, "headline must be one line of 8-90 chars"
+        out["headline"] = head
+    return out, None
+
+
 def merge_one(root: Path, pending: dict, results: dict, log=print) -> dict:
     """Merge one results doc. Returns {merged, rejected:[(id, reason)], summaries}."""
     items = {i["id"]: i for i in pending.get("items", [])}
@@ -193,11 +218,23 @@ def merge_one(root: Path, pending: dict, results: dict, log=print) -> dict:
         doc["summary"] = {"text": text, "source": "ai", "provider": PROVIDER, "label": SUMMARY_LABEL,
                           "model": MODEL, "generated_at": generated_at}
         nsum += 1
+    ndiary = 0
+    for s in results.get("diary_entries") or []:
+        clean, why = validate_diary_entry(s, batch_sols)
+        if not clean:
+            rejected.append((f"diary:{s.get('rover') if isinstance(s, dict) else '?'}", why))
+            continue
+        doc = docs.setdefault((s["rover"], s["sol"]), load_sol(root, s["rover"], s["sol"]))
+        if (doc.get("diary") or {}).get("source") == "ai":
+            rejected.append((f"diary:{s['rover']}-{s['sol']}", "diary entry already exists"))
+            continue
+        doc["diary"] = {**clean, "source": "ai", "provider": PROVIDER, "label": DIARY_LABEL, "model": MODEL, "generated_at": generated_at}
+        ndiary += 1
     for doc in docs.values():
         save_sol(root, doc)
     for iid, why in rejected:
         log(f"  REJECTED {iid}: {why}")
-    return {"merged": merged, "scored": scored, "rejected": rejected, "summaries": nsum}
+    return {"merged": merged, "scored": scored, "rejected": rejected, "summaries": nsum, "diary_entries": ndiary}
 
 
 def git(root: Path, *args, runner=subprocess.run):
@@ -267,7 +304,7 @@ def run(root: Path, cfg: dict, dates: list[str] | None, *, push: bool = True, ru
             log(f"{date}: results file invalid, nothing merged: {e}")
             status = 1
             continue
-        log(f"{date}: merged {out['merged']}, oddity scores added {out['scored']}, summaries {out['summaries']}, rejected {len(out['rejected'])}")
+        log(f"{date}: merged {out['merged']}, oddity scores added {out['scored']}, summaries {out['summaries']}, diary entries {out['diary_entries']}, rejected {len(out['rejected'])}")
         archive(pdir, date, pp, rp, out["rejected"])
         total += out["merged"] + out["scored"]
         last = date

@@ -4,6 +4,7 @@ feed.xml, sitemap.xml and the canonical/og meta tags. Idempotent; safe to re-run
 from __future__ import annotations
 
 import argparse
+import os
 import re
 import sys
 from datetime import datetime, timezone
@@ -17,6 +18,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from mdlib import oddities  # noqa: E402
 from mdlib.cameras import ROVERS, camera_long_name, camera_name, provenance_label  # noqa: E402
 from mdlib import mapdata  # noqa: E402
+from mdlib import diary_extras  # noqa: E402
 from mdlib.common import ROOT, iter_sol_docs, read_json, utcnow_iso, write_json  # noqa: E402
 
 LATEST_SOLS_PER_ROVER = 30
@@ -119,7 +121,11 @@ def build(root: Path, *, now: str | None = None) -> dict:
     oddities.build(root)
     site = load_site(root)
     (root / "feed.xml").write_text(build_feed(feed_items, site, now), encoding="utf-8")
-    (root / "sitemap.xml").write_text(build_sitemap(sitemap_images, site, now), encoding="utf-8")
+    if os.environ.get("NO_MAP_FETCH") != "1":
+        diary_extras.refresh(root, log=print)       # distance, weather and NASA blog links for the diary pages (best effort)
+    import build_diary
+    diary = build_diary.build(root, site=site)       # diary/*.html and the home-page strip
+    (root / "sitemap.xml").write_text(build_sitemap(sitemap_images, site, now, diary_days=[e["date"] for e in diary]), encoding="utf-8")
     stamp_html(root, site)
     return manifest
 
@@ -167,12 +173,15 @@ def build_feed(items: list, site: dict, now: str) -> str:
     return "\n".join(out)
 
 
-def build_sitemap(images: list, site: dict, now: str) -> str:
+def build_sitemap(images: list, site: dict, now: str, diary_days: list | None = None) -> str:
     base = site["base_url"]
     day = now[:10]
     urls = [(base, day), (base + "about.html", day), (base + "map.html", day), (base + "globe.html", day), (base + "missions.html", day), (base + "timelapse.html", day),
             (base + "detective.html", day), (base + "window.html", day), (base + "soundscape.html", day), (base + "plan/trip.html", day), (base + "plan/base.html", day), (base + "rovers.html", day)]
     urls += [(base + "science/" + p, day) for p in ("", "clock.html", "weather.html", "traverse.html", "cameras.html", "seasons.html", "citizen.html")]
+    if diary_days:
+        urls.append((base + "diary/", diary_days[-1]))
+        urls += [(f"{base}diary/{d}.html", d) for d in reversed(diary_days)]
     for iid, d in images[:SITEMAP_MAX_IMAGES]:
         urls.append((f"{base}image.html?id={quote(iid, safe='')}", d or day))
     out = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']

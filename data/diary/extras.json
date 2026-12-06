@@ -1,0 +1,1872 @@
+{
+ "blogs": [
+  {
+   "date": "2026-12-04",
+   "rover": "curiosity",
+   "sol_max": 5096,
+   "sol_min": 5091,
+   "title": "Sols 5091-5096: The Little Camera That Could",
+   "url": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/"
+  },
+  {
+   "date": "2026-12-03",
+   "rover": "curiosity",
+   "sol_max": 5090,
+   "sol_min": 5084,
+   "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/"
+  },
+  {
+   "date": "2026-12-03",
+   "rover": "curiosity",
+   "sol_max": 5083,
+   "sol_min": 5077,
+   "title": "Curiosity Blog, Sols 5077-5083: Investigating the Layers",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5077-5083-investigating-the-layers/"
+  },
+  {
+   "date": "2026-11-17",
+   "rover": "curiosity",
+   "sol_max": 5076,
+   "sol_min": 5070,
+   "title": "Curiosity Blog, Sols 5070-5076: The Return of the Polygons",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5072-5076-the-return-of-the-polygons/"
+  },
+  {
+   "date": "2026-11-11",
+   "rover": "curiosity",
+   "sol_max": 5069,
+   "sol_min": 5063,
+   "title": "Curiosity Blog, Sols 5063-5069 Rocks and Chips",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5063-5069-rocks-and-chips/"
+  },
+  {
+   "date": "2026-11-09",
+   "rover": "curiosity",
+   "sol_max": 5062,
+   "sol_min": 5056,
+   "title": "Curiosity Blog, Sols 5056-5062: Charging Back Up!",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5056-5062-charging-back-up/"
+  },
+  {
+   "date": "2026-11-09",
+   "rover": "curiosity",
+   "sol_max": 5055,
+   "sol_min": 5050,
+   "title": "Curiosity Blog, Sols 5050-5055: It’s Nazca, Our 49th Drill Hole",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5050-5055-its-nazca-our-49th-drill-hole/"
+  },
+  {
+   "date": "2026-10-28",
+   "rover": "curiosity",
+   "sol_max": 5049,
+   "sol_min": 5043,
+   "title": "Curiosity Blog, Sols 5043-5049: Preparing to Drill at ‘Nazca’",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5043-5049-preparing-to-drill-at-nazca/"
+  },
+  {
+   "date": "2026-10-19",
+   "rover": "curiosity",
+   "sol_max": 5042,
+   "sol_min": 5036,
+   "title": "Curiosity Blog, Sols 5036-5042: Watching the Clouds Go By",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5036-5042-watching-the-clouds-go-by/"
+  },
+  {
+   "date": "2026-10-05",
+   "rover": "curiosity",
+   "sol_max": 5035,
+   "sol_min": 5029,
+   "title": "Curiosity Blog, Sols 5029-5035: Back in the Lab",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5029-5035-back-in-the-lab/"
+  },
+  {
+   "date": "2026-10-04",
+   "rover": "curiosity",
+   "sol_max": 5028,
+   "sol_min": 5022,
+   "title": "Curiosity Blog, Sols 5022-5028: Cashing in at Cache Creek",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5022-5028-cashing-in-at-cache-creek/"
+  },
+  {
+   "date": "2026-09-30",
+   "rover": "curiosity",
+   "sol_max": 5021,
+   "sol_min": 5016,
+   "title": "Curiosity Blog, Sols 5016–5021: Fantastic Minerals and How To Detect Them",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5016-5021-fantastic-minerals-and-how-to-detect-them/"
+  },
+  {
+   "date": "2026-09-22",
+   "rover": "curiosity",
+   "sol_max": 5015,
+   "sol_min": 5010,
+   "title": "Curiosity Blog, Sols 5010-5015: Checking out the Bands",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5010-5015-checking-out-the-bands/"
+  },
+  {
+   "date": "2026-09-16",
+   "rover": "curiosity",
+   "sol_max": 5009,
+   "sol_min": 5002,
+   "title": "Curiosity Blog, Sols 5002-5009: Tough Planning To Learn More About Wind-Blown Sediments",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-5002-5009-tough-planning-to-learn-more-about-wind-blown-sediments/"
+  },
+  {
+   "date": "2026-09-09",
+   "rover": "curiosity",
+   "sol_max": 5001,
+   "sol_min": 4995,
+   "title": "Curiosity Blog, Sols 4995-5001: 5,000 (Martian) Days on Mars",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4995-5001-5000-martian-days-on-mars/"
+  },
+  {
+   "date": "2026-09-03",
+   "rover": "curiosity",
+   "sol_max": 4994,
+   "sol_min": 4988,
+   "title": "Curiosity Blog, Sols 4988-4994: More New Tricks for an Old Dog",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4988-4994-more-new-tricks-for-an-old-dog/"
+  },
+  {
+   "date": "2026-08-23",
+   "rover": "curiosity",
+   "sol_max": 4987,
+   "sol_min": 4982,
+   "title": "Curiosity Blog, Sols 4982–4987: Back to Our Regularly Scheduled Programming",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4982-4987-back-to-our-regularly-scheduled-programming/"
+  },
+  {
+   "date": "2026-08-17",
+   "rover": "curiosity",
+   "sol_max": 4981,
+   "sol_min": 4975,
+   "title": "Curiosity Blog, Sols 4975-4981: Happy 14th Landing Anniversary",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4975-4981-happy-14th-landing-anniversary/"
+  },
+  {
+   "date": "2026-08-11",
+   "rover": "curiosity",
+   "sol_max": 4974,
+   "sol_min": 4968,
+   "title": "Curiosity Blog, Sols 4968-4974: Rock Climbing Towards the Discontinuity",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4968-4974-rock-climbing-towards-the-discontinuity/"
+  },
+  {
+   "date": "2026-07-31",
+   "rover": "curiosity",
+   "sol_max": 4967,
+   "sol_min": 4961,
+   "title": "Curiosity Blog, Sols 4961-4967: Approaching a Break in the Rock Record?",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4961-4967-approaching-a-break-in-the-rock-record/"
+  },
+  {
+   "date": "2026-07-23",
+   "rover": "curiosity",
+   "sol_max": 4960,
+   "sol_min": 4954,
+   "title": "Curiosity Blog, Sols 4954–4960: Celebrating Our Rover Engineers Past and Present",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4954-4960-celebrating-our-rover-engineers-past-and-present/"
+  },
+  {
+   "date": "2026-07-15",
+   "rover": "curiosity",
+   "sol_max": 4953,
+   "sol_min": 4947,
+   "title": "Curiosity Blog, Sols 4947-4953: Gale Crater Then and Now",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4947-4953-gale-crater-then-and-now/"
+  },
+  {
+   "date": "2026-07-13",
+   "rover": "curiosity",
+   "sol_max": 4947,
+   "sol_min": 4941,
+   "title": "Curiosity Blog, Sols 4941-4947: (Pin)Stripes on the Fourth of July",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4941-4947-pinstripes-on-the-fourth-of-july/"
+  },
+  {
+   "date": "2026-07-01",
+   "rover": "curiosity",
+   "sol_max": 4940,
+   "sol_min": 4934,
+   "title": "Curiosity Blog, Sols 4934-4940: In the Land of the Polygons",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4934-4940-in-the-land-of-the-polygons/"
+  },
+  {
+   "date": "2026-06-24",
+   "rover": "curiosity",
+   "sol_max": 4933,
+   "sol_min": 4927,
+   "title": "Curiosity Blog, Sols 4927–4933: Let’s Drive to That Smooth Area",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4927-4933-lets-drive-to-that-smooth-area/"
+  },
+  {
+   "date": "2026-06-18",
+   "rover": "curiosity",
+   "sol_max": 4926,
+   "sol_min": 4920,
+   "title": "Curiosity Blog, Sols 4920-4926: Surveying the Bands",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4920-4926-surveying-the-bands/"
+  },
+  {
+   "date": "2026-06-10",
+   "rover": "curiosity",
+   "sol_max": 4919,
+   "sol_min": 4913,
+   "title": "Curiosity Blog: Sols 4913-4919: Planetary Explorers, Freewheeling to the Yardang Unit!",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4913-4919-planetary-explorers-freewheeling-to-the-yardang-unit/"
+  },
+  {
+   "date": "2026-06-03",
+   "rover": "curiosity",
+   "sol_max": 4912,
+   "sol_min": 4908,
+   "title": "Curiosity Blog, Sols 4908-4912: Goodbye Campo Marte, It’s Been Fun!",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4908-4912-goodbye-campo-marte-its-been-fun/"
+  },
+  {
+   "date": "2026-05-28",
+   "rover": "curiosity",
+   "sol_max": 4907,
+   "sol_min": 4900,
+   "title": "Curiosity Blog, Sols 4900-4907: Pasadena, We Have a Drill Sample!",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4900-4907-pasadena-we-have-a-drill-sample/"
+  },
+  {
+   "date": "2026-05-18",
+   "rover": "curiosity",
+   "sol_max": 4899,
+   "sol_min": 4893,
+   "title": "Curiosity Blog, Sols 4893-4899: Drilling at Campo Marte and a Visit From the Psyche Spacecraft",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4893-4899-drilling-at-campo-marte-and-a-visit-from-the-psyche-spacecraft/"
+  },
+  {
+   "date": "2026-05-11",
+   "rover": "curiosity",
+   "sol_max": 4892,
+   "sol_min": 4886,
+   "title": "Curiosity Blog, Sols 4886-4892: Ingenuity and Perseverance, Curiosity Style",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4886-4892-ingenuity-and-perseverance-curiosity-style/"
+  },
+  {
+   "date": "2026-05-05",
+   "rover": "curiosity",
+   "sol_max": 4885,
+   "sol_min": 4879,
+   "title": "Curiosity Blog, Sols 4879-4885: Struggle at Atacama",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4879-4885-struggle-at-atacama/"
+  },
+  {
+   "date": "2026-04-29",
+   "rover": "curiosity",
+   "sol_max": 4878,
+   "sol_min": 4873,
+   "title": "Curiosity Blog, Sols 4873-4878: Welcome to the Atacama Drill Target",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4873-4878-welcome-to-the-atacama-drill-target/"
+  },
+  {
+   "date": "2026-04-21",
+   "rover": "curiosity",
+   "sol_max": 4872,
+   "sol_min": 4867,
+   "title": "Curiosity Blog, Sols 4867-4872: Sand Fill In Antofagasta Crater and Finding Our Next Drill Target",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4867-4872-sand-fill-in-antofagasta-crater-and-finding-our-next-drill-target/"
+  },
+  {
+   "date": "2026-04-14",
+   "rover": "curiosity",
+   "sol_max": 4866,
+   "sol_min": 4859,
+   "title": "Curiosity Blog, Sols 4859-4866: One Small Crater and Thousands of Polygons",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4859-4866-one-small-crater-and-thousands-of-polygons/"
+  },
+  {
+   "date": "2026-04-13",
+   "rover": "curiosity",
+   "sol_max": 4858,
+   "sol_min": 4852,
+   "title": "Curiosity Blog, Sols 4852–4858: When Data Take Their Time…",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4852-4858-when-data-take-their-time/"
+  },
+  {
+   "date": "2026-04-13",
+   "rover": "curiosity",
+   "sol_max": 4851,
+   "sol_min": 4845,
+   "title": "Curiosity Blog, Sols 4845-4851: Bye-Bye Boxwork, Bye-Bye",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4845-4851-bye-bye-boxwork-bye-bye/"
+  },
+  {
+   "date": "2026-03-26",
+   "rover": "curiosity",
+   "sol_max": 4844,
+   "sol_min": 4838,
+   "title": "Curiosity Blog, Sols 4838-4844: Wrapping Up the Boxwork Terrain",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4838-4844-wrapping-up-the-boxwork-terrain/"
+  },
+  {
+   "date": "2026-03-18",
+   "rover": "curiosity",
+   "sol_max": 4837,
+   "sol_min": 4832,
+   "title": "Curiosity Blog, Sols 4832–4837: Driving the (Contact) Line!",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4832-4837-driving-the-contact-line/"
+  },
+  {
+   "date": "2026-03-11",
+   "rover": "curiosity",
+   "sol_max": 4831,
+   "sol_min": 4825,
+   "title": "Curiosity Blog, Sols 4825-4831: Exploring the Borderlands",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4825-4831-exploring-the-borderlands/"
+  },
+  {
+   "date": "2026-03-03",
+   "rover": "curiosity",
+   "sol_max": 4824,
+   "sol_min": 4818,
+   "title": "Curiosity Blog, Sols 4818-4824: Thinking Out of the Boxwork",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4818-4824-thinking-out-of-the-boxwork/"
+  },
+  {
+   "date": "2026-02-24",
+   "rover": "curiosity",
+   "sol_max": 4817,
+   "sol_min": 4812,
+   "title": "Curiosity Blog, Sols 4812-4817: Back Into the Hollows",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4812-4817-back-into-the-hollows/"
+  },
+  {
+   "date": "2026-02-17",
+   "rover": "curiosity",
+   "sol_max": 4811,
+   "sol_min": 4804,
+   "title": "Curiosity Blog Sols 4804-4811: Kicking Off the Final Phase of Boxwork Exploration",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4804-4811-kicking-off-the-final-phase-of-boxwork-exploration/"
+  },
+  {
+   "date": "2026-02-10",
+   "rover": "curiosity",
+   "sol_max": 4803,
+   "sol_min": 4798,
+   "title": "Curiosity Blog, Sols 4798-4803: Back for More Science",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4798-4803-back-for-more-science/"
+  },
+  {
+   "date": "2026-02-04",
+   "rover": "curiosity",
+   "sol_max": 4797,
+   "sol_min": 4788,
+   "title": "Curiosity Blog, Sols 4788-4797: Welcome Back from Conjunction",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4788-4797-welcome-back-from-conjunction/"
+  },
+  {
+   "date": "2025-12-22",
+   "rover": "curiosity",
+   "sol_max": 4762,
+   "sol_min": 4750,
+   "title": "Curiosity Blog, Sols 4750-4762: See You on the Other Side of the Sun",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4750-4762-see-you-on-the-other-side-of-the-sun/"
+  },
+  {
+   "date": "2025-12-18",
+   "rover": "curiosity",
+   "sol_max": 4749,
+   "sol_min": 4743,
+   "title": "Curiosity Blog, Sols 4743-4749:  Polygons in the Hollow",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4743-4749-polygons-in-the-hollow/"
+  },
+  {
+   "date": "2025-12-09",
+   "rover": "curiosity",
+   "sol_max": 4742,
+   "sol_min": 4731,
+   "title": "Curiosity Blog, Sols 4731-4742: Finishing Up at Nevado Sajama",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4731-4742-finishing-up-at-nevado-sajama/"
+  },
+  {
+   "date": "2025-12-09",
+   "rover": "curiosity",
+   "sol_max": 4730,
+   "sol_min": 4723,
+   "title": "Curiosity Blog, Sols 4723-4730: Digging Into Nevado Sajama",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4723-4730-digging-into-nevado-sajama/"
+  },
+  {
+   "date": "2025-11-18",
+   "rover": "curiosity",
+   "sol_max": 4722,
+   "sol_min": 4716,
+   "title": "Curiosity Blog, Sols 4716-4722: Drilling Success at Nevado Sajama",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4716-4722-drilling-success-at-nevado-sajama/"
+  },
+  {
+   "date": "2025-11-18",
+   "rover": "curiosity",
+   "sol_max": 4715,
+   "sol_min": 4709,
+   "title": "Curiosity Blog, Sols 4709-4715: Drilling High and Low in the Boxwork Unit",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4709-4715-drilling-high-and-low-in-the-boxwork-unit/"
+  },
+  {
+   "date": "2025-11-13",
+   "rover": "curiosity",
+   "sol_max": 4708,
+   "sol_min": 4702,
+   "title": "Curiosity Blog, Sols 4702-4708: It’s Only Spooky Here on Earth Today!",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4702-4708-its-only-spooky-here-on-earth-today/"
+  },
+  {
+   "date": "2025-11-13",
+   "rover": "curiosity",
+   "sol_max": 4701,
+   "sol_min": 4695,
+   "title": "Curiosity Blog, Sols 4695-4701: Searching for Answers at Monte Grande",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4695-4701-searching-for-answers-at-monte-grande/"
+  },
+  {
+   "date": "2025-11-13",
+   "rover": "curiosity",
+   "sol_max": 4694,
+   "sol_min": 4689,
+   "title": "Curiosity Blog, Sols 4689-4694: Drill in the Boxwork Unit is GO!",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4689-4694-drill-in-the-boxwork-unit-is-go/"
+  },
+  {
+   "date": "2025-11-13",
+   "rover": "curiosity",
+   "sol_max": 4688,
+   "sol_min": 4682,
+   "title": "Curiosity Blog, Sols 4682-4688: Seven Mars Years",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4682-4688-seven-mars-years/"
+  },
+  {
+   "date": "2025-11-13",
+   "rover": "curiosity",
+   "sol_max": 4681,
+   "sol_min": 4675,
+   "title": "Curiosity Blog, Sols 4675-4681: Deciding Where to Dig Into the Boxworks",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4675-4681-deciding-where-to-dig-into-the-boxworks/"
+  },
+  {
+   "date": "2025-09-29",
+   "rover": "curiosity",
+   "sol_max": 4674,
+   "sol_min": 4668,
+   "title": "Curiosity Blog, Sols 4668-4674: Winding Our Way Along",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4668-4674-winding-our-way-along/"
+  },
+  {
+   "date": "2025-09-23",
+   "rover": "curiosity",
+   "sol_max": 4667,
+   "sol_min": 4661,
+   "title": "Curiosity Blog, Sols 4661-4667: Peaking Into the Hollows",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4661-4667-peaking-into-the-hollows/"
+  },
+  {
+   "date": "2025-09-15",
+   "rover": "curiosity",
+   "sol_max": 4660,
+   "sol_min": 4655,
+   "title": "Curiosity Blog, Sols 4655-4660: Boxworks With a View",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4655-4660-boxworks-with-a-view/"
+  },
+  {
+   "date": "2025-09-12",
+   "rover": "curiosity",
+   "sol_max": 4654,
+   "sol_min": 4649,
+   "title": "Curiosity Blog, Sols 4649-4654: Ridges, Hollows and Nodules, Oh My",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4649-4654-ridges-hollows-and-nodules-oh-my/"
+  },
+  {
+   "date": "2025-09-04",
+   "rover": "curiosity",
+   "sol_max": 4648,
+   "sol_min": 4641,
+   "title": "Curiosity Blog, Sols 4641-4648: Thinking Outside and Inside the ‘Boxwork’",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4641-4648-thinking-outside-and-inside-the-boxwork/"
+  },
+  {
+   "date": "2025-08-26",
+   "rover": "curiosity",
+   "sol_max": 4640,
+   "sol_min": 4638,
+   "title": "Curiosity Blog, Sols 4638-4640: Imaging Extravaganza Atop a Ridge",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4638-4640-imaging-extravaganza-atop-a-ridge/"
+  },
+  {
+   "date": "2025-08-20",
+   "rover": "curiosity",
+   "sol_max": 4637,
+   "sol_min": 4636,
+   "title": "Curiosity Blog, Sols 4636-4637: Up Against a Wall",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4636-4637-up-against-a-wall/"
+  },
+  {
+   "date": "2025-08-19",
+   "rover": "curiosity",
+   "sol_max": 4635,
+   "sol_min": 4634,
+   "title": "Curiosity Blog, Sols 4634-4635: A Waiting Game",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4634-4635-a-waiting-game/"
+  },
+  {
+   "date": "2025-08-19",
+   "rover": "curiosity",
+   "sol_max": 4633,
+   "sol_min": 4631,
+   "title": "Curiosity Blog, Sols 4631-4633: Radiant Ridge Revolution",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4631-4633-radiant-ridge-revolution/"
+  },
+  {
+   "date": "2025-08-18",
+   "rover": "curiosity",
+   "sol_max": 4630,
+   "sol_min": 4629,
+   "title": "Curiosity Blog, Sols 4629-4630: Feeling Hollow",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4629-4630-feeling-hollow/"
+  },
+  {
+   "date": "2025-08-14",
+   "rover": "curiosity",
+   "sol_max": 4628,
+   "sol_min": 4627,
+   "title": "Curiosity Blog, Sols 4627-4628: A Ridge Stop in the Boxworks",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4627-4628-a-ridge-stop-in-the-boxworks/"
+  },
+  {
+   "date": "2025-08-12",
+   "rover": "curiosity",
+   "sol_max": 4626,
+   "sol_min": 4624,
+   "title": "Curiosity Blog, Sols 4624-4626: A Busy Weekend at the Boxwork",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4624-4626-a-busy-weekend-at-the-boxwork/"
+  },
+  {
+   "date": "2025-08-06",
+   "rover": "curiosity",
+   "sol_max": 4623,
+   "sol_min": 4622,
+   "title": "Curiosity Blog, Sols 4622-4623: Kicking Off (Earth) Year 14 With an Investigation of Veins",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4622-4623-kicking-off-earth-year-14-with-an-investigation-of-veins/"
+  },
+  {
+   "date": "2025-08-05",
+   "rover": "curiosity",
+   "sol_max": 4621,
+   "sol_min": 4620,
+   "title": "Curiosity Blog, Sols 4620-4621: Among the Hollows and the Ridges",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4620-4621-among-the-hollows-and-the-ridges/"
+  },
+  {
+   "date": "2025-08-05",
+   "rover": "curiosity",
+   "sol_max": 4619,
+   "sol_min": 4618,
+   "title": "Curiosity Blog, Sols 4618-4619: The Boxwork Structures Continue to Call to Us",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4618-4619-the-boxwork-structures-continue-to-call-to-us/"
+  },
+  {
+   "date": "2025-08-04",
+   "rover": "curiosity",
+   "sol_max": 4617,
+   "sol_min": 4616,
+   "title": "Curiosity Blog, Sols 4616-4617: Standing Tall on the Ridge",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4616-4617-standing-tall-on-the-ridge/"
+  },
+  {
+   "date": "2025-07-29",
+   "rover": "curiosity",
+   "sol_max": 4615,
+   "sol_min": 4614,
+   "title": "Curiosity Blog, Sols 4614-4615: Driving Along the Boxwork",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4614-4615-driving-along-the-boxwork/"
+  },
+  {
+   "date": "2025-07-28",
+   "rover": "curiosity",
+   "sol_max": 4613,
+   "sol_min": 4611,
+   "title": "Curiosity Blog, Sols 4611-4613: Scenic Overlook",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4611-4613-scenic-overlook/"
+  },
+  {
+   "date": "2025-07-28",
+   "rover": "curiosity",
+   "sol_max": 4610,
+   "sol_min": 4609,
+   "title": "Curiosity Blog, Sols 4609–4610: Recharged and Ready To Roll Onwards",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4609-4610-recharged-and-ready-to-roll-onwards/"
+  },
+  {
+   "date": "2025-07-22",
+   "rover": "curiosity",
+   "sol_max": 4608,
+   "sol_min": 4607,
+   "title": "Curiosity Blog, Sols 4607-4608: Deep Dip",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4607-4608-deep-dip/"
+  },
+  {
+   "date": "2025-07-22",
+   "rover": "curiosity",
+   "sol_max": 4606,
+   "sol_min": 4604,
+   "title": "Curiosity Blog, Sols 4604-4606: Taking a Deep Breath of Martian Air",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4604-4606-taking-a-deep-breath-of-martian-air/"
+  },
+  {
+   "date": "2025-07-18",
+   "rover": "curiosity",
+   "sol_max": 4603,
+   "sol_min": 4602,
+   "title": "Curiosity Blog, Sols 4602-4603: On Top of the Ridge",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4602-4603-on-top-of-the-ridge/"
+  },
+  {
+   "date": "2025-07-16",
+   "rover": "curiosity",
+   "sol_max": 4601,
+   "sol_min": 4600,
+   "title": "Curiosity Blog, Sols 4600-4601: Up and Over the Sand Covered Ramp",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4600-4601-up-and-over-the-sand-covered-ramp/"
+  },
+  {
+   "date": "2025-07-16",
+   "rover": "curiosity",
+   "sol_max": 4599,
+   "sol_min": 4597,
+   "title": "Curiosity Blog, Sols 4597-4599: Wide Open Spaces",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4597-4599-wide-open-spaces/"
+  },
+  {
+   "date": "2025-07-15",
+   "rover": "curiosity",
+   "sol_max": 4596,
+   "sol_min": 4595,
+   "title": "Curiosity Blog, Sols 4595-4596: Just Another Beautiful Day on Mars",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4595-4596-just-another-beautiful-day-on-mars/"
+  },
+  {
+   "date": "2025-07-10",
+   "rover": "curiosity",
+   "sol_max": 4594,
+   "sol_min": 4593,
+   "title": "Curiosity Blog, Sols 4593-4594: Three Layers and a Lot of Structure at Volcán Peña Blanca",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4593-4594-three-layers-and-a-lot-of-structure-at-volcan-pena-blanca/"
+  },
+  {
+   "date": "2025-07-07",
+   "rover": "curiosity",
+   "sol_max": 4592,
+   "sol_min": 4589,
+   "title": "Curiosity Blog, Sols 4589–4592: Setting up to explore Volcán Peña Blanca",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4589-4592-setting-up-to-explore-volcan-pena-blanca/"
+  },
+  {
+   "date": "2025-07-01",
+   "rover": "curiosity",
+   "sol_max": 4587,
+   "sol_min": 4586,
+   "title": "Curiosity Blog, Sols 4586-4587: Straight Drive, Strategic Science",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4586-4587-straight-drive-strategic-science/"
+  },
+  {
+   "date": "2025-06-30",
+   "rover": "curiosity",
+   "sol_max": 4585,
+   "sol_min": 4584,
+   "title": "Curiosity Blog, Sols 4584–4585: Just a Small Bump",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4584-4585-just-a-small-bump/"
+  },
+  {
+   "date": "2025-06-28",
+   "rover": "curiosity",
+   "sol_max": 4583,
+   "sol_min": 4582,
+   "title": "Curiosity Blog, Sols 4582-4583: A Rock and a Sand Patch",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4582-4583-a-rrock-and-a-sand-patch/"
+  },
+  {
+   "date": "2025-06-26",
+   "rover": "curiosity",
+   "sol_max": 4581,
+   "sol_min": 4580,
+   "title": "Curiosity Blog, Sols 4580-4581: Something in the Air…",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4580-4581-something-in-the-air/"
+  },
+  {
+   "date": "2025-06-20",
+   "rover": "curiosity",
+   "sol_max": 4579,
+   "sol_min": 4577,
+   "title": "Curiosity Blog, Sols 4577-4579: Watch the Skies",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4577-4579-watch-the-skies/"
+  },
+  {
+   "date": "2025-06-20",
+   "rover": "curiosity",
+   "sol_max": 4576,
+   "sol_min": 4575,
+   "title": "Curiosity Blog, Sols 4575-4576: Perfect Parking Spot",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4575-4576-perfect-parking-spot/"
+  },
+  {
+   "date": "2025-06-18",
+   "rover": "curiosity",
+   "sol_max": 4574,
+   "sol_min": 4573,
+   "title": "Curiosity Blog, Sols 4573-4574: Welcome to the Uyuni Quad",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4573-4574-welcome-to-the-uyuni-quad/"
+  },
+  {
+   "date": "2025-06-14",
+   "rover": "curiosity",
+   "sol_max": 4572,
+   "sol_min": 4570,
+   "title": "Curiosity Blog, Sols 4570-4572: A Fond Farewell, With a Side of Frost",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4570-4572-a-fond-farewell-with-a-side-of-frost/"
+  },
+  {
+   "date": "2025-06-13",
+   "rover": "curiosity",
+   "sol_max": 4569,
+   "sol_min": 4568,
+   "title": "Curiosity Blog, Sols 4568-4569: A Close Look at the Altadena Drill Hole and Tailings",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4568-4569-a-close-look-at-the-altadena-drill-hole-and-tailings/"
+  },
+  {
+   "date": "2025-06-11",
+   "rover": "curiosity",
+   "sol_max": 4567,
+   "sol_min": 4566,
+   "title": "Curiosity Blog, Sols 4566-4567: Drilling Success",
+   "url": "https://science.nasa.gov/blog/sol-4564-front-hazard-avoidance-camera-front-hazcam/"
+  },
+  {
+   "date": "2025-06-08",
+   "rover": "curiosity",
+   "sol_max": 4565,
+   "sol_min": 4563,
+   "title": "Curiosity Blog, Sols 4563-4565: Doing What We Do Best",
+   "url": "https://science.nasa.gov/blog/curiosity-blog-sols-4563-4565-doing-what-we-do-best/"
+  },
+  {
+   "date": "2025-06-06",
+   "rover": "curiosity",
+   "sol_max": 4562,
+   "sol_min": 4561,
+   "title": "Sols 4561-4562: Prepping to Drill at Altadena",
+   "url": "https://science.nasa.gov/blog/sols-4561-4562-prepping-to-drill-at-altadena/"
+  },
+  {
+   "date": "2025-06-04",
+   "rover": "curiosity",
+   "sol_max": 4560,
+   "sol_min": 4559,
+   "title": "Sols 4559-4560: Drill Campaign — Searching for a Boxwork Bedrock Drill Site",
+   "url": "https://science.nasa.gov/blog/sols-4559-4560-drill-campaign-searching-for-a-boxwork-bedrock-drill-site/"
+  },
+  {
+   "date": "2025-06-03",
+   "rover": "curiosity",
+   "sol_max": 4558,
+   "sol_min": 4556,
+   "title": "Sols 4556-4558: It’s All in a Day’s (box)Work",
+   "url": "https://science.nasa.gov/blog/sols-4556-4558-its-all-in-a-days-boxwork/"
+  },
+  {
+   "date": "2025-05-30",
+   "rover": "curiosity",
+   "sol_max": 4555,
+   "sol_min": 4554,
+   "title": "Sols 4554–4555: Let’s Try That One Again…",
+   "url": "https://science.nasa.gov/blog/sols-4554-4555-lets-try-that-one-again/"
+  },
+  {
+   "date": "2025-05-27",
+   "rover": "curiosity",
+   "sol_max": 4552,
+   "sol_min": 4549,
+   "title": "Sols 4549-4552: Keeping Busy Over the Long Weekend",
+   "url": "https://science.nasa.gov/blog/sols-4549-4552-keeping-busy-over-the-long-weekend/"
+  },
+  {
+   "date": "2025-05-22",
+   "rover": "curiosity",
+   "sol_max": 4548,
+   "sol_min": 4547,
+   "title": "Sols 4547-4548: Taking in the View After a Long Drive",
+   "url": "https://science.nasa.gov/blog/sols-4547-4548-taking-in-the-view-after-a-long-drive/"
+  },
+  {
+   "date": "2025-05-20",
+   "rover": "curiosity",
+   "sol_max": 4545,
+   "sol_min": 4543,
+   "title": "Sols 4543-4545: Leaving the Ridge for the Ridges",
+   "url": "https://science.nasa.gov/blog/sols-4543-4545-leaving-the-ridge-for-the-ridges/"
+  },
+  {
+   "date": "2025-05-19",
+   "rover": "curiosity",
+   "sol_max": 4542,
+   "sol_min": 4541,
+   "title": "Sols 4541–4542: Boxwork Structure, or Just “Box-Like” Structure?",
+   "url": "https://science.nasa.gov/blog/sols-4541-4542-boxwork-structure-or-just-box-like-structure/"
+  },
+  {
+   "date": "2025-05-13",
+   "rover": "curiosity",
+   "sol_max": 4540,
+   "sol_min": 4539,
+   "title": "Sols 4539-4540: Back After a Productive Weekend Plan",
+   "url": "https://science.nasa.gov/blog/sols-4539-4540-back-after-a-productive-weekend-plan/"
+  },
+  {
+   "date": "2025-05-13",
+   "rover": "curiosity",
+   "sol_max": 4538,
+   "sol_min": 4536,
+   "title": "Sols 4536-4538: Dusty Martian Magnets",
+   "url": "https://science.nasa.gov/blog/sols-4536-4538-dusty-martian-magnets/"
+  },
+  {
+   "date": "2025-05-09",
+   "rover": "curiosity",
+   "sol_max": 4535,
+   "sol_min": 4534,
+   "title": "Sols 4534-4535: Last Call for the Layered Sulfates? (West of Texoli Butte, Headed West)",
+   "url": "https://science.nasa.gov/blog/sols-4534-4535-last-call-for-the-layered-sulfates-west-of-texoli-butte-headed-west/"
+  },
+  {
+   "date": "2025-05-08",
+   "rover": "curiosity",
+   "sol_max": 4533,
+   "sol_min": 4532,
+   "title": "Sols 4532-4533: Polygon Heaven",
+   "url": "https://science.nasa.gov/blog/sols-4532-4533-polygon-heaven/"
+  },
+  {
+   "date": "2025-05-06",
+   "rover": "curiosity",
+   "sol_max": 4531,
+   "sol_min": 4529,
+   "title": "Sols 4529-4531: Honeycombs and Waffles… on Mars!",
+   "url": "https://science.nasa.gov/blog/sols-4529-4531-honeycombs-and-waffles-on-mars/"
+  },
+  {
+   "date": "2025-05-04",
+   "rover": "curiosity",
+   "sol_max": 4528,
+   "sol_min": 4527,
+   "title": "Sols 4527-4528: ‘Boxwork Ahoy!’",
+   "url": "https://science.nasa.gov/blog/sols-4527-4528-boxwork-ahoy/"
+  },
+  {
+   "date": "2025-04-30",
+   "rover": "curiosity",
+   "sol_max": 4526,
+   "sol_min": 4525,
+   "title": "Sols 4525-4526: The Day After Groundhog Day (Between Ghost Mountain and Texoli, Headed South)",
+   "url": "https://science.nasa.gov/blog/sols-4525-4526-the-day-after-groundhog-day-between-ghost-mountain-and-texoli-headed-south/"
+  },
+  {
+   "date": "2025-04-29",
+   "rover": "curiosity",
+   "sol_max": 4524,
+   "sol_min": 4522,
+   "title": "Sols 4522-4524: Up on the Roof",
+   "url": "https://science.nasa.gov/blog/sols-4522-4524-up-on-the-roof/"
+  },
+  {
+   "date": "2025-04-25",
+   "rover": "curiosity",
+   "sol_max": 4521,
+   "sol_min": 4520,
+   "title": "Sols 4520-4521: Prinzregententorte",
+   "url": "https://science.nasa.gov/blog/sols-4520-4521-prinzregententorte/"
+  },
+  {
+   "date": "2025-04-23",
+   "rover": "curiosity",
+   "sol_max": 4519,
+   "sol_min": 4518,
+   "title": "Sols 4518-4519: Thumbs up from Mars",
+   "url": "https://science.nasa.gov/blog/sols-4518-4519-thumbs-up-from-mars/"
+  },
+  {
+   "date": "2025-04-21",
+   "rover": "curiosity",
+   "sol_max": 4517,
+   "sol_min": 4515,
+   "title": "Sols 4515-4517: Silver Linings",
+   "url": "https://science.nasa.gov/blog/sols-4515-4517-silver-linings/"
+  },
+  {
+   "date": "2025-04-17",
+   "rover": "curiosity",
+   "sol_max": 4514,
+   "sol_min": 4513,
+   "title": "Sols 4513-4514: It’s Been a Long Road, Getting From There to Here",
+   "url": "https://science.nasa.gov/blog/sols-4513-4514-its-been-a-long-road-getting-from-there-to-here/"
+  },
+  {
+   "date": "2025-04-16",
+   "rover": "curiosity",
+   "sol_max": 4512,
+   "sol_min": 4511,
+   "title": "Sols 4511-4512: Low energy after a big weekend?",
+   "url": "https://science.nasa.gov/blog/sols-4511-4512-low-energy-after-a-big-weekend/"
+  },
+  {
+   "date": "2025-04-16",
+   "rover": "curiosity",
+   "sol_max": 4510,
+   "sol_min": 4509,
+   "title": "Sols 4509-4510: A weekend of long drives",
+   "url": "https://science.nasa.gov/blog/sols-4509-4510-a-weekend-of-long-drives/"
+  },
+  {
+   "date": "2025-04-11",
+   "rover": "curiosity",
+   "sol_max": 4508,
+   "sol_min": 4507,
+   "title": "Sols 4507-4508: “Just Keep Driving”",
+   "url": "https://science.nasa.gov/blog/sols-4507-4508-just-keep-driving/"
+  }
+ ],
+ "fetched_at": "2026-12-06T12:21:30Z",
+ "traverse": {
+  "curiosity": {
+   "last_sol": 5093,
+   "per_sol": {
+    "4893": {
+     "dist_m": 8.39,
+     "drives": 1
+    },
+    "4912": {
+     "dist_m": 31.91,
+     "drives": 1
+    },
+    "4914": {
+     "dist_m": 35.98,
+     "drives": 1
+    },
+    "4916": {
+     "dist_m": 32.17,
+     "drives": 1
+    },
+    "4919": {
+     "dist_m": 31.87,
+     "drives": 1
+    },
+    "4921": {
+     "dist_m": 21.31,
+     "drives": 1
+    },
+    "4923": {
+     "dist_m": 37.77,
+     "drives": 1
+    },
+    "4928": {
+     "dist_m": 35.04,
+     "drives": 1
+    },
+    "4932": {
+     "dist_m": 32.3,
+     "drives": 1
+    },
+    "4936": {
+     "dist_m": 42.07,
+     "drives": 1
+    },
+    "4939": {
+     "dist_m": 50.67,
+     "drives": 1
+    },
+    "4942": {
+     "dist_m": 10.83,
+     "drives": 1
+    },
+    "4946": {
+     "dist_m": 17.57,
+     "drives": 1
+    },
+    "4948": {
+     "dist_m": 40.18,
+     "drives": 1
+    },
+    "4950": {
+     "dist_m": 79.01,
+     "drives": 1
+    },
+    "4953": {
+     "dist_m": 25.14,
+     "drives": 1
+    },
+    "4955": {
+     "dist_m": 26.98,
+     "drives": 1
+    },
+    "4957": {
+     "dist_m": 48.93,
+     "drives": 1
+    },
+    "4959": {
+     "dist_m": 58.45,
+     "drives": 1
+    },
+    "4963": {
+     "dist_m": 26.08,
+     "drives": 1
+    },
+    "4966": {
+     "dist_m": 34.96,
+     "drives": 1
+    },
+    "4970": {
+     "dist_m": 18.01,
+     "drives": 1
+    },
+    "4973": {
+     "dist_m": 18.13,
+     "drives": 1
+    },
+    "4977": {
+     "dist_m": 14.36,
+     "drives": 1
+    },
+    "4983": {
+     "dist_m": 29.33,
+     "drives": 1
+    },
+    "4987": {
+     "dist_m": 46.97,
+     "drives": 1
+    },
+    "4989": {
+     "dist_m": 25.27,
+     "drives": 1
+    },
+    "4994": {
+     "dist_m": 31.97,
+     "drives": 1
+    },
+    "4996": {
+     "dist_m": 47.35,
+     "drives": 1
+    },
+    "4998": {
+     "dist_m": 9.26,
+     "drives": 1
+    },
+    "5004": {
+     "dist_m": 9.17,
+     "drives": 1
+    },
+    "5008": {
+     "dist_m": 36.85,
+     "drives": 1
+    },
+    "5011": {
+     "dist_m": 55.93,
+     "drives": 1
+    },
+    "5014": {
+     "dist_m": 36.01,
+     "drives": 1
+    },
+    "5016": {
+     "dist_m": 23.7,
+     "drives": 1
+    },
+    "5018": {
+     "dist_m": 44.38,
+     "drives": 1
+    },
+    "5021": {
+     "dist_m": 1.02,
+     "drives": 1
+    },
+    "5041": {
+     "dist_m": 83.85,
+     "drives": 1
+    },
+    "5045": {
+     "dist_m": 12.64,
+     "drives": 1
+    },
+    "5069": {
+     "dist_m": 101.25,
+     "drives": 1
+    },
+    "5070": {
+     "dist_m": 28.7,
+     "drives": 1
+    },
+    "5073": {
+     "dist_m": 27.91,
+     "drives": 1
+    },
+    "5079": {
+     "dist_m": 0.0,
+     "drives": 0
+    },
+    "5082": {
+     "dist_m": 32.86,
+     "drives": 1
+    },
+    "5089": {
+     "dist_m": 19.19,
+     "drives": 1
+    },
+    "5091": {
+     "dist_m": 23.93,
+     "drives": 1
+    },
+    "5093": {
+     "dist_m": 31.71,
+     "drives": 1
+    }
+   },
+   "source": "https://mars.nasa.gov/mmgis-maps/MSL/Layers/json/MSL_waypoints.json",
+   "total_km": 38.43
+  },
+  "perseverance": {
+   "last_sol": 2022,
+   "per_sol": {
+    "1825": {
+     "dist_m": 3.26,
+     "drives": 1
+    },
+    "1829": {
+     "dist_m": 0.02,
+     "drives": 1
+    },
+    "1830": {
+     "dist_m": 0.01,
+     "drives": 1
+    },
+    "1833": {
+     "dist_m": 1.4,
+     "drives": 1
+    },
+    "1835": {
+     "dist_m": 117.56,
+     "drives": 1
+    },
+    "1840": {
+     "dist_m": 49.89,
+     "drives": 1
+    },
+    "1842": {
+     "dist_m": 17.83,
+     "drives": 1
+    },
+    "1849": {
+     "dist_m": 50.18,
+     "drives": 1
+    },
+    "1856": {
+     "dist_m": 78.04,
+     "drives": 1
+    },
+    "1859": {
+     "dist_m": 43.54,
+     "drives": 1
+    },
+    "1863": {
+     "dist_m": 57.56,
+     "drives": 1
+    },
+    "1866": {
+     "dist_m": 3.38,
+     "drives": 1
+    },
+    "1867": {
+     "dist_m": 3.76,
+     "drives": 1
+    },
+    "1877": {
+     "dist_m": 17.62,
+     "drives": 1
+    },
+    "1880": {
+     "dist_m": 49.51,
+     "drives": 1
+    },
+    "1883": {
+     "dist_m": 13.46,
+     "drives": 1
+    },
+    "1890": {
+     "dist_m": 238.99,
+     "drives": 1
+    },
+    "1893": {
+     "dist_m": 198.15,
+     "drives": 1
+    },
+    "1896": {
+     "dist_m": 135.56,
+     "drives": 1
+    },
+    "1897": {
+     "dist_m": 307.86,
+     "drives": 1
+    },
+    "1900": {
+     "dist_m": 139.53,
+     "drives": 1
+    },
+    "1904": {
+     "dist_m": 83.2,
+     "drives": 1
+    },
+    "1906": {
+     "dist_m": 8.51,
+     "drives": 1
+    },
+    "1910": {
+     "dist_m": 178.03,
+     "drives": 1
+    },
+    "1913": {
+     "dist_m": 6.36,
+     "drives": 1
+    },
+    "1917": {
+     "dist_m": 183.29,
+     "drives": 1
+    },
+    "1921": {
+     "dist_m": 59.43,
+     "drives": 1
+    },
+    "1922": {
+     "dist_m": 43.48,
+     "drives": 1
+    },
+    "1927": {
+     "dist_m": 6.79,
+     "drives": 1
+    },
+    "1935": {
+     "dist_m": 92.79,
+     "drives": 1
+    },
+    "1939": {
+     "dist_m": 240.13,
+     "drives": 1
+    },
+    "1940": {
+     "dist_m": 142.73,
+     "drives": 1
+    },
+    "1941": {
+     "dist_m": 225.54,
+     "drives": 1
+    },
+    "1946": {
+     "dist_m": 245.29,
+     "drives": 1
+    },
+    "1947": {
+     "dist_m": 358.72,
+     "drives": 1
+    },
+    "1955": {
+     "dist_m": 9.42,
+     "drives": 1
+    },
+    "1962": {
+     "dist_m": 100.44,
+     "drives": 1
+    },
+    "1965": {
+     "dist_m": 28.82,
+     "drives": 1
+    },
+    "1979": {
+     "dist_m": 1.63,
+     "drives": 1
+    },
+    "1980": {
+     "dist_m": 18.73,
+     "drives": 1
+    },
+    "2006": {
+     "dist_m": 91.31,
+     "drives": 1
+    },
+    "2009": {
+     "dist_m": 6.26,
+     "drives": 1
+    },
+    "2022": {
+     "dist_m": 22.06,
+     "drives": 1
+    }
+   },
+   "source": "https://mars.nasa.gov/mmgis-maps/M20/Layers/json/M20_waypoints.json",
+   "total_km": 45.25
+  }
+ },
+ "weather": {
+  "curiosity": {
+   "latest_date": "2026-08-25",
+   "latest_sol": 4995,
+   "sols": {
+    "4905": {
+     "date": "2026-05-24",
+     "max": 1.0,
+     "min": -70.0,
+     "pressure": 819.0
+    },
+    "4906": {
+     "date": "2026-05-25",
+     "max": -1.0,
+     "min": -69.0,
+     "pressure": 820.0
+    },
+    "4907": {
+     "date": "2026-05-26",
+     "max": -4.0,
+     "min": -70.0,
+     "pressure": 820.0
+    },
+    "4908": {
+     "date": "2026-05-28",
+     "max": -1.0,
+     "min": -72.0,
+     "pressure": 819.0
+    },
+    "4909": {
+     "date": "2026-05-29",
+     "max": -1.0,
+     "min": -70.0,
+     "pressure": 820.0
+    },
+    "4910": {
+     "date": "2026-05-30",
+     "max": -2.0,
+     "min": -70.0,
+     "pressure": 816.0
+    },
+    "4911": {
+     "date": "2026-05-31",
+     "max": 0.0,
+     "min": -71.0,
+     "pressure": 818.0
+    },
+    "4912": {
+     "date": "2026-06-01",
+     "max": 1.0,
+     "min": -71.0,
+     "pressure": 815.0
+    },
+    "4913": {
+     "date": "2026-06-02",
+     "max": -1.0,
+     "min": -69.0,
+     "pressure": 815.0
+    },
+    "4914": {
+     "date": "2026-06-03",
+     "max": 0.0,
+     "min": -70.0,
+     "pressure": 817.0
+    },
+    "4915": {
+     "date": "2026-06-04",
+     "max": -1.0,
+     "min": -69.0,
+     "pressure": 813.0
+    },
+    "4916": {
+     "date": "2026-06-05",
+     "max": -3.0,
+     "min": -68.0,
+     "pressure": 814.0
+    },
+    "4917": {
+     "date": "2026-06-06",
+     "max": 0.0,
+     "min": -70.0,
+     "pressure": 812.0
+    },
+    "4918": {
+     "date": "2026-06-07",
+     "max": -1.0,
+     "min": -69.0,
+     "pressure": 813.0
+    },
+    "4919": {
+     "date": "2026-06-08",
+     "max": -1.0,
+     "min": -70.0,
+     "pressure": 813.0
+    },
+    "4920": {
+     "date": "2026-06-09",
+     "max": -1.0,
+     "min": -71.0,
+     "pressure": 810.0
+    },
+    "4921": {
+     "date": "2026-06-10",
+     "max": -1.0,
+     "min": -69.0,
+     "pressure": 813.0
+    },
+    "4922": {
+     "date": "2026-06-11",
+     "max": -1.0,
+     "min": -70.0,
+     "pressure": 808.0
+    },
+    "4923": {
+     "date": "2026-06-12",
+     "max": -1.0,
+     "min": -70.0,
+     "pressure": 809.0
+    },
+    "4924": {
+     "date": "2026-06-13",
+     "max": -2.0,
+     "min": -70.0,
+     "pressure": 807.0
+    },
+    "4925": {
+     "date": "2026-06-14",
+     "max": -4.0,
+     "min": -72.0,
+     "pressure": 806.0
+    },
+    "4926": {
+     "date": "2026-06-15",
+     "max": -2.0,
+     "min": -72.0,
+     "pressure": 809.0
+    },
+    "4927": {
+     "date": "2026-06-16",
+     "max": 0.0,
+     "min": -69.0,
+     "pressure": 804.0
+    },
+    "4928": {
+     "date": "2026-06-17",
+     "max": -2.0,
+     "min": -70.0,
+     "pressure": 805.0
+    },
+    "4929": {
+     "date": "2026-06-18",
+     "max": -5.0,
+     "min": -69.0,
+     "pressure": 801.0
+    },
+    "4930": {
+     "date": "2026-06-19",
+     "max": -3.0,
+     "min": -69.0,
+     "pressure": 804.0
+    },
+    "4931": {
+     "date": "2026-06-20",
+     "max": -3.0,
+     "min": -68.0,
+     "pressure": 806.0
+    },
+    "4932": {
+     "date": "2026-06-21",
+     "max": -3.0,
+     "min": -70.0,
+     "pressure": 803.0
+    },
+    "4933": {
+     "date": "2026-06-22",
+     "max": -3.0,
+     "min": -69.0,
+     "pressure": 804.0
+    },
+    "4934": {
+     "date": "2026-06-23",
+     "max": -2.0,
+     "min": -68.0,
+     "pressure": 798.0
+    },
+    "4935": {
+     "date": "2026-06-24",
+     "max": -3.0,
+     "min": -69.0,
+     "pressure": 801.0
+    },
+    "4936": {
+     "date": "2026-06-25",
+     "max": -2.0,
+     "min": -69.0,
+     "pressure": 800.0
+    },
+    "4937": {
+     "date": "2026-06-26",
+     "max": -3.0,
+     "min": -70.0,
+     "pressure": 798.0
+    },
+    "4938": {
+     "date": "2026-06-27",
+     "max": -7.0,
+     "min": -71.0,
+     "pressure": 800.0
+    },
+    "4939": {
+     "date": "2026-06-28",
+     "max": 0.0,
+     "min": -69.0,
+     "pressure": 796.0
+    },
+    "4940": {
+     "date": "2026-06-29",
+     "max": -1.0,
+     "min": -69.0,
+     "pressure": 800.0
+    },
+    "4941": {
+     "date": "2026-06-30",
+     "max": 0.0,
+     "min": -70.0,
+     "pressure": 795.0
+    },
+    "4942": {
+     "date": "2026-07-01",
+     "max": -2.0,
+     "min": -70.0,
+     "pressure": 796.0
+    },
+    "4943": {
+     "date": "2026-07-02",
+     "max": -6.0,
+     "min": -70.0,
+     "pressure": 797.0
+    },
+    "4944": {
+     "date": "2026-07-04",
+     "max": -4.0,
+     "min": -71.0,
+     "pressure": 794.0
+    },
+    "4945": {
+     "date": "2026-07-05",
+     "max": -9.0,
+     "min": -70.0,
+     "pressure": 797.0
+    },
+    "4946": {
+     "date": "2026-07-06",
+     "max": -1.0,
+     "min": -73.0,
+     "pressure": 790.0
+    },
+    "4947": {
+     "date": "2026-07-07",
+     "max": -1.0,
+     "min": -70.0,
+     "pressure": 794.0
+    },
+    "4948": {
+     "date": "2026-07-08",
+     "max": -2.0,
+     "min": -70.0,
+     "pressure": 791.0
+    },
+    "4949": {
+     "date": "2026-07-09",
+     "max": 1.0,
+     "min": -71.0,
+     "pressure": 792.0
+    },
+    "4950": {
+     "date": "2026-07-10",
+     "max": -8.0,
+     "min": -71.0,
+     "pressure": 797.0
+    },
+    "4951": {
+     "date": "2026-07-11",
+     "max": -2.0,
+     "min": -71.0,
+     "pressure": 790.0
+    },
+    "4952": {
+     "date": "2026-07-12",
+     "max": -2.0,
+     "min": -70.0,
+     "pressure": 793.0
+    },
+    "4953": {
+     "date": "2026-07-13",
+     "max": -4.0,
+     "min": -72.0,
+     "pressure": 788.0
+    },
+    "4954": {
+     "date": "2026-07-14",
+     "max": -7.0,
+     "min": -70.0,
+     "pressure": 793.0
+    },
+    "4955": {
+     "date": "2026-07-15",
+     "max": -6.0,
+     "min": -71.0,
+     "pressure": 786.0
+    },
+    "4956": {
+     "date": "2026-07-16",
+     "max": -11.0,
+     "min": -66.0,
+     "pressure": 782.0
+    },
+    "4957": {
+     "date": "2026-07-17",
+     "max": -16.0,
+     "min": -71.0,
+     "pressure": 792.0
+    },
+    "4958": {
+     "date": "2026-07-18",
+     "max": -12.0,
+     "min": -72.0,
+     "pressure": 787.0
+    },
+    "4959": {
+     "date": "2026-07-19",
+     "max": -7.0,
+     "min": -72.0,
+     "pressure": 788.0
+    },
+    "4960": {
+     "date": "2026-07-20",
+     "max": -9.0,
+     "min": -72.0,
+     "pressure": 786.0
+    },
+    "4961": {
+     "date": "2026-07-21",
+     "max": -10.0,
+     "min": -72.0,
+     "pressure": 793.0
+    },
+    "4962": {
+     "date": "2026-07-22",
+     "max": -7.0,
+     "min": -74.0,
+     "pressure": 786.0
+    },
+    "4963": {
+     "date": "2026-07-23",
+     "max": -2.0,
+     "min": -70.0,
+     "pressure": 786.0
+    },
+    "4964": {
+     "date": "2026-07-24",
+     "max": -3.0,
+     "min": -70.0,
+     "pressure": 784.0
+    },
+    "4965": {
+     "date": "2026-07-25",
+     "max": 0.0,
+     "min": -71.0,
+     "pressure": 785.0
+    },
+    "4966": {
+     "date": "2026-07-26",
+     "max": -3.0,
+     "min": -71.0,
+     "pressure": 786.0
+    },
+    "4967": {
+     "date": "2026-07-27",
+     "max": -3.0,
+     "min": -72.0,
+     "pressure": 784.0
+    },
+    "4968": {
+     "date": "2026-07-28",
+     "max": -3.0,
+     "min": -70.0,
+     "pressure": 791.0
+    },
+    "4969": {
+     "date": "2026-07-29",
+     "max": -4.0,
+     "min": -71.0,
+     "pressure": 783.0
+    },
+    "4970": {
+     "date": "2026-07-30",
+     "max": -5.0,
+     "min": -72.0,
+     "pressure": 786.0
+    },
+    "4971": {
+     "date": "2026-07-31",
+     "max": -4.0,
+     "min": -70.0,
+     "pressure": 782.0
+    },
+    "4972": {
+     "date": "2026-08-01",
+     "max": -6.0,
+     "min": -69.0,
+     "pressure": 784.0
+    },
+    "4973": {
+     "date": "2026-08-02",
+     "max": -3.0,
+     "min": -69.0,
+     "pressure": 784.0
+    },
+    "4974": {
+     "date": "2026-08-03",
+     "max": -8.0,
+     "min": -72.0,
+     "pressure": 783.0
+    },
+    "4975": {
+     "date": "2026-08-04",
+     "max": -6.0,
+     "min": -71.0,
+     "pressure": 786.0
+    },
+    "4976": {
+     "date": "2026-08-05",
+     "max": -5.0,
+     "min": -72.0,
+     "pressure": 781.0
+    },
+    "4977": {
+     "date": "2026-08-06",
+     "max": -4.0,
+     "min": -70.0,
+     "pressure": 786.0
+    },
+    "4978": {
+     "date": "2026-08-07",
+     "max": -7.0,
+     "min": -72.0,
+     "pressure": 781.0
+    },
+    "4979": {
+     "date": "2026-08-08",
+     "max": -7.0,
+     "min": -71.0,
+     "pressure": 785.0
+    },
+    "4980": {
+     "date": "2026-08-09",
+     "max": -7.0,
+     "min": -78.0,
+     "pressure": 781.0
+    },
+    "4981": {
+     "date": "2026-08-11",
+     "max": -8.0,
+     "min": -69.0,
+     "pressure": 783.0
+    },
+    "4982": {
+     "date": "2026-08-12",
+     "max": -6.0,
+     "min": -69.0,
+     "pressure": 780.0
+    },
+    "4983": {
+     "date": "2026-08-13",
+     "max": -4.0,
+     "min": -70.0,
+     "pressure": 782.0
+    },
+    "4984": {
+     "date": "2026-08-14",
+     "max": -6.0,
+     "min": -71.0,
+     "pressure": 780.0
+    },
+    "4985": {
+     "date": "2026-08-15",
+     "max": -6.0,
+     "min": -70.0,
+     "pressure": 781.0
+    },
+    "4986": {
+     "date": "2026-08-16",
+     "max": -9.0,
+     "min": -71.0,
+     "pressure": 782.0
+    },
+    "4987": {
+     "date": "2026-08-17",
+     "max": -9.0,
+     "min": -70.0,
+     "pressure": 781.0
+    },
+    "4988": {
+     "date": "2026-08-18",
+     "max": -10.0,
+     "min": -70.0,
+     "pressure": 780.0
+    },
+    "4989": {
+     "date": "2026-08-19",
+     "max": -6.0,
+     "min": -72.0,
+     "pressure": 778.0
+    },
+    "4990": {
+     "date": "2026-08-20",
+     "max": -8.0,
+     "min": -72.0,
+     "pressure": 779.0
+    },
+    "4991": {
+     "date": "2026-08-21",
+     "max": -11.0,
+     "min": -69.0,
+     "pressure": 779.0
+    },
+    "4992": {
+     "date": "2026-08-22",
+     "max": -6.0,
+     "min": -69.0,
+     "pressure": 780.0
+    },
+    "4993": {
+     "date": "2026-08-23",
+     "max": -6.0,
+     "min": -70.0,
+     "pressure": 780.0
+    },
+    "4994": {
+     "date": "2026-08-24",
+     "max": -7.0,
+     "min": -70.0,
+     "pressure": 777.0
+    },
+    "4995": {
+     "date": "2026-08-25",
+     "max": -5.0,
+     "min": -71.0,
+     "pressure": 777.0
+    }
+   },
+   "source": "https://mars.nasa.gov/rss/api/?feed=weather&category=msl&feedtype=json"
+  }
+ }
+}

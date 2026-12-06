@@ -26,7 +26,7 @@ def test_every_page_has_all_links_toggle_and_assets():
         assert re.findall(r">([^<]+)</a>", navs[0]) == wanted, p
         assert len(re.findall(r'<a [^>]*aria-current="page"', navs[0])) <= 1, p
         assert html.count('class="nav-toggle"') == 1 and 'aria-controls="site-nav"' in html, p
-        pre = "../" if p.parent.name in ("plan", "science") else ""
+        pre = "../" if p.parent.name in ("plan", "science", "diary") else ""
         assert f'href="{pre}assets/nav.css"' in html and f'src="{pre}assets/nav.js"' in html, p
         # every nav href resolves to a real file
         for href in re.findall(r'href="([^"]+)"', navs[0]):

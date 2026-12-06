@@ -1,0 +1,115 @@
+/* Mars Diary daily entries (diary/*.html) and the "latest entry" strip on the home page. Mobile first. */
+.dy { --accent: #f0864a; --ok: #b8e0b0; --warn: #ffcf8a; --card: #0b0b0b; }
+.dy main { max-width: 900px; margin: 0 auto; padding: 5.5rem var(--pad) 4rem; }
+.dy p { max-width: 68ch; overflow-wrap: anywhere; }
+.dy .small { font-size: .85rem; }
+.dy .crumb { font: 400 .72rem var(--body); letter-spacing: .22em; text-transform: uppercase; color: var(--muted); margin: 0 0 .6rem; }
+.dy .crumb a { display: inline-flex; align-items: center; min-height: 44px; }
+.dy .kicker { font: 400 .74rem var(--body); letter-spacing: .22em; text-transform: uppercase; color: var(--muted); margin: 1.4rem 0 .5rem; }
+.dy .headline { font-size: clamp(1.55rem, 7vw, 3rem); letter-spacing: .12em; margin: 0 0 .9rem; overflow-wrap: anywhere; }
+.dy .page-title { font-size: clamp(2rem, 9vw, 3.6rem); letter-spacing: .16em; margin: 0 0 1rem; }
+.dy h2 { font-size: clamp(1.2rem, 5vw, 1.7rem); letter-spacing: .16em; margin: 0 0 .7rem; overflow-wrap: anywhere; }
+.dy h3 { font-size: .95rem; letter-spacing: .18em; margin: 1.6rem 0 .6rem; }
+.dy .lede { color: #dcdcdc; font-size: 1.05rem; margin: 0 0 1.2rem; }
+.dy .muted { color: var(--muted); }
+.dy .by { margin: .2rem 0 .8rem; }
+.dy .latest-flag { margin: 0 0 .4rem; }
+
+/* Badges: same vocabulary as the science pages */
+.dy .tag { display: inline-block; font: 500 .62rem var(--body); letter-spacing: .16em; text-transform: uppercase; border: 1px solid var(--line-strong);
+  border-radius: 999px; padding: .2rem .55rem; margin: 0 .35rem .35rem 0; vertical-align: middle; }
+.dy .tag.measured { border-color: var(--ok); color: var(--ok); }
+.dy .tag.stale { border-color: var(--warn); color: var(--warn); }
+.dy .tag.static { border-color: #bbb; color: #ddd; }
+.dy .tag.grok { border-color: var(--accent); color: var(--accent); }
+
+.dy .rover-chips, .dy .tags { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: .6rem 0; max-width: none; }
+.dy .chip { display: inline-flex; align-items: center; border: 1px solid var(--line); border-radius: 999px; padding: .2rem .75rem; font-size: .85rem; color: #e6e6e6; text-decoration: none; }
+.dy .chip.big { min-height: 44px; padding: 0 1.1rem; border-color: var(--line-strong); font: 400 .72rem var(--body); letter-spacing: .16em; text-transform: uppercase; }
+.dy .chip.big:hover { background: #fff; color: #000; }
+
+.dy .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: .5rem; margin: 1rem 0; padding: 0; }
+.dy .stats > div { border: 1px solid var(--line); border-radius: 8px; padding: .7rem .8rem; background: var(--card); min-width: 0; }
+.dy .stats dt { font: 400 .62rem var(--body); letter-spacing: .14em; color: var(--muted); }
+.dy .stats dd { margin: .2rem 0 0; font: 300 1.8rem/1.1 var(--head); font-variant-numeric: tabular-nums; }
+
+/* Previous / next */
+.dy .pn-row { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; margin: 1rem 0; }
+.dy .pn { display: flex; flex-direction: column; justify-content: center; min-height: 56px; border: 1px solid var(--line); border-radius: 8px; padding: .5rem .9rem;
+  text-decoration: none; background: var(--card); transition: border-color .2s; min-width: 0; }
+.dy a.pn:hover { border-color: #fff; }
+.dy .pn .small { color: var(--muted); font-size: .72rem; letter-spacing: .1em; text-transform: uppercase; }
+.dy .pn strong { font-weight: 400; font-size: .95rem; overflow-wrap: anywhere; }
+.dy .pn.next { text-align: right; }
+.dy .pn.off { visibility: hidden; }
+.dy .pn.mid { grid-column: 1 / -1; order: 3; align-items: center; text-align: center; }
+@media (min-width: 640px) {
+  .dy .pn-row { grid-template-columns: 1fr auto 1fr; }
+  .dy .pn.mid { grid-column: auto; order: 0; padding: .5rem 1.6rem; }
+}
+
+/* One block per rover sol */
+.dy .sol { margin: 2.4rem 0; padding-top: 1.4rem; border-top: 1px solid var(--line); }
+.dy .meta-line { color: var(--muted); font-size: .85rem; }
+.dy .meta-line a { display: inline-flex; align-items: center; min-height: 44px; }
+.dy .writeup p { font-size: 1.1rem; color: #f2f2f2; margin: .6rem 0 .3rem; }
+.dy .notice { border-left: 2px solid var(--warn); padding: .7rem 1rem; background: rgba(255,207,138,.06); border-radius: 0 8px 8px 0; color: #e6e6e6; }
+
+/* Image grid: two columns on phones, three on wide screens */
+.dy .gal { list-style: none; margin: 1rem 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.dy .gal li { min-width: 0; }
+.dy .gal li.wide { grid-column: 1 / -1; }
+.dy .gal figure { margin: 0; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; background: var(--card); height: 100%; }
+.dy .gal .ph { display: block; background: #111; }
+.dy .gal img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.dy .gal li.wide img { aspect-ratio: 16 / 9; }
+.dy .gal figcaption { padding: .6rem .7rem .8rem; }
+.dy .gal figcaption p { margin: .2rem 0; font-size: .85rem; color: #dcdcdc; }
+.dy .gal figcaption .cam { font: 400 .62rem var(--body); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+@media (min-width: 760px) { .dy .gal { grid-template-columns: repeat(3, minmax(0, 1fr)); } .dy .gal li.wide { grid-column: span 2; } }
+
+.dy .facts { border: 1px solid var(--line); border-radius: 8px; padding: 0 1rem .6rem; background: var(--card); }
+.dy .facts p { font-size: .95rem; }
+.dy .facts a, .dy .nasa a, .dy .sources a { text-underline-offset: .2em; }
+.dy .links { list-style: none; padding: 0; margin: .4rem 0 0; }
+.dy .links li { margin: .2rem 0 .6rem; }
+.dy .links a { display: inline-flex; align-items: center; min-height: 44px; }
+.dy .nasa { margin: 2.4rem 0; }
+.dy .sources { border-top: 1px solid var(--line); padding-top: 1.4rem; margin-top: 2.4rem; }
+.dy .sources ol { padding-left: 1.2rem; font-size: .9rem; color: #d0d0d0; }
+.dy .sources li { margin: .5rem 0; overflow-wrap: anywhere; }
+
+/* Archive: calendar + list */
+.dy .archive { margin: 3rem 0 2rem; padding-top: 1.4rem; border-top: 1px solid var(--line); }
+.dy .cals { display: grid; gap: 1.5rem; grid-template-columns: 1fr; }
+@media (min-width: 640px) { .dy .cals { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.dy .cal h3 { margin-top: 0; }
+.dy .cal-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; }
+.dy .cal-grid li { min-width: 0; }
+.dy .cal-grid .dow { font: 400 .62rem var(--body); letter-spacing: .1em; text-transform: uppercase; color: var(--muted); text-align: center; padding: .2rem 0; }
+.dy .cal-grid a, .dy .cal-grid .none { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 6px; font-variant-numeric: tabular-nums; text-decoration: none; }
+.dy .cal-grid a.has { border: 1px solid var(--line-strong); background: var(--card); }
+.dy .cal-grid a.has:hover { background: #fff; color: #000; }
+.dy .cal-grid .none { color: #555; }
+.dy .entries { list-style: none; margin: 0; padding: 0; }
+.dy .entries a { display: grid; gap: .1rem; min-height: 44px; padding: .8rem .2rem; border-bottom: 1px solid var(--line); text-decoration: none; }
+.dy .entries a:hover .h { text-decoration: underline; }
+.dy .entries .d { font: 400 .72rem var(--body); letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
+.dy .entries .h { overflow-wrap: anywhere; }
+.dy .entries .n { font-size: .85rem; color: var(--muted); }
+.dy .site-footer { margin-top: 3rem; }
+
+/* "Latest diary entry" strip on the home page */
+.today { max-width: 900px; margin: 0 auto; padding: 2.2rem var(--pad) 1.6rem; text-align: center; }
+.today h2 { font-size: clamp(1.4rem, 6vw, 2.2rem); letter-spacing: .16em; margin: .2rem 0 .6rem; }
+.today h2 a { text-decoration: none; display: inline-block; min-height: 44px; }
+.today .eyebrow { margin: 0; }
+.today-who { color: #dcdcdc; margin: 0 0 1.2rem; }
+.today-links { display: flex; flex-wrap: wrap; gap: .6rem; justify-content: center; margin: 0; }
+.today-links .btn { display: inline-flex; align-items: center; min-height: 44px; }
+
+@media (max-width: 420px) { .dy .stats dd { font-size: 1.5rem; } .dy .pn strong { font-size: .88rem; } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .dy .pn, .dy a.pn:hover, .dy .chip, .today-links .btn { transition: none; }
+}

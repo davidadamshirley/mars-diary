@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write the one shared site navigation into every page (root *.html, plan/*.html and science/*.html).
+"""Write the one shared site navigation into every page (root *.html, plan/*.html, science/*.html and diary/*.html).
 
 The nav list lives here, once. Run after adding a page or changing the list:
 
@@ -21,7 +21,7 @@ ROOT = Path(__file__).resolve().parent.parent
 
 # (label, target page relative to the site root)
 NAV = [
-    ("Diary", "index.html"),
+    ("Diary", "diary/index.html"),
     ("Map", "map.html"),
     ("Globe", "globe.html"),
     ("Timelapse", "timelapse.html"),
@@ -36,7 +36,7 @@ NAV = [
     ("RSS", "feed.xml"),
 ]
 # Pages that highlight a different nav item than their own file name (image pages belong to no item).
-CURRENT_OVERRIDE = {"image.html": None, "plan/base.html": "plan/index.html", "plan/landing.html": "plan/index.html", "plan/trip.html": "plan/index.html",
+CURRENT_OVERRIDE = {"index.html": None, "image.html": None, "plan/base.html": "plan/index.html", "plan/landing.html": "plan/index.html", "plan/trip.html": "plan/index.html",
                     **{f"science/{n}.html": "science/index.html" for n in ("clock", "weather", "traverse", "cameras", "seasons", "citizen")}}
 
 HEADER_RE = re.compile(r'(<header class="(?:site-header[^"]*|bar)"[^>]*>)(.*?)(</header>)', re.S)
@@ -45,12 +45,14 @@ CSS_LINK_RE = re.compile(r'(?P<ind>[ \t]*)<link rel="stylesheet" href="(?P<pre>(
 
 
 def pages() -> list[Path]:
-    return sorted(ROOT.glob("*.html")) + sorted((ROOT / "plan").glob("*.html")) + sorted((ROOT / "science").glob("*.html"))
+    return sorted(ROOT.glob("*.html")) + sorted((ROOT / "plan").glob("*.html")) + sorted((ROOT / "science").glob("*.html")) + sorted((ROOT / "diary").glob("*.html"))
 
 
 def nav_html(rel: str, indent: str) -> str:
     here = posixpath.dirname(rel) or "."
     current = CURRENT_OVERRIDE.get(rel, rel)
+    if rel.startswith("diary/"):          # every dated entry highlights Diary
+        current = "diary/index.html"
     links = []
     for label, target in NAV:
         href = posixpath.relpath(target, here)
