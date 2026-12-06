@@ -1,7 +1,5 @@
 {
   "about": "Moderation list for Name That Rock (docs/name-that-rock.md). Add a name's key to hide it, then deploy.",
-  "hidden": [
-    "zztestrock"
-  ],
+  "hidden": [],
   "blocked_terms": []
 }
