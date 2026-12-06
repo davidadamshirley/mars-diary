@@ -61,9 +61,9 @@ def test_manifest_references_exist():
 
 def test_pages_feed_sitemap_and_assets():
     for page in ["index.html", "image.html", "about.html", ".nojekyll", "assets/style.css", "assets/app.js", "assets/image.js",
-                 "assets/search.js", "assets/common.js", "assets/map.js", "assets/map.css", "assets/vendor/leaflet.js", "assets/favicon.svg", "assets/og.png", "feed.xml", "sitemap.xml", "LICENSE"]:
+                 "assets/search.js", "assets/common.js", "assets/map.js", "assets/map.css", "assets/vendor/leaflet.js", "globe.html", "assets/globe.js", "assets/globe.css", "assets/vendor/three/three.module.min.js", "assets/vendor/three/OrbitControls.js", "assets/globe/mars-color-2048.jpg", "assets/globe/mars-color-4096.jpg", "assets/globe/mars-height-1024.png", "assets/globe/mars-height-2048.png", "assets/favicon.svg", "assets/og.png", "feed.xml", "sitemap.xml", "LICENSE"]:
         assert (ROOT / page).exists(), page
-    for page in ["index.html", "image.html", "about.html", "map.html"]:
+    for page in ["index.html", "image.html", "about.html", "map.html", "globe.html"]:
         html = (ROOT / page).read_text()
         assert 'lang="en"' in html and "viewport" in html and "og:title" in html and "canonical" in html
         # relative paths only for local assets (so /mars-diary/ and a custom domain root both work)

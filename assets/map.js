@@ -89,6 +89,11 @@
   });
   document.querySelectorAll('[data-base]').forEach(function (b) { b.addEventListener('click', function () { setBase(b.dataset.base); }); });
   window.addEventListener('hashchange', function () { var h = location.hash.slice(1); if (presetView[h]) goPreset(h); });
+  var seg3d = $('seg-3d');
+  function updateSwitch() { if (seg3d) seg3d.href = 'globe.html' + location.search + location.hash; }
+  updateSwitch();
+  window.addEventListener('hashchange', updateSwitch);
+  document.querySelectorAll('[data-preset]').forEach(function (b) { b.addEventListener('click', function () { setTimeout(updateSwitch, 0); }); });
 
   /* ---------- markers ---------- */
   var cluster = L.markerClusterGroup({

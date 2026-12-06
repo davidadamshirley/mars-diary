@@ -84,3 +84,10 @@ body.map-page { height: 100vh; height: 100dvh; min-height: 0; display: flex; fle
   .leaflet-bar a { width: 40px; height: 40px; line-height: 40px; }
 }
 .glass-popup a.pop-link { color: #fff; }
+
+/* 2D map / 3D globe switch (map.html and globe.html) */
+.seg { display: flex; margin: 0 0 .8rem; border: 1px solid var(--line); }
+.seg a { flex: 1; min-height: 44px; display: flex; align-items: center; justify-content: center; font: 400 .66rem var(--body); letter-spacing: .18em; text-transform: uppercase; text-decoration: none; color: #fff; }
+.seg a + a { border-left: 1px solid var(--line); }
+.seg a[aria-current] { background: rgba(255,255,255,.14); box-shadow: inset 0 0 0 1px #fff; }
+.seg a:not([aria-current]):hover { background: #fff; color: #000; }

@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mars globe: where on Mars each photo was taken | Mars Diary</title>
+  <meta name="description" content="A 3D globe of Mars with real elevation data, rover tracks and the place where each described rover photo was taken.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <!--seo:start-->
+  <link rel="canonical" href="https://marsdiary.app/globe.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mars Diary">
+  <meta property="og:title" content="Mars globe: where on Mars each photo was taken | Mars Diary">
+  <meta property="og:description" content="An open, searchable, plain-English archive of NASA Perseverance and Curiosity raw rover images.">
+  <meta property="og:url" content="https://marsdiary.app/globe.html">
+  <meta property="og:image" content="https://marsdiary.app/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" type="application/rss+xml" title="Mars Diary" href="feed.xml">
+  <!--seo:end-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500&family=Barlow+Condensed:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/map.css">
+  <link rel="stylesheet" href="assets/globe.css">
+  <script>document.documentElement.className="js"</script>
+  <script type="importmap">{"imports":{"three":"./assets/vendor/three/three.module.min.js"}}</script>
+</head>
+<body class="map-page globe-page">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header solid">
+    <a class="brand" href="index.html" aria-label="Mars Diary home">
+      <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#fff" stroke-width="1.2"/><path d="M5 20c6-3 10 2 22-3" fill="none" stroke="#fff" stroke-width="1.2"/></svg>
+      <span>Mars Diary</span>
+    </a>
+    <nav aria-label="Main"><a href="index.html">Diary</a><a href="map.html" aria-current="page">Map</a><a href="timelapse.html">Timelapse</a><a href="missions.html">Missions</a><a href="detective.html">Detective</a><a href="window.html">Window</a><a href="soundscape.html">Listen</a><a href="about.html">About</a><a href="feed.xml">RSS</a></nav>
+  </header>
+  <main id="main" class="map-main" tabindex="-1">
+    <h1 class="sr-only">Mars globe</h1>
+    <div id="globe" class="globe-stage" role="application" aria-label="3D globe of Mars with rover tracks and photo locations. Drag to rotate, scroll or pinch to zoom."></div>
+    <div id="overlay" class="g-overlay" aria-hidden="false"></div>
+    <section id="panel" class="panel" aria-labelledby="panel-title">
+      <div class="panel-bar">
+        <h2 id="panel-title">Mars globe</h2>
+        <button type="button" id="panel-toggle" class="panel-toggle" aria-expanded="true" aria-controls="panel-body" aria-label="Collapse globe controls">&minus;</button>
+      </div>
+      <div id="panel-body" class="panel-body">
+        <div class="seg" role="group" aria-label="View"><a href="map.html" id="seg-2d">2D map</a><a href="globe.html" id="seg-3d" aria-current="true">3D globe</a></div>
+        <p class="note">Drag to spin, scroll or pinch to zoom. Each described photo sits where the rover was when it was taken, on real Mars elevation data.</p>
+        <div class="group" role="group" aria-label="Go to"><button type="button" data-preset="global">Whole planet</button><button type="button" data-preset="jezero">Jezero Crater (Perseverance)</button><button type="button" data-preset="gale">Gale Crater (Curiosity)</button><button type="button" data-preset="olympus">Olympus Mons</button><button type="button" data-preset="valles">Valles Marineris</button></div>
+        <div class="group" role="group" aria-label="Show rovers"><button type="button" class="chip" data-rover="perseverance" aria-pressed="true"><i class="dot dot-perseverance"></i>Perseverance</button><button type="button" class="chip" data-rover="curiosity" aria-pressed="true"><i class="dot dot-curiosity"></i>Curiosity</button></div>
+        <div class="group"><button type="button" class="chip" id="grok-only" aria-pressed="false">Grok-described only</button></div>
+        <div class="group" role="group" aria-label="Display"><button type="button" class="chip" id="t-terrain" aria-pressed="true">Terrain</button><button type="button" class="chip" id="t-labels" aria-pressed="true">Labels</button><button type="button" class="chip" id="t-rotate" aria-pressed="true">Auto-rotate</button></div>
+        <div class="range"><label for="exag">Terrain exaggeration <output id="exag-out">6&times;</output></label><input type="range" id="exag" min="1" max="20" step="1" value="6"></div>
+        <p class="fine" id="exag-note">Terrain exaggerated 6&times; (real MOLA elevation)</p>
+        <p class="counts" id="counts" aria-live="polite">Loading photo data&hellip;</p>
+        <ul class="legend" aria-label="Legend"><li><i class="mk mk-perseverance"></i>Perseverance</li><li><i class="mk mk-curiosity"></i>Curiosity</li><li><i class="mk mk-sample"></i>Sample text (hollow)</li><li><i class="mk-now"></i>Last known position</li></ul>
+        <p class="fine" id="built"></p>
+      </div>
+    </section>
+    <div id="g-pop" class="g-pop" role="dialog" aria-label="Photos at this location" hidden></div>
+    <div id="g-loading" class="g-loading" role="status"><span id="g-loading-text">Loading Mars&hellip;</span><span class="bar"><i id="g-loading-bar"></i></span></div>
+    <div id="map-msg" class="map-msg" role="status" hidden></div>
+    <p class="g-attr">Imagery: NASA/JPL/USGS <a href="https://trek.nasa.gov/mars/" rel="noopener">Viking MDIM 2.1 via NASA Trek</a>. Elevation: <a href="https://astrogeology.usgs.gov/search/map/mars_mgs_mola_dem_463m" rel="noopener">MGS MOLA DEM 463 m</a> (USGS Astrogeology, public domain). Rover tracks: NASA/JPL-Caltech <a href="https://mars.nasa.gov/maps/" rel="noopener">MMGIS</a>. <a href="https://threejs.org" rel="noopener">three.js</a> (MIT).</p>
+    <noscript><div class="map-msg">The 3D globe needs JavaScript. <a href="map.html">Open the 2D map</a> or <a href="index.html">browse the diary</a> instead.</div></noscript>
+  </main>
+  <script src="assets/common.js"></script>
+  <script type="module" src="assets/globe.js"></script>
+</body>
+</html>

@@ -34,3 +34,14 @@ Limits worth knowing: positions are the rover's location at the end of the neare
 ## Basemaps and credits
 
 NASA Trek WMTS tiles, free and keyless: Viking MDIM 2.1 colour mosaic and MGS MOLA colour shaded relief (`trek.nasa.gov/tiles/Mars/EQ/...`, equirectangular, native zoom 0 to 7). Attribution is shown on the map. Rover tracks: NASA/JPL-Caltech.
+
+## 3D globe
+
+`globe.html` shows the same photos, traverses and current positions on a spinnable Mars globe (three.js r160, vendored in `assets/vendor/three/`, no CDN and no build step). The map page and the globe page switch to each other from the panel ("2D map" / "3D globe"; the current `#preset` and `?image=` carry over). Deep links: `globe.html#global`, `#jezero`, `#gale`, `#olympus`, `#valles`, and `globe.html?image=<id>`.
+
+- Surface: the Viking MDIM 2.1 colour mosaic (NASA/JPL/USGS, via NASA Trek) baked into equirectangular textures in `assets/globe/` (`mars-color-4096.jpg` desktop, `mars-color-2048.jpg` mobile).
+- Terrain: real MOLA elevation (MGS MOLA DEM 463 m, USGS Astrogeology, public domain) as `mars-height-2048.png` / `mars-height-1024.png`, 8-bit greyscale (0 = -8200 m, 255 = +21300 m). It is applied as a displacement map. Real relief is under 1% of Mars's radius, so it is exaggerated (slider 1x to 20x, default 6x) and the page says so. Pins and drive paths follow the terrain height.
+- Mobile / low power: 2048 colour, 1024 height and a coarser sphere; `?quality=low|high` overrides. Rendering is on demand (idle when nothing moves).
+- Pins are the same located images as the 2D map (one pin per location, count badge). Labels for major features are static data in `assets/globe.js`.
+
+Regenerate the textures with `python3 scripts/build_globe_assets.py` (needs rasterio, pillow, numpy; reads the public USGS COG and NASA Trek tiles with range requests).
