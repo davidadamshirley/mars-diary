@@ -57,6 +57,7 @@
 
   function card(rock) {
     var help = el('p', { class: 'rk-help', 'aria-live': 'polite' });
+    function say(t) { help.textContent = t; help.className = 'rk-help' + (/^(Thanks|“)/.test(t) ? ' ok' : /^(Names are|Too many|Naming is offline|Not accepted|You already|Naming is offline)/.test(t) ? ' err' : ''); }
     var list = el('ol', { class: 'rk-names', 'aria-label': 'Nicknames, most upvoted first' });
     var input = el('input', { type: 'text', id: 'nm-' + rock.id.replace(/[^a-z0-9]/gi, ''), name: 'nickname', minlength: NAME_MIN, maxlength: NAME_MAX, autocomplete: 'off',
       autocapitalize: 'words', spellcheck: 'false', required: true, placeholder: 'e.g. Sir Pebbles' });
@@ -82,32 +83,32 @@
     }
     function upvote(n, btn) {
       if (backed(rock.id, n.key)) return;
-      btn.disabled = true; help.textContent = 'Sending your upvote\u2026';
+      btn.disabled = true; say('Sending your upvote\u2026');
       post({ action: 'upvote', id: rock.id, key: n.key }).then(function (res) {
         if (res.status === 200 && res.body.ok) {
           state.mine[rock.id + '|' + n.key] = 1; saveMine(); upsert(rock.id, res.body.key, res.body.name, res.body.votes);
-          help.textContent = 'Thanks. Your upvote for \u201C' + res.body.name + '\u201D is counted.';
+          say('Thanks. Your upvote for \u201C' + res.body.name + '\u201D is counted.');
         } else {
           if (res.status === 409) { state.mine[rock.id + '|' + n.key] = 1; saveMine(); }
-          help.textContent = failText(res);
+          say(failText(res));
         }
         refreshAll();
-      }).catch(function () { help.textContent = failText({ status: 503 }); btn.disabled = false; });
+      }).catch(function () { say(failText({ status: 503 })); btn.disabled = false; });
     }
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var name = input.value.replace(/\s+/g, ' ').trim(), len = Array.from(name).length;
-      if (len < NAME_MIN || len > NAME_MAX) { help.textContent = 'Names are ' + NAME_MIN + ' to ' + NAME_MAX + ' characters.'; input.focus(); return; }
-      if (backed(rock.id, keyOf(name))) { help.textContent = 'You already backed that name.'; return; }
-      submit.disabled = true; help.textContent = 'Sending\u2026';
+      if (len < NAME_MIN || len > NAME_MAX) { say('Names are ' + NAME_MIN + ' to ' + NAME_MAX + ' characters.'); input.focus(); return; }
+      if (backed(rock.id, keyOf(name))) { say('You already backed that name.'); return; }
+      submit.disabled = true; say('Sending\u2026');
       post({ action: 'suggest', id: rock.id, name: name }).then(function (res) {
         if (res.status === 200 && res.body.ok) {
           state.mine[rock.id + '|' + res.body.key] = 1; saveMine(); upsert(rock.id, res.body.key, res.body.name, res.body.votes);
           input.value = '';
-          help.textContent = res.body.status === 'created' ? '\u201C' + res.body.name + '\u201D is in. Thanks!' : '\u201C' + res.body.name + '\u201D already existed, so your suggestion counted as an upvote.';
-        } else help.textContent = failText(res);
+          say(res.body.status === 'created' ? '\u201C' + res.body.name + '\u201D is in. Thanks!' : '\u201C' + res.body.name + '\u201D already existed, so your suggestion counted as an upvote.');
+        } else say(failText(res));
         submit.disabled = state.writable === false; refreshAll();
-      }).catch(function () { help.textContent = failText({ status: 503 }); submit.disabled = false; });
+      }).catch(function () { say(failText({ status: 503 })); submit.disabled = false; });
     });
 
     var meta = [MD.ROVER_NAMES[rock.rover] || rock.rover, 'Sol ' + rock.sol, MD.formatDate(rock.earth_date), String(rock.camera || '').replace(/_/g, ' ')].filter(Boolean).join(' \u00B7 ');

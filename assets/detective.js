@@ -57,6 +57,7 @@
     var mine = state.mine[it.id];
     var compare = el('div', { class: 'det-compare' });
     var help = el('p', { class: 'det-help', 'aria-live': 'polite' });
+    function say(t) { help.className = 'det-help' + (/^Thanks/.test(t) ? ' ok' : /^(Too many|Voting|Could not|Not accepted)/.test(t) ? ' err' : ''); help.textContent = t; }
     var yes = el('button', { type: 'button', text: 'Interesting', 'aria-pressed': mine === 'interesting' ? 'true' : 'false' });
     var no = el('button', { type: 'button', text: 'Just a rock', 'aria-pressed': mine === 'rock' ? 'true' : 'false' });
     var tagList = el('ul', { class: 'det-tags', 'aria-label': 'What do you see? Optional, up to ' + MAX_TAGS });
@@ -64,25 +65,25 @@
       var b = el('button', { type: 'button', text: t, 'aria-pressed': 'false' });
       b.addEventListener('click', function () {
         var i = picked.indexOf(t);
-        if (i >= 0) picked.splice(i, 1); else if (picked.length < MAX_TAGS) picked.push(t); else { help.textContent = 'Pick up to ' + MAX_TAGS + ' tags.'; return; }
-        b.setAttribute('aria-pressed', picked.indexOf(t) >= 0 ? 'true' : 'false'); help.textContent = '';
+        if (i >= 0) picked.splice(i, 1); else if (picked.length < MAX_TAGS) picked.push(t); else { say('Pick up to ' + MAX_TAGS + ' tags.'); return; }
+        b.setAttribute('aria-pressed', picked.indexOf(t) >= 0 ? 'true' : 'false'); say('');
       });
       tagList.appendChild(el('li', {}, [b]));
       return b;
     });
     function lock() { [yes, no].concat(tagBtns).forEach(function (b) { b.disabled = true; }); }
-    if (mine) { lock(); help.textContent = 'You voted: ' + (mine === 'interesting' ? 'Interesting' : 'Just a rock') + '. One vote per photo in this browser.'; }
+    if (mine) { lock(); say('You voted: ' + (mine === 'interesting' ? 'Interesting' : 'Just a rock') + '. One vote per photo in this browser.'); }
 
     function cast(vote, btn) {
       if (state.mine[it.id]) return;
-      lock(); help.textContent = 'Sending your vote…';
+      lock(); say('Sending your vote…');
       fetch(API + '/api/vote', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ id: it.id, vote: vote, tags: picked }) })
         .then(function (r) { return r.json().then(function (j) { return { status: r.status, body: j }; }); })
         .then(function (res) {
           if (res.status === 200 && res.body.ok) { state.votes[it.id] = res.body.counts; state.backend = true; done(vote, btn, 'Thanks. Your vote is counted.'); }
-          else if (res.status === 429) { unlock(); help.textContent = 'Too many votes from your network just now. Try again in a few minutes.'; }
+          else if (res.status === 429) { unlock(); say('Too many votes from your network just now. Try again in a few minutes.'); }
           else if (res.status >= 500 || res.status === 404) { localOnly(vote, btn); }
-          else { unlock(); help.textContent = 'The vote was not accepted: ' + (res.body && res.body.error || 'unknown error') + '.'; }
+          else { unlock(); say('The vote was not accepted: ' + (res.body && res.body.error || 'unknown error') + '.'); }
         })
         .catch(function () { localOnly(vote, btn); });
     }
@@ -93,7 +94,7 @@
     }
     function done(vote, btn, msg) {
       state.mine[it.id] = vote; saveMine();
-      btn.setAttribute('aria-pressed', 'true'); help.textContent = msg;
+      btn.setAttribute('aria-pressed', 'true'); say(msg);
       crowdBlock(it, compare); renderBoard();
     }
     yes.addEventListener('click', function () { cast('interesting', yes); });

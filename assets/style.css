@@ -326,3 +326,8 @@ input[type="range"] { min-height: var(--tap); }
 .rv-poster-art { width: min(70%, 260px); color: #bbb; }
 .rv-poster p { margin: .5rem 0 1rem; max-width: 28rem; }
 .gated #panel, .gated #overlay, .gated .rv-loading, .gated .rv-tools, .gated .rv-hint { display: none !important; }
+
+/* form feedback: success and error messages (rocks, detective) */
+.rk-help.ok, .det-help.ok { color: var(--ok); }
+.rk-help.err, .det-help.err { color: var(--danger); }
+.det-help { font-size: var(--fs-small); }

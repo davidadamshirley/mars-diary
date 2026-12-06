@@ -85,7 +85,7 @@
 .dy .cal-grid a, .dy .cal-grid .none { display: flex; align-items: center; justify-content: center; min-height: 44px; border-radius: 6px; font-variant-numeric: tabular-nums; text-decoration: none; }
 .dy .cal-grid a.has { border: 1px solid var(--line-strong); background: var(--card); }
 .dy .cal-grid a.has:hover { background: #fff; color: #000; }
-.dy .cal-grid .none { color: #555; }
+.dy .cal-grid .none { color: #8a8a8a; }
 .dy .entries { list-style: none; margin: 0; padding: 0; }
 .dy .entries a { display: grid; gap: .1rem; min-height: 44px; padding: .8rem .2rem; border-bottom: 1px solid var(--line); text-decoration: none; }
 .dy .entries a:hover .h { text-decoration: underline; }
