@@ -4,6 +4,8 @@
 #   scripts/daily_batch.sh prepare   # fetch new NASA metadata, write pending/YYYY-MM-DD.json
 #   ... the Grok Bot routine (created by the owner in Grok Bot) writes results/YYYY-MM-DD.json ...
 #   scripts/daily_batch.sh merge     # validate + merge results, rebuild index, commit, pull --rebase, push
+#   scripts/daily_batch.sh timelapse # optional: build the newest drive sol's timelapse (needs ffmpeg + Pillow), commit, push
+#   TIMELAPSE=1 scripts/daily_batch.sh merge   # merge, then the timelapse step above (off by default; see docs/timelapse.md)
 #
 # After a successful merge+push, redeploy the static site to Vercel project
 # prj_QZQXCebnaxxiA0PcBOmWBSfmikIZ (production). Git auto-deploy is not linked,
@@ -12,12 +14,13 @@
 # tokens. merge_results.py prints this reminder after a successful push.
 #
 # Env: PYTHON (default python3), NO_PUSH=1 (commit locally only), NO_FETCH=1 (prepare: skip NASA fetch),
-#      DATE=YYYY-MM-DD (default: today UTC), MERGE_ALL=1 (merge every results file).
+#      DATE=YYYY-MM-DD (default: today UTC), MERGE_ALL=1 (merge every results file),
+#      TIMELAPSE=1 (merge: also build the timelapse), TIMELAPSE_LOOKBACK=10 (sols to scan for a drive).
 # No API key is used. A lock file stops overlapping runs; output is appended to logs/daily-YYYY-MM-DD.log.
 set -euo pipefail
 
 CMD="${1:-}"
-case "$CMD" in prepare|merge) ;; *) echo "usage: $0 prepare|merge" >&2; exit 2;; esac
+case "$CMD" in prepare|merge|timelapse) ;; *) echo "usage: $0 prepare|merge|timelapse" >&2; exit 2;; esac
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$ROOT"
@@ -27,6 +30,22 @@ LOG="logs/daily-$(date -u +%Y-%m-%d).log"
 exec 9>logs/.daily_batch.lock
 if ! flock -n 9; then echo "another daily_batch is running; exiting" >&2; exit 0; fi
 
+# Build the newest drive sol's timelapse; commit only assets/timelapse + the sitemap, never fail the daily run.
+timelapse_step() {
+  if "$PY" scripts/make_timelapse.py --auto --lookback "${TIMELAPSE_LOOKBACK:-10}"; then
+    "$PY" scripts/build_index.py >/dev/null 2>&1 || true
+    git add assets/timelapse sitemap.xml
+    if ! git diff --cached --quiet -- assets/timelapse; then
+      git commit -q -m "Add timelapse clip(s) $(date -u +%F)" -- assets/timelapse sitemap.xml
+      if [ -z "${NO_PUSH:-}" ]; then git pull --rebase -q && git push -q; echo "Timelapse pushed. Redeploy to Vercel (docs/timelapse.md)."; fi
+    else
+      echo "no new timelapse clip"
+    fi
+  else
+    echo "timelapse step failed (ignored)" >&2
+  fi
+}
+
 {
   echo "=== $(date -u +%FT%TZ) daily_batch $CMD start ==="
   if [ "$CMD" = "prepare" ]; then
@@ -34,11 +53,14 @@ if ! flock -n 9; then echo "another daily_batch is running; exiting" >&2; exit 0
     [ -n "${NO_FETCH:-}" ] && ARGS+=(--no-fetch)
     [ -n "${DATE:-}" ] && ARGS+=(--date "$DATE")
     "$PY" scripts/prepare_batch.py ${ARGS[@]+"${ARGS[@]}"}
+  elif [ "$CMD" = "timelapse" ]; then
+    timelapse_step
   else
     ARGS=()
     if [ -n "${MERGE_ALL:-}" ]; then ARGS+=(--all); elif [ -n "${DATE:-}" ]; then ARGS+=(--date "$DATE"); fi
     [ -n "${NO_PUSH:-}" ] && ARGS+=(--no-push)
     "$PY" scripts/merge_results.py ${ARGS[@]+"${ARGS[@]}"}
+    [ -n "${TIMELAPSE:-}" ] && timelapse_step
   fi
   echo "=== $(date -u +%FT%TZ) daily_batch $CMD done ==="
 } 2>&1 | tee -a "$LOG"

@@ -1,0 +1,26 @@
+/* Timelapse page. Same black theme and type as style.css. */
+.tl-page { padding-top: 7.5rem; }
+.tl-page h1 { font-size: clamp(2rem, 6vw, 3.6rem); letter-spacing: .26em; margin-bottom: 1.6rem; }
+.tl-intro { max-width: 68ch; color: #dcdcdc; margin: 0 0 2rem; }
+.tl-filter { justify-content: flex-start; margin: 0 0 .5rem; }
+.tl-filter button[aria-pressed="true"] { color: #fff; border-bottom-color: #fff; }
+.tl-grid { display: grid; grid-template-columns: 1fr; gap: 3.2rem 4px; padding-top: 1.2rem; }
+@media (min-width: 760px) { .tl-grid { grid-template-columns: repeat(2, 1fr); gap: 3.5rem 4px; } }
+.tl-card { margin: 0; }
+.tl-media { position: relative; display: block; width: 100%; padding: 0; border: 0; background: #0b0b0b; overflow: hidden; cursor: pointer; text-transform: none; letter-spacing: 0; }
+.tl-media:hover { background: #0b0b0b; color: inherit; }
+.tl-media video, .tl-media img { display: block; width: 100%; height: auto; max-height: 70vh; object-fit: contain; background: #0b0b0b; margin: 0 auto; }
+.tl-media video { aspect-ratio: var(--ar, 4 / 3); }
+.tl-play { position: absolute; left: 1rem; bottom: 1rem; width: 2.6rem; height: 2.6rem; border: 1px solid var(--line-strong); border-radius: 50%; background: rgba(0,0,0,.55);
+  display: grid; place-items: center; transition: opacity .25s; pointer-events: none; }
+.tl-play::before { content: ""; border-style: solid; border-width: .45rem 0 .45rem .75rem; border-color: transparent transparent transparent #fff; margin-left: .15rem; }
+.tl-card.playing .tl-play { opacity: 0; }
+.tl-tag { position: absolute; right: .8rem; top: .7rem; font: 400 .6rem var(--body); letter-spacing: .2em; text-transform: uppercase; color: rgba(255,255,255,.85); text-shadow: 0 0 6px #000; pointer-events: none; }
+.tl-card figcaption { padding: 1.1rem .2rem 0; }
+.tl-card h2 { font: 400 clamp(.95rem, 2.6vw, 1.2rem) var(--head); letter-spacing: .24em; text-transform: uppercase; margin: 0 0 .4rem; }
+.tl-card .meta { margin: 0 0 .8rem; }
+.tl-card p.cap { margin: 0 0 1rem; max-width: 62ch; font-size: .95rem; line-height: 1.55; color: #e2e2e2; }
+.tl-links { display: flex; flex-wrap: wrap; gap: .5rem 1.6rem; margin: 0; font: 400 .65rem var(--body); letter-spacing: .2em; text-transform: uppercase; }
+.tl-links a { color: #d8d8d8; text-decoration: none; border-bottom: 1px solid var(--line); padding-bottom: .15rem; }
+.tl-links a:hover { color: #fff; border-bottom-color: #fff; }
+@media (prefers-reduced-motion: reduce) { .tl-media video { scroll-behavior: auto; } }

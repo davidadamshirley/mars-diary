@@ -16,7 +16,8 @@
 - **Filters:** rover, camera, sol range. Per-sol pages list every saved image.
 - **Image pages** with the large image, description, tags, NASA caption, credit line, links to NASA's raw image page and full-resolution file, and an honest provenance label.
 - **Map** (`map.html`): every described photo plotted at the rover's position when it was taken, clustered markers (click for the thumbnail, sol, Grok description and a link to the image page), both rovers' full drive paths and current positions, Jezero / Gale / whole-planet presets, free NASA Trek Mars basemaps. Image pages link to it ("See on map") and show a small locator map. Positions come from NASA/JPL's public rover waypoint feeds (see [docs/map.md](docs/map.md)).
-- **RSS feed** (`feed.xml`), `sitemap.xml`, Open Graph tags, favicon, responsive, keyboard-accessible, dark, cinematic design. Image `alt` text is the description. Images are hot-linked from NASA and **never stored in this repo**.
+- **Timelapse** (`timelapse.html`): short clips built from one rover camera's frames on one sol, in time order. Curiosity clips show its drive (the numbered traverse navigation-camera images it takes while driving); Perseverance's raw feed has no drive frames, so its clips show the frames taken at its stops. Built by `scripts/make_timelapse.py` with ffmpeg from NASA's free raw-image feeds; clip, poster and WebP fallback are each under 5 MB. See [docs/timelapse.md](docs/timelapse.md). Clips are unprocessed NASA/JPL-Caltech raw images.
+- **RSS feed** (`feed.xml`), `sitemap.xml`, Open Graph tags, favicon, responsive, keyboard-accessible, dark, cinematic design. Image `alt` text is the description. Images are hot-linked from NASA and **never stored in this repo**; the only NASA-derived files committed are the small timelapse clips in `assets/timelapse/`.
 
 ## How descriptions are generated (honestly)
 Descriptions are written by **Grok, through the owner's Grok Bot subscription**, in a scheduled Grok Bot routine. There is no paid API, no API key, and nothing runs in GitHub Actions. The routine reads a batch of image URLs prepared by a script, looks at each image, and writes a results file; a second script validates it strictly and merges it. Each description records `provider: "grok-bot"`, `model: "grok (Grok Bot)"` and `generated_at`, and the site labels it **"Described by Grok"**. Descriptions written by hand for the demo are labelled "Sample description written for the demo, not Grok output". Spec, schemas and the exact routine prompt: [docs/grok-bot-routine.md](docs/grok-bot-routine.md).
@@ -49,6 +50,7 @@ python3 scripts/fetch.py                       # new metadata since last run (wr
 python3 scripts/prepare_batch.py               # fetch + write pending/<today>.json (the batch for the Grok Bot routine)
 python3 scripts/merge_results.py --no-push     # validate + merge results/<today>.json, rebuild index, commit locally
 python3 scripts/build_index.py                 # manifest, search shards, map.json, feed.xml, sitemap.xml
+python3 scripts/make_timelapse.py --auto      # optional: timelapse of the newest drive sol (needs ffmpeg + Pillow; see docs/timelapse.md)
 python3 scripts/locate.py                      # refresh NASA rover waypoints, place new images on the map, rebuild map.json
 pytest                                         # tests (needs: pip install -r requirements-dev.txt)
 ```
@@ -62,7 +64,7 @@ scripts/daily_batch.sh prepare   # before the routine: fetch NASA metadata, writ
 scripts/daily_batch.sh merge     # after the routine: validate, merge, rebuild index, commit, git pull --rebase, push; then deploy Vercel project prj_QZQXCebnaxxiA0PcBOmWBSfmikIZ
 NO_PUSH=1 scripts/daily_batch.sh merge   # commit locally only
 ```
-Both take a lock (`logs/.daily_batch.lock`), log to `logs/daily-YYYY-MM-DD.log` (git-ignored) and are idempotent. Env knobs: `PYTHON`, `NO_PUSH`, `NO_FETCH`, `DATE`, `MERGE_ALL`. Defaults (`grokbot.batch_size: 20`, directories) live in [`config.yml`](config.yml).
+Both take a lock (`logs/.daily_batch.lock`), log to `logs/daily-YYYY-MM-DD.log` (git-ignored) and are idempotent. Env knobs: `PYTHON`, `NO_PUSH`, `NO_FETCH`, `DATE`, `MERGE_ALL`, and the optional `TIMELAPSE=1` (after the merge, also build the newest drive sol's timelapse; see [docs/timelapse.md](docs/timelapse.md)). Defaults (`grokbot.batch_size: 20`, directories) live in [`config.yml`](config.yml).
 
 Cron example (routine scheduled around 06:15):
 ```cron
