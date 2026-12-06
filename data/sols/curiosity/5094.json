@@ -1,0 +1,260 @@
+{
+ "earth_date": "2026-12-05",
+ "images": [
+  {
+   "camera": "NAV_RIGHT_B",
+   "caption": "This image was taken by Right Navigation Camera onboard NASA's Mars rover Curiosity on Sol 5094 (2026-12-05 03:02:28 UTC).",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-05T03:02:28.000Z",
+   "description": {
+    "features": [
+     "rocks",
+     "layered rock",
+     "sand",
+     "sky"
+    ],
+    "generated_at": "2026-12-06T05:00:26Z",
+    "label": "Sample description written for the demo \u2014 not Grok output",
+    "model": "n/a (written while viewing the image; not produced by the pipeline)",
+    "provider": "sample",
+    "quality": "ok",
+    "source": "sample",
+    "tags": [
+     "landscape",
+     "ridge",
+     "layered rock",
+     "hills",
+     "sand",
+     "rocks",
+     "sky",
+     "navcam"
+    ],
+    "text": "A wide, grey landscape with a long ridge of pale, layered rock on the left and distant hazy hills at the right. The foreground is rocky and sandy under a pale sky."
+   },
+   "earth_date": "2026-12-05",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/ncam/NRB_849707348EDR_M1270468NCAM00579M_.JPG",
+   "id": "curiosity-5094-NRB_849707348EDR_M1270468NCAM00579M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/ncam/NRB_849707348EDR_M1270468NCAM00579M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/ncam/NRB_849707348EDR_M1270468NCAM00579M_.JPG",
+   "imageid": "NRB_849707348EDR_M1270468NCAM00579M_",
+   "nasa_url": "https://mars.nasa.gov/raw_images/1660551",
+   "rover": "curiosity",
+   "sol": 5094,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/ncam/NRB_849707348EDR_M1270468NCAM00579M_.JPG",
+   "title": "Sol 5094: Right Navigation Camera"
+  },
+  {
+   "camera": "FHAZ_LEFT_B",
+   "caption": "This image was taken by Front Hazard Avoidance Camera (Front Hazcam) onboard NASA's Mars rover Curiosity on Sol 5094 (2026-12-05 08:35:10 UTC).",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-05T08:35:10.000Z",
+   "description": {
+    "features": [
+     "rocks",
+     "layered rock",
+     "sand",
+     "rover hardware",
+     "sky"
+    ],
+    "generated_at": "2026-12-06T05:00:26Z",
+    "label": "Sample description written for the demo \u2014 not Grok output",
+    "model": "n/a (written while viewing the image; not produced by the pipeline)",
+    "provider": "sample",
+    "quality": "ok",
+    "source": "sample",
+    "tags": [
+     "layered rock",
+     "rover arm",
+     "sand ripples",
+     "slabs",
+     "hills",
+     "hazcam",
+     "front"
+    ],
+    "text": "A black-and-white wide-angle view from the front of the rover shows the robotic arm with its tool turret held above the ground. In front are flat, finely layered rock slabs and what appear to be sand ripples, with hills on the horizon."
+   },
+   "earth_date": "2026-12-05",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/fcam/FLB_849727310EDR_F1270468FHAZ00337M_.JPG",
+   "id": "curiosity-5094-FLB_849727310EDR_F1270468FHAZ00337M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/fcam/FLB_849727310EDR_F1270468FHAZ00337M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/fcam/FLB_849727310EDR_F1270468FHAZ00337M_.JPG",
+   "imageid": "FLB_849727310EDR_F1270468FHAZ00337M_",
+   "nasa_url": "https://mars.nasa.gov/raw_images/1660751",
+   "rover": "curiosity",
+   "sol": 5094,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/fcam/FLB_849727310EDR_F1270468FHAZ00337M_.JPG",
+   "title": "Sol 5094: Front Hazard Avoidance Camera (Front Hazcam)"
+  },
+  {
+   "camera": "FHAZ_RIGHT_B",
+   "caption": "This image was taken by Front Hazard Avoidance Camera (Front Hazcam) onboard NASA's Mars rover Curiosity on Sol 5094 (2026-12-05 08:35:10 UTC).",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-05T08:35:10.000Z",
+   "description": {
+    "features": [
+     "rocks",
+     "layered rock",
+     "sand",
+     "rover hardware",
+     "sky"
+    ],
+    "generated_at": "2026-12-06T05:00:26Z",
+    "label": "Sample description written for the demo \u2014 not Grok output",
+    "model": "n/a (written while viewing the image; not produced by the pipeline)",
+    "provider": "sample",
+    "quality": "ok",
+    "source": "sample",
+    "tags": [
+     "layered rock",
+     "rover arm",
+     "sand ripples",
+     "wheel",
+     "hills",
+     "hazcam",
+     "front"
+    ],
+    "text": "The right-hand twin of the neighbouring front-camera picture: the robotic arm and its turret above flat, layered rock slabs and ripples of sand. A wheel is visible on each side and low hills appear in the distance."
+   },
+   "earth_date": "2026-12-05",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/fcam/FRB_849727310EDR_F1270468FHAZ00337M_.JPG",
+   "id": "curiosity-5094-FRB_849727310EDR_F1270468FHAZ00337M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/fcam/FRB_849727310EDR_F1270468FHAZ00337M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/fcam/FRB_849727310EDR_F1270468FHAZ00337M_.JPG",
+   "imageid": "FRB_849727310EDR_F1270468FHAZ00337M_",
+   "nasa_url": "https://mars.nasa.gov/raw_images/1660752",
+   "rover": "curiosity",
+   "sol": 5094,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/fcam/FRB_849727310EDR_F1270468FHAZ00337M_.JPG",
+   "title": "Sol 5094: Front Hazard Avoidance Camera (Front Hazcam)"
+  },
+  {
+   "camera": "RHAZ_LEFT_B",
+   "caption": "This image was taken by Rear Hazard Avoidance Camera (Rear Hazcam) onboard NASA's Mars rover Curiosity on Sol 5094 (2026-12-05 08:35:45 UTC).",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-05T08:35:45.000Z",
+   "description": {
+    "features": [
+     "wheel tracks",
+     "rover hardware",
+     "sky"
+    ],
+    "generated_at": "2026-12-06T05:00:26Z",
+    "label": "Sample description written for the demo \u2014 not Grok output",
+    "model": "n/a (written while viewing the image; not produced by the pipeline)",
+    "provider": "sample",
+    "quality": "dark",
+    "source": "sample",
+    "tags": [
+     "wheel tracks",
+     "rear view",
+     "dark",
+     "wheel",
+     "sun glare",
+     "terrain",
+     "hazcam"
+    ],
+    "text": "A very dark view looking back from the rear of the rover. Wheel tracks run across the ground at the centre, a wheel is visible at the lower left, and the sun appears to glare at the upper left corner."
+   },
+   "earth_date": "2026-12-05",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/rcam/RLB_849727345EDR_F1270468RHAZ00337M_.JPG",
+   "id": "curiosity-5094-RLB_849727345EDR_F1270468RHAZ00337M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/rcam/RLB_849727345EDR_F1270468RHAZ00337M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/rcam/RLB_849727345EDR_F1270468RHAZ00337M_.JPG",
+   "imageid": "RLB_849727345EDR_F1270468RHAZ00337M_",
+   "nasa_url": "https://mars.nasa.gov/raw_images/1660755",
+   "rover": "curiosity",
+   "sol": 5094,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/rcam/RLB_849727345EDR_F1270468RHAZ00337M_.JPG",
+   "title": "Sol 5094: Rear Hazard Avoidance Camera (Rear Hazcam)"
+  },
+  {
+   "camera": "RHAZ_RIGHT_B",
+   "caption": "This image was taken by Rear Hazard Avoidance Camera (Rear Hazcam) onboard NASA's Mars rover Curiosity on Sol 5094 (2026-12-05 08:35:45 UTC).",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-05T08:35:45.000Z",
+   "description": {
+    "features": [
+     "wheel tracks",
+     "rover hardware",
+     "sky"
+    ],
+    "generated_at": "2026-12-06T05:00:26Z",
+    "label": "Sample description written for the demo \u2014 not Grok output",
+    "model": "n/a (written while viewing the image; not produced by the pipeline)",
+    "provider": "sample",
+    "quality": "dark",
+    "source": "sample",
+    "tags": [
+     "wheel tracks",
+     "rear view",
+     "dark",
+     "wheel",
+     "sun glare",
+     "terrain",
+     "hazcam"
+    ],
+    "text": "A very dark rear-camera view in which zigzag wheel tracks cross the ground and a wheel sits at the left. A bright glare, probably from the sun, spills in at the upper left."
+   },
+   "earth_date": "2026-12-05",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/rcam/RRB_849727345EDR_F1270468RHAZ00337M_.JPG",
+   "id": "curiosity-5094-RRB_849727345EDR_F1270468RHAZ00337M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/rcam/RRB_849727345EDR_F1270468RHAZ00337M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/rcam/RRB_849727345EDR_F1270468RHAZ00337M_.JPG",
+   "imageid": "RRB_849727345EDR_F1270468RHAZ00337M_",
+   "nasa_url": "https://mars.nasa.gov/raw_images/1660756",
+   "rover": "curiosity",
+   "sol": 5094,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/rcam/RRB_849727345EDR_F1270468RHAZ00337M_.JPG",
+   "title": "Sol 5094: Rear Hazard Avoidance Camera (Rear Hazcam)"
+  },
+  {
+   "camera": "MAHLI",
+   "caption": "NASA's Mars rover Curiosity acquired this image using its Mars Hand Lens Imager (MAHLI), located on the turret at the end of the rover's robotic arm, on December 5, 2026, Sol 5094 of the Mars Science Laboratory Mission, at 13:20:33 UTC.",
+   "credit": "NASA/JPL-Caltech/MSSS",
+   "date_taken": "2026-12-05T13:20:33.000Z",
+   "description": {
+    "features": [
+     "rover hardware",
+     "close-up"
+    ],
+    "generated_at": "2026-12-06T05:00:26Z",
+    "label": "Sample description written for the demo \u2014 not Grok output",
+    "model": "n/a (written while viewing the image; not produced by the pipeline)",
+    "provider": "sample",
+    "quality": "ok",
+    "source": "sample",
+    "tags": [
+     "sieve",
+     "mesh",
+     "grid",
+     "circular",
+     "hardware",
+     "close-up",
+     "sample",
+     "grains"
+    ],
+    "text": "A colour close-up looking into a circular opening, where a metal grid or mesh of small round holes makes a regular pattern. Warm brownish light shines around the rim, and a few tiny grains sit on the mesh."
+   },
+   "earth_date": "2026-12-05",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/msss/05094/mhli/5094MH0003120001900362C00_DXXX.jpg",
+   "id": "curiosity-5094-5094MH0003120001900362C00_DXXX",
+   "image": "https://mars.nasa.gov/msl-raw-images/msss/05094/mhli/5094MH0003120001900362C00_DXXX.jpg",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05094/mhli/5094MH0003120001900362C00_DXXX.jpg",
+   "imageid": "5094MH0003120001900362C00_DXXX",
+   "nasa_url": "https://mars.nasa.gov/raw_images/1660829",
+   "rover": "curiosity",
+   "sol": 5094,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/msss/05094/mhli/5094MH0003120001900362C00_DXXX.jpg",
+   "title": "Sol 5094: Mars Hand Lens Imager (MAHLI)"
+  }
+ ],
+ "rover": "curiosity",
+ "sol": 5094,
+ "summary": {
+  "generated_at": "2026-12-06T05:00:26Z",
+  "label": "Sample summary written for the demo \u2014 not Grok output",
+  "provider": "sample",
+  "source": "sample",
+  "text": "Curiosity looked ahead and behind. The front cameras show its arm above layered rock slabs and sand ripples, the rear cameras caught dark wheel tracks, the hand-lens camera peered into a mesh sieve, and the navigation camera shows a ridge of layered rock in the distance."
+ }
+}

@@ -1,0 +1,31 @@
+# Manual only. Fetches NASA metadata and rebuilds the index WITHOUT descriptions (those are made on the maintainer's own machine).
+# There is deliberately no cron. Runs only when the repository variable MARS_DIARY_ENABLED is 'true'.
+name: fetch-index
+on:
+  workflow_dispatch:
+    inputs:
+      max_per_rover:
+        description: Max new images per rover for this run
+        default: "40"
+permissions:
+  contents: write
+concurrency:
+  group: fetch-index
+  cancel-in-progress: false
+jobs:
+  fetch-index:
+    if: ${{ vars.MARS_DIARY_ENABLED == 'true' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python3 scripts/fetch.py --max-per-rover "${{ inputs.max_per_rover }}"
+      - run: python3 scripts/build_index.py
+      - name: Commit changes
+        run: |
+          git config user.name "mars-diary-bot"
+          git config user.email "github-actions[bot]"
+          git add data feed.xml sitemap.xml
+          if git diff --cached --quiet; then echo "no changes"; else git commit -m "Fetch metadata (no descriptions)"; git push; fi

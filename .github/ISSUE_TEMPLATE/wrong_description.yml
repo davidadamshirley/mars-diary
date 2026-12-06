@@ -1,0 +1,17 @@
+name: Wrong description
+description: An AI-written description or tag doesn't match the image
+labels: [description]
+body:
+  - type: markdown
+    attributes: {value: "AI descriptions can be wrong. Thank you for helping fix them."}
+  - type: input
+    id: url
+    attributes: {label: Image page URL, placeholder: "https://.../image.html?id=curiosity-5094-..."}
+    validations: {required: true}
+  - type: textarea
+    id: wrong
+    attributes: {label: What is wrong?, description: What does the description say and what does the image actually show?}
+    validations: {required: true}
+  - type: textarea
+    id: better
+    attributes: {label: Suggested wording (optional)}

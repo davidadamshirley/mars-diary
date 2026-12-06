@@ -1,0 +1,324 @@
+{
+ "earth_date": "2026-11-06",
+ "images": [
+  {
+   "camera": "SKYCAM",
+   "caption": "NASA's Mars Perseverance rover acquired this image using the SkyCam, an upward-facing camera located on the top deck of the rover. This image was acquired on Nov. 6, 2026 (Sol 2031) at the local mean solar time of 07:35:25.",
+   "credit": "NASA/JPL-Caltech/CAB",
+   "date_taken": "2026-11-06T08:14:16.343",
+   "description": {
+    "features": [
+     "calibration target",
+     "sky"
+    ],
+    "generated_at": "2026-12-06T05:00:26Z",
+    "label": "Sample description written for the demo \u2014 not Grok output",
+    "model": "n/a (written while viewing the image; not produced by the pipeline)",
+    "provider": "sample",
+    "quality": "partial",
+    "source": "sample",
+    "tags": [
+     "rings",
+     "circles",
+     "calibration",
+     "skycam",
+     "grayscale",
+     "sky camera"
+    ],
+    "text": "A grey image of a bright central disc surrounded by a dark ring and a lighter outer ring, with one or two tiny specks. It looks like a calibration-style view from a sky-pointing camera rather than a landscape."
+   },
+   "earth_date": "2026-11-06",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/meda/WSM_2031_0847223333_000ECM_N0930000MEDA00000_0000LUJ01.png",
+   "id": "perseverance-2031-WSM_2031_0847223333_000ECM_N0930000MEDA00000_0000LUJ",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/meda/WSM_2031_0847223333_000ECM_N0930000MEDA00000_0000LUJ01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/meda/WSM_2031_0847223333_000ECM_N0930000MEDA00000_0000LUJ01_1200.jpg",
+   "imageid": "WSM_2031_0847223333_000ECM_N0930000MEDA00000_0000LUJ",
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/WSM_2031_0847223333_000ECM_N0930000MEDA00000_0000LUJ",
+   "rover": "perseverance",
+   "sol": 2031,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/meda/WSM_2031_0847223333_000ECM_N0930000MEDA00000_0000LUJ01_320.jpg",
+   "title": "Mars Perseverance Sol 2031: SkyCam Camera"
+  },
+  {
+   "camera": "SUPERCAM_RMI",
+   "caption": "NASA's Mars Perseverance rover acquired this image using the SuperCam Remote Micro-Imager, located at the top of the rover's mast. This image was acquired on Nov. 6, 2026 (Sol 2031) at the local mean solar time of 10:56:49.",
+   "credit": "NASA/JPL-Caltech/LANL/CNES/IRAP",
+   "date_taken": "2026-11-06T11:41:23.813",
+   "description": {
+    "features": [
+     "rocks",
+     "close-up"
+    ],
+    "generated_at": "2026-12-06T05:00:26Z",
+    "label": "Sample description written for the demo \u2014 not Grok output",
+    "model": "n/a (written while viewing the image; not produced by the pipeline)",
+    "provider": "sample",
+    "quality": "dark",
+    "source": "sample",
+    "tags": [
+     "rock",
+     "rough rock",
+     "crevices",
+     "dark",
+     "round frame",
+     "telescopic",
+     "grayscale"
+    ],
+    "text": "A dim, round view of a rough, grey rock surface with some dark shadowy gaps and crevices. The edges of the circle fade to black and the picture is low in contrast."
+   },
+   "earth_date": "2026-11-06",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/scam/LRE_2031_0847235763_228ECM_N0930000SCAM01031_0010I4J01.png",
+   "id": "perseverance-2031-LRE_2031_0847235763_228ECM_N0930000SCAM01031_0010I4J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/scam/LRE_2031_0847235763_228ECM_N0930000SCAM01031_0010I4J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/scam/LRE_2031_0847235763_228ECM_N0930000SCAM01031_0010I4J01_1200.jpg",
+   "imageid": "LRE_2031_0847235763_228ECM_N0930000SCAM01031_0010I4J",
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/LRE_2031_0847235763_228ECM_N0930000SCAM01031_0010I4J",
+   "rover": "perseverance",
+   "sol": 2031,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/scam/LRE_2031_0847235763_228ECM_N0930000SCAM01031_0010I4J01_320.jpg",
+   "title": "Mars Perseverance Sol 2031: SuperCam Camera"
+  },
+  {
+   "camera": "SUPERCAM_RMI",
+   "caption": "NASA's Mars Perseverance rover acquired this image using the SuperCam Remote Micro-Imager, located at the top of the rover's mast. This image was acquired on Nov. 6, 2026 (Sol 2031) at the local mean solar time of 11:10:20.",
+   "credit": "NASA/JPL-Caltech/LANL/CNES/IRAP",
+   "date_taken": "2026-11-06T11:55:16.868",
+   "description": {
+    "features": [
+     "rocks",
+     "close-up"
+    ],
+    "generated_at": "2026-12-06T05:00:26Z",
+    "label": "Sample description written for the demo \u2014 not Grok output",
+    "model": "n/a (written while viewing the image; not produced by the pipeline)",
+    "provider": "sample",
+    "quality": "ok",
+    "source": "sample",
+    "tags": [
+     "rock",
+     "close-up",
+     "colour",
+     "round frame",
+     "grey-blue",
+     "brown",
+     "telescopic"
+    ],
+    "text": "A round, muted-colour close-up of a rock surface, with grey-blue patches at the bottom and brownish tones above. Several small dark ridges and shadows break up the surface, and the corners of the circle are dark."
+   },
+   "earth_date": "2026-11-06",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/scam/LRF_2031_0847236596_261EBY_N0930000SCAM01031_0050I4J01.png",
+   "id": "perseverance-2031-LRF_2031_0847236596_261EBY_N0930000SCAM01031_0050I4J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/scam/LRF_2031_0847236596_261EBY_N0930000SCAM01031_0050I4J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/scam/LRF_2031_0847236596_261EBY_N0930000SCAM01031_0050I4J01_1200.jpg",
+   "imageid": "LRF_2031_0847236596_261EBY_N0930000SCAM01031_0050I4J",
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/LRF_2031_0847236596_261EBY_N0930000SCAM01031_0050I4J",
+   "rover": "perseverance",
+   "sol": 2031,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/scam/LRF_2031_0847236596_261EBY_N0930000SCAM01031_0050I4J01_320.jpg",
+   "title": "Mars Perseverance Sol 2031: SuperCam Camera"
+  },
+  {
+   "camera": "MCZ_LEFT",
+   "caption": "NASA's Mars Perseverance rover acquired this image using its Left Mastcam-Z camera. Mastcam-Z is a pair of cameras located high on the rover's mast. This image was acquired on Nov. 6, 2026 (Sol 2031) at the local mean solar time of 11:35:45.",
+   "credit": "NASA/JPL-Caltech/ASU",
+   "date_taken": "2026-11-06T12:21:09.475",
+   "description": {
+    "features": [
+     "rocks",
+     "layered rock",
+     "sand"
+    ],
+    "generated_at": "2026-12-06T05:00:26Z",
+    "label": "Sample description written for the demo \u2014 not Grok output",
+    "model": "n/a (written while viewing the image; not produced by the pipeline)",
+    "provider": "sample",
+    "quality": "ok",
+    "source": "sample",
+    "tags": [
+     "rock outcrop",
+     "angular rock",
+     "ridges",
+     "boulders",
+     "grayscale",
+     "mastcam",
+     "soil"
+    ],
+    "text": "A close-up grayscale view of a rugged outcrop of angular, jagged rock with bright, shiny faces and ridges. Small dark boulders and a fine, flat soil lie at the top of the frame."
+   },
+   "earth_date": "2026-11-06",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/zcam/ZL6_2031_0847238145_973EBY_N0930000ZCAM04502_1100LMJ01.png",
+   "id": "perseverance-2031-ZL6_2031_0847238145_973EBY_N0930000ZCAM04502_1100LMJ",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/zcam/ZL6_2031_0847238145_973EBY_N0930000ZCAM04502_1100LMJ01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/zcam/ZL6_2031_0847238145_973EBY_N0930000ZCAM04502_1100LMJ01_1200.jpg",
+   "imageid": "ZL6_2031_0847238145_973EBY_N0930000ZCAM04502_1100LMJ",
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/ZL6_2031_0847238145_973EBY_N0930000ZCAM04502_1100LMJ",
+   "rover": "perseverance",
+   "sol": 2031,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/zcam/ZL6_2031_0847238145_973EBY_N0930000ZCAM04502_1100LMJ01_320.jpg",
+   "title": "Mars Perseverance Sol 2031: Left Mastcam-Z Camera"
+  },
+  {
+   "camera": "MCZ_LEFT",
+   "caption": "NASA's Mars Perseverance rover acquired this image using its Left Mastcam-Z camera. Mastcam-Z is a pair of cameras located high on the rover's mast. This image was acquired on Nov. 6, 2026 (Sol 2031) at the local mean solar time of 11:36:04.",
+   "credit": "NASA/JPL-Caltech/ASU",
+   "date_taken": "2026-11-06T12:21:29.477",
+   "description": {
+    "features": [
+     "rocks",
+     "sand"
+    ],
+    "generated_at": "2026-12-06T05:00:26Z",
+    "label": "Sample description written for the demo \u2014 not Grok output",
+    "model": "n/a (written while viewing the image; not produced by the pipeline)",
+    "provider": "sample",
+    "quality": "dark",
+    "source": "sample",
+    "tags": [
+     "rock outcrop",
+     "angular rock",
+     "dark",
+     "underexposed",
+     "grayscale",
+     "mastcam"
+    ],
+    "text": "The same outcrop of jagged, angular rock is shown very dark and underexposed, so the shapes are only faintly visible. Small boulders and soil can be made out at the top."
+   },
+   "earth_date": "2026-11-06",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/zcam/ZL3_2031_0847238163_973ECM_N0930000ZCAM04502_1100LMJ01.png",
+   "id": "perseverance-2031-ZL3_2031_0847238163_973ECM_N0930000ZCAM04502_1100LMJ",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/zcam/ZL3_2031_0847238163_973ECM_N0930000ZCAM04502_1100LMJ01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/zcam/ZL3_2031_0847238163_973ECM_N0930000ZCAM04502_1100LMJ01_1200.jpg",
+   "imageid": "ZL3_2031_0847238163_973ECM_N0930000ZCAM04502_1100LMJ",
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/ZL3_2031_0847238163_973ECM_N0930000ZCAM04502_1100LMJ",
+   "rover": "perseverance",
+   "sol": 2031,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/zcam/ZL3_2031_0847238163_973ECM_N0930000ZCAM04502_1100LMJ01_320.jpg",
+   "title": "Mars Perseverance Sol 2031: Left Mastcam-Z Camera"
+  },
+  {
+   "camera": "MCZ_RIGHT",
+   "caption": "NASA's Mars Perseverance rover acquired this image using its Right Mastcam-Z camera. Mastcam-Z is a pair of cameras located high on the rover's mast. This image was acquired on Nov. 6, 2026 (Sol 2031) at the local mean solar time of 11:36:43.",
+   "credit": "NASA/JPL-Caltech/ASU",
+   "date_taken": "2026-11-06T12:22:10.473",
+   "description": {
+    "features": [
+     "rocks",
+     "sand"
+    ],
+    "generated_at": "2026-12-06T05:00:26Z",
+    "label": "Sample description written for the demo \u2014 not Grok output",
+    "model": "n/a (written while viewing the image; not produced by the pipeline)",
+    "provider": "sample",
+    "quality": "ok",
+    "source": "sample",
+    "tags": [
+     "rock outcrop",
+     "angular rock",
+     "overexposed",
+     "bright",
+     "grayscale",
+     "boulders",
+     "mastcam"
+    ],
+    "text": "The same craggy outcrop as in a neighbouring image, but this frame is much brighter and washed out, so many of the details on the rock faces look pale. Small dark boulders are visible at the top."
+   },
+   "earth_date": "2026-11-06",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/zcam/ZR6_2031_0847238191_957EBY_N0930000ZCAM04502_1100LMJ01.png",
+   "id": "perseverance-2031-ZR6_2031_0847238191_957EBY_N0930000ZCAM04502_1100LMJ",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/zcam/ZR6_2031_0847238191_957EBY_N0930000ZCAM04502_1100LMJ01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/zcam/ZR6_2031_0847238191_957EBY_N0930000ZCAM04502_1100LMJ01_1200.jpg",
+   "imageid": "ZR6_2031_0847238191_957EBY_N0930000ZCAM04502_1100LMJ",
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/ZR6_2031_0847238191_957EBY_N0930000ZCAM04502_1100LMJ",
+   "rover": "perseverance",
+   "sol": 2031,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/zcam/ZR6_2031_0847238191_957EBY_N0930000ZCAM04502_1100LMJ01_320.jpg",
+   "title": "Mars Perseverance Sol 2031: Right Mastcam-Z Camera"
+  },
+  {
+   "camera": "MCZ_RIGHT",
+   "caption": "NASA's Mars Perseverance rover acquired this image using its Right Mastcam-Z camera. Mastcam-Z is a pair of cameras located high on the rover's mast. This image was acquired on Nov. 6, 2026 (Sol 2031) at the local mean solar time of 11:37:05.",
+   "credit": "NASA/JPL-Caltech/ASU",
+   "date_taken": "2026-11-06T12:22:31.477",
+   "description": {
+    "features": [
+     "rocks",
+     "sand"
+    ],
+    "generated_at": "2026-12-06T05:00:26Z",
+    "label": "Sample description written for the demo \u2014 not Grok output",
+    "model": "n/a (written while viewing the image; not produced by the pipeline)",
+    "provider": "sample",
+    "quality": "ok",
+    "source": "sample",
+    "tags": [
+     "rock outcrop",
+     "angular rock",
+     "bright",
+     "overexposed",
+     "grayscale",
+     "boulders",
+     "mastcam"
+    ],
+    "text": "A bright, washed-out view of an outcrop of jagged rock with fractured ridges, with small dark boulders on fine soil at the top. The brightness hides some of the detail."
+   },
+   "earth_date": "2026-11-06",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/zcam/ZR3_2031_0847238225_014EBY_N0930000ZCAM04502_1100LMJ01.png",
+   "id": "perseverance-2031-ZR3_2031_0847238225_014EBY_N0930000ZCAM04502_1100LMJ",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/zcam/ZR3_2031_0847238225_014EBY_N0930000ZCAM04502_1100LMJ01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/zcam/ZR3_2031_0847238225_014EBY_N0930000ZCAM04502_1100LMJ01_1200.jpg",
+   "imageid": "ZR3_2031_0847238225_014EBY_N0930000ZCAM04502_1100LMJ",
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/ZR3_2031_0847238225_014EBY_N0930000ZCAM04502_1100LMJ",
+   "rover": "perseverance",
+   "sol": 2031,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/zcam/ZR3_2031_0847238225_014EBY_N0930000ZCAM04502_1100LMJ01_320.jpg",
+   "title": "Mars Perseverance Sol 2031: Right Mastcam-Z Camera"
+  },
+  {
+   "camera": "SKYCAM",
+   "caption": "NASA's Mars Perseverance rover acquired this image using the SkyCam, an upward-facing camera located on the top deck of the rover. This image was acquired on Nov. 6, 2026 (Sol 2031) at the local mean solar time of 17:33:49.",
+   "credit": "NASA/JPL-Caltech/CAB",
+   "date_taken": "2026-11-06T18:29:07.636",
+   "description": {
+    "features": [
+     "calibration target",
+     "sky"
+    ],
+    "generated_at": "2026-12-06T05:00:26Z",
+    "label": "Sample description written for the demo \u2014 not Grok output",
+    "model": "n/a (written while viewing the image; not produced by the pipeline)",
+    "provider": "sample",
+    "quality": "partial",
+    "source": "sample",
+    "tags": [
+     "rings",
+     "circles",
+     "calibration",
+     "skycam",
+     "grayscale",
+     "sky camera"
+    ],
+    "text": "A grey picture of concentric rings: a light outer ring, a dark band and a bright inner disc, with a small bright patch near the top edge. It looks like a calibration frame from a sky-facing camera and shows no terrain."
+   },
+   "earth_date": "2026-11-06",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/meda/WSM_2031_0847260224_000ECM_N0930000MEDA00000_0000LUJ01.png",
+   "id": "perseverance-2031-WSM_2031_0847260224_000ECM_N0930000MEDA00000_0000LUJ",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/meda/WSM_2031_0847260224_000ECM_N0930000MEDA00000_0000LUJ01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/meda/WSM_2031_0847260224_000ECM_N0930000MEDA00000_0000LUJ01_1200.jpg",
+   "imageid": "WSM_2031_0847260224_000ECM_N0930000MEDA00000_0000LUJ",
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/WSM_2031_0847260224_000ECM_N0930000MEDA00000_0000LUJ",
+   "rover": "perseverance",
+   "sol": 2031,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02031/ids/edr/browse/meda/WSM_2031_0847260224_000ECM_N0930000MEDA00000_0000LUJ01_320.jpg",
+   "title": "Mars Perseverance Sol 2031: SkyCam Camera"
+  }
+ ],
+ "rover": "perseverance",
+ "sol": 2031,
+ "summary": {
+  "generated_at": "2026-12-06T05:00:26Z",
+  "label": "Sample summary written for the demo \u2014 not Grok output",
+  "provider": "sample",
+  "source": "sample",
+  "text": "A sol of close attention to one rocky outcrop. The Mastcam-Z pictures show angular, bright-faced rock at several exposures, from very dark to washed out, and the telescopic camera looks at the rock in even more detail. A couple of sky-camera calibration frames are mixed in."
+ }
+}

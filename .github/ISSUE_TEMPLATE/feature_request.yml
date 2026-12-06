@@ -1,0 +1,17 @@
+name: Feature request
+description: Suggest an improvement
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes: {label: What would you like?}
+    validations: {required: true}
+  - type: textarea
+    id: why
+    attributes: {label: Why would it help?}
+  - type: checkboxes
+    id: constraints
+    attributes:
+      label: Fits the project's rules
+      options:
+        - label: It does not require a paid API or a build step to view the site

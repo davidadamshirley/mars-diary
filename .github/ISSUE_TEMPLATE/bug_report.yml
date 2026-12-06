@@ -1,0 +1,17 @@
+name: Bug report
+description: Something on the site or in the pipeline doesn't work
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes: {label: What happened?, description: What did you expect instead?}
+    validations: {required: true}
+  - type: textarea
+    id: steps
+    attributes: {label: Steps to reproduce, description: "URL, search text, filters, or the command you ran"}
+  - type: input
+    id: env
+    attributes: {label: Browser / OS / Python version}
+  - type: textarea
+    id: logs
+    attributes: {label: Logs or console errors, render: shell}

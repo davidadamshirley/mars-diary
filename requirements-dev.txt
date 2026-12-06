@@ -1,0 +1,2 @@
+pytest>=8
+PyYAML>=6   # optional at runtime: config.yml falls back to a tiny built-in parser without it

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About Mars Diary</title>
+  <meta name="description" content="How Mars Diary works: raw NASA rover images, plain-English descriptions written by Grok, and honest limits.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <!--seo:start-->
+  <link rel="canonical" href="https://marsdiary.app/about.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mars Diary">
+  <meta property="og:title" content="About Mars Diary">
+  <meta property="og:description" content="An open, searchable, plain-English archive of NASA Perseverance and Curiosity raw rover images.">
+  <meta property="og:url" content="https://marsdiary.app/about.html">
+  <meta property="og:image" content="https://marsdiary.app/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" type="application/rss+xml" title="Mars Diary" href="feed.xml">
+  <!--seo:end-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500&family=Barlow+Condensed:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>document.documentElement.className="js"</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Mars Diary home">
+      <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#fff" stroke-width="1.2"/><path d="M5 20c6-3 10 2 22-3" fill="none" stroke="#fff" stroke-width="1.2"/></svg>
+      <span>Mars Diary</span>
+    </a>
+    <nav aria-label="Main"><a href="index.html">Diary</a><a href="about.html" aria-current="page">About</a><a href="feed.xml">RSS</a></nav>
+  </header>
+  <div id="sample-banner" class="banner" role="note" hidden></div>
+  <main id="main" class="prose" tabindex="-1">
+    <h1>About Mars Diary</h1>
+    <p>Mars Diary is an open, searchable, plain-English archive of the raw images NASA&rsquo;s <strong>Perseverance</strong> and <strong>Curiosity</strong> rovers send home. NASA publishes hundreds of thousands of raw frames, but they are listed by camera and file name. Here each image also gets a short plain-language description and tags, so you can search for &ldquo;layered rocks&rdquo;, &ldquo;wheel tracks&rdquo; or &ldquo;the helicopter&rdquo; instead of a camera code.</p>
+
+    <h2>How it works</h2>
+    <ol class="pipeline">
+      <li><strong>Fetch.</strong> A script reads NASA&rsquo;s public raw-image feeds for both rovers, skips thumbnails, removes duplicates and keeps a configurable sample per camera per sol (so the archive grows at a manageable pace).</li>
+      <li><strong>Prepare.</strong> Once a day, on the maintainer&rsquo;s own Linux machine, a script picks up to 20 images that have no description yet, spread across rovers and cameras, newest first, and writes them to a batch file.</li>
+      <li><strong>Describe.</strong> A scheduled routine in the maintainer&rsquo;s <strong>Grok Bot</strong> subscription has Grok look at each image and write a 2&ndash;3 sentence description, tags and a quality note. No paid API is used and nothing runs in GitHub Actions.</li>
+      <li><strong>Merge.</strong> A second script validates Grok&rsquo;s results strictly (anything malformed is rejected), merges them, rebuilds the static search index, RSS feed and sitemap, and publishes.</li>
+      <li><strong>Publish.</strong> The site is plain HTML, CSS and JavaScript on GitHub Pages. Search runs entirely in your browser. Images are loaded directly from NASA; none are stored in this repository.</li>
+    </ol>
+
+    <h2>How descriptions are generated &mdash; and their limits</h2>
+    <p>Every description shows an honest provenance label. &ldquo;Described by Grok&rdquo; means Grok wrote it in the Grok Bot routine described above, and the model and timestamp are recorded. &ldquo;Sample description written for the demo &mdash; not Grok output&rdquo; means it was written by hand as a launch placeholder; those are replaced as real batches run. (Anyone running their own copy can optionally use the xAI API instead; those are labelled &ldquo;Described by Grok (xAI API)&rdquo;.)</p>
+    <p><strong>Grok&rsquo;s descriptions can be wrong.</strong> They are told to describe only what is visible and to say &ldquo;appears to&rdquo; when unsure, but they may misjudge scale, colour, or what an object is. Raw images are unprocessed: they can be dark, blurry, cropped or show calibration targets. Descriptions are not scientific interpretation. If you spot a mistake, please <a href="https://github.com/davidadamshirley/mars-diary/issues/new?template=wrong_description.yml">report a wrong description</a>.</p>
+    <p>Search uses simple stemming (so &ldquo;layered&rdquo; matches &ldquo;layers&rdquo;) and a small synonym list (&ldquo;helicopter&rdquo; finds &ldquo;Ingenuity&rdquo;, &ldquo;dust devil&rdquo; finds &ldquo;whirlwind&rdquo;). It is not a semantic AI search, so unusual wording can miss. Only images with a description are searchable, and only a sample of each sol&rsquo;s images is archived.</p>
+
+    <h2>NASA credit and policy</h2>
+    <p>All images are from NASA/JPL-Caltech missions, shown with their credit lines (for example NASA/JPL-Caltech/MSSS for Curiosity Mastcam, MAHLI and MARDI; NASA/JPL-Caltech/ASU for Perseverance Mastcam-Z). Raw images are unprocessed. This site is <strong>not affiliated with or endorsed by NASA</strong>. See the <a href="https://www.jpl.nasa.gov/jpl-image-use-policy" rel="noopener">NASA/JPL image use policy</a>. Image data comes from NASA&rsquo;s public raw-image feeds at mars.nasa.gov.</p>
+
+    <h2>Privacy</h2>
+    <p>Mars Diary has no accounts, no cookies, no analytics and no tracking scripts. Your searches never leave your browser. Your browser does load images directly from NASA&rsquo;s servers, and the page is hosted on GitHub Pages, which has its own logs and privacy policy.</p>
+
+    <h2>Open source</h2>
+    <p>Code is MIT licensed: <a href="https://github.com/davidadamshirley/mars-diary" rel="noopener">github.com/davidadamshirley/mars-diary</a>. Built by David Adam Shirley (<a href="https://x.com/xdas83" rel="noopener">@xdas83</a>); each description records how it was written. Subscribe with the <a href="feed.xml">RSS feed</a>.</p>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <script src="assets/common.js"></script>
+  <script>fetch('data/index/manifest.json').then(function (r) { return r.json(); }).then(MD.sampleBanner).catch(function () {});</script>
+</body>
+</html>

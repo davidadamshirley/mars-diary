@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mars Diary: plain-English search of Mars rover images</title>
+  <meta name="description" content="An open, searchable, plain-English archive of NASA Perseverance and Curiosity raw rover images.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <!--seo:start-->
+  <link rel="canonical" href="https://marsdiary.app/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mars Diary">
+  <meta property="og:title" content="Mars Diary: plain-English search of Mars rover images">
+  <meta property="og:description" content="An open, searchable, plain-English archive of NASA Perseverance and Curiosity raw rover images.">
+  <meta property="og:url" content="https://marsdiary.app/">
+  <meta property="og:image" content="https://marsdiary.app/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" type="application/rss+xml" title="Mars Diary" href="feed.xml">
+  <!--seo:end-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500&family=Barlow+Condensed:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+  <script>document.documentElement.className="js"</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Mars Diary home">
+      <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#fff" stroke-width="1.2"/><path d="M5 20c6-3 10 2 22-3" fill="none" stroke="#fff" stroke-width="1.2"/></svg>
+      <span>Mars Diary</span>
+    </a>
+    <nav aria-label="Main"><a href="index.html" aria-current="page">Diary</a><a href="about.html">About</a><a href="feed.xml">RSS</a></nav>
+  </header>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <img class="hero-img" src="https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/ncam/NLF_2057_0849550833_800ECM_N0930000NCAM00347_01_195J01_1200.jpg" alt="" fetchpriority="high" decoding="async" referrerpolicy="no-referrer">
+    <div class="hero-shade"></div>
+    <div class="hero-inner">
+      <p class="eyebrow">Perseverance &middot; Curiosity</p>
+      <h1 id="hero-title">Mars Diary</h1>
+      <p class="subline">What the rovers saw today</p>
+      <form id="search-form" role="search" class="search" autocomplete="off">
+        <label for="q" class="sr-only">Search Mars images in plain English</label>
+        <input id="q" name="q" type="search" placeholder="Search layered rocks&hellip;" enterkeyhint="search">
+        <button type="submit" class="btn">Search</button>
+      </form>
+      <div class="suggest" aria-label="Example searches">
+        <button type="button" data-q="layered rocks">layered rocks</button>
+        <button type="button" data-q="dust devils">dust devils</button>
+        <button type="button" data-q="the helicopter">the helicopter</button>
+        <button type="button" data-q="wheel tracks">wheel tracks</button>
+        <button type="button" data-q="sand ripples">sand ripples</button>
+      </div>
+    </div>
+    <p class="hero-credit">Image: NASA/JPL-Caltech</p>
+    <div id="sample-banner" class="banner" role="note" hidden></div>
+  </section>
+
+  <form id="filters" class="filters" aria-label="Filters">
+    <label>Rover
+      <select id="f-rover"><option value="">Both rovers</option><option value="perseverance">Perseverance</option><option value="curiosity">Curiosity</option></select>
+    </label>
+    <label>Camera
+      <select id="f-camera"><option value="">All cameras</option></select>
+    </label>
+    <label>Sol from <input id="f-min" type="number" min="0" inputmode="numeric" placeholder="any"></label>
+    <label>to <input id="f-max" type="number" min="0" inputmode="numeric" placeholder="any"></label>
+    <button type="button" id="f-clear" class="btn ghost">Clear</button>
+  </form>
+
+  <main id="main" tabindex="-1">
+    <div id="status" class="status" role="status" aria-live="polite"></div>
+    <div id="content"><p class="loading">Loading the diary&hellip;</p></div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+  <noscript><p class="banner" style="position:static">Mars Diary needs JavaScript to search and browse. The <a href="feed.xml">RSS feed</a> works without it.</p></noscript>
+  <script src="assets/search.js"></script>
+  <script src="assets/common.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

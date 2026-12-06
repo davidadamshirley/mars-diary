@@ -1,0 +1,339 @@
+{
+ "earth_date": "2026-12-04",
+ "images": [
+  {
+   "camera": "CHEMCAM_RMI",
+   "caption": "This image was taken by Chemistry & Camera (ChemCam) onboard NASA's Mars rover Curiosity on Sol 5093 (2026-12-04 01:27:20 UTC).",
+   "credit": "NASA/JPL-Caltech/LANL/CNES/CNRS/IRAP/IAS/LPG",
+   "date_taken": "2026-12-04T01:27:20.000Z",
+   "description": {
+    "features": [
+     "rocks",
+     "close-up"
+    ],
+    "generated_at": "2026-12-06T05:00:26Z",
+    "label": "Sample description written for the demo \u2014 not Grok output",
+    "model": "n/a (written while viewing the image; not produced by the pipeline)",
+    "provider": "sample",
+    "quality": "ok",
+    "source": "sample",
+    "tags": [
+     "rock",
+     "close-up",
+     "round frame",
+     "bright",
+     "fragments",
+     "soil",
+     "telescopic"
+    ],
+    "text": "A round, bright, washed-out close-up of rock fragments and fine soil, with pale rocky patches and some darker areas. The very bright centre hides some detail."
+   },
+   "earth_date": "2026-12-04",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/ccam/CR0_849615241EDR_F1270246CCAM03092M_.JPG",
+   "id": "curiosity-5093-CR0_849615241EDR_F1270246CCAM03092M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/ccam/CR0_849615241EDR_F1270246CCAM03092M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/ccam/CR0_849615241EDR_F1270246CCAM03092M_.JPG",
+   "imageid": "CR0_849615241EDR_F1270246CCAM03092M_",
+   "nasa_url": "https://mars.nasa.gov/raw_images/1659934",
+   "rover": "curiosity",
+   "sol": 5093,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/ccam/CR0_849615241EDR_F1270246CCAM03092M_.JPG",
+   "title": "Sol 5093: Chemistry & Camera (ChemCam)"
+  },
+  {
+   "camera": "MAST_RIGHT",
+   "caption": "This image was taken by Mast Camera (Mastcam) onboard NASA's Mars rover Curiosity on Sol 5093 (2026-12-04 01:47:13 UTC).",
+   "credit": "NASA/JPL-Caltech/MSSS",
+   "date_taken": "2026-12-04T01:47:13.000Z",
+   "description": {
+    "features": [
+     "rocks",
+     "sand"
+    ],
+    "generated_at": "2026-12-06T05:00:26Z",
+    "label": "Sample description written for the demo \u2014 not Grok output",
+    "model": "n/a (written while viewing the image; not produced by the pipeline)",
+    "provider": "sample",
+    "quality": "ok",
+    "source": "sample",
+    "tags": [
+     "rock fragments",
+     "broken rock",
+     "angular",
+     "sand",
+     "grayscale",
+     "ground",
+     "mastcam"
+    ],
+    "text": "A grey close-range view of a ground surface covered in many angular pale rock fragments, with smoother darker sand in between. It looks like a closer look at broken, cracked bedrock."
+   },
+   "earth_date": "2026-12-04",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/msss/05093/mcam/5093MR1103540002602822C00_DXXX.jpg",
+   "id": "curiosity-5093-5093MR1103540002602822C00_DXXX",
+   "image": "https://mars.nasa.gov/msl-raw-images/msss/05093/mcam/5093MR1103540002602822C00_DXXX.jpg",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05093/mcam/5093MR1103540002602822C00_DXXX.jpg",
+   "imageid": "5093MR1103540002602822C00_DXXX",
+   "nasa_url": "https://mars.nasa.gov/raw_images/1660608",
+   "rover": "curiosity",
+   "sol": 5093,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/msss/05093/mcam/5093MR1103540002602822C00_DXXX.jpg",
+   "title": "Sol 5093: Mast Camera (Mastcam)"
+  },
+  {
+   "camera": "NAV_LEFT_B",
+   "caption": "This image was taken by Left Navigation Camera onboard NASA's Mars rover Curiosity on Sol 5093 (2026-12-04 03:12:38 UTC).",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-04T03:12:38.000Z",
+   "description": {
+    "features": [
+     "rocks"
+    ],
+    "generated_at": "2026-12-06T05:00:26Z",
+    "label": "Sample description written for the demo \u2014 not Grok output",
+    "model": "n/a (written while viewing the image; not produced by the pipeline)",
+    "provider": "sample",
+    "quality": "partial",
+    "source": "sample",
+    "tags": [
+     "rock",
+     "cracks",
+     "speckled",
+     "grayscale",
+     "ground",
+     "texture",
+     "navcam",
+     "cropped"
+    ],
+    "text": "A small black-and-white picture of bright, speckled rock with fine dark cracks at the top and a dark crack along the left side. The image looks like a cropped section of flat, finely textured ground."
+   },
+   "earth_date": "2026-12-04",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/ncam/NLB_849621559EDR_D1270246TRAV01536M_.JPG",
+   "id": "curiosity-5093-NLB_849621559EDR_D1270246TRAV01536M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/ncam/NLB_849621559EDR_D1270246TRAV01536M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/ncam/NLB_849621559EDR_D1270246TRAV01536M_.JPG",
+   "imageid": "NLB_849621559EDR_D1270246TRAV01536M_",
+   "nasa_url": "https://mars.nasa.gov/raw_images/1660387",
+   "rover": "curiosity",
+   "sol": 5093,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/ncam/NLB_849621559EDR_D1270246TRAV01536M_.JPG",
+   "title": "Sol 5093: Left Navigation Camera"
+  },
+  {
+   "camera": "MAHLI",
+   "caption": "Using an onboard focusing process, the Mars Hand Lens Imager (MAHLI) aboard NASA's Mars rover Curiosity created this product by merging two to eight images previously taken by the MAHLI, located on the turret at the end of the rover's robotic arm.",
+   "credit": "NASA/JPL-Caltech/MSSS",
+   "date_taken": "2026-12-04T03:14:44.000Z",
+   "description": {
+    "features": [
+     "sand",
+     "rocks",
+     "close-up"
+    ],
+    "generated_at": "2026-12-06T05:00:26Z",
+    "label": "Sample description written for the demo \u2014 not Grok output",
+    "model": "n/a (written while viewing the image; not produced by the pipeline)",
+    "provider": "sample",
+    "quality": "ok",
+    "source": "sample",
+    "tags": [
+     "sand",
+     "dust",
+     "pebbles",
+     "close-up",
+     "orange",
+     "rock",
+     "soil",
+     "mahli"
+    ],
+    "text": "A colour close-up of fine orange-tan sand and dust with a few small rocks. In the middle is a small crusty patch, and a pale pebble lies near the bottom left, with a shadow at the left edge."
+   },
+   "earth_date": "2026-12-04",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/msss/05093/mhli/5093MH0001530001900282R00_DXXX.jpg",
+   "id": "curiosity-5093-5093MH0001530001900282R00_DXXX",
+   "image": "https://mars.nasa.gov/msl-raw-images/msss/05093/mhli/5093MH0001530001900282R00_DXXX.jpg",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05093/mhli/5093MH0001530001900282R00_DXXX.jpg",
+   "imageid": "5093MH0001530001900282R00_DXXX",
+   "nasa_url": "https://mars.nasa.gov/raw_images/1660526",
+   "rover": "curiosity",
+   "sol": 5093,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/msss/05093/mhli/5093MH0001530001900282R00_DXXX.jpg",
+   "title": "Sol 5093: Mars Hand Lens Imager (MAHLI)"
+  },
+  {
+   "camera": "FHAZ_LEFT_B",
+   "caption": "This image was taken by Front Hazard Avoidance Camera (Front Hazcam) onboard NASA's Mars rover Curiosity on Sol 5093 (2026-12-04 03:55:59 UTC).",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-04T03:55:59.000Z",
+   "description": {
+    "features": [
+     "rocks",
+     "layered rock",
+     "sand",
+     "shadow",
+     "sky"
+    ],
+    "generated_at": "2026-12-06T05:00:26Z",
+    "label": "Sample description written for the demo \u2014 not Grok output",
+    "model": "n/a (written while viewing the image; not produced by the pipeline)",
+    "provider": "sample",
+    "quality": "ok",
+    "source": "sample",
+    "tags": [
+     "layered rock",
+     "rover shadow",
+     "sand ripples",
+     "mesa",
+     "slabs",
+     "horizon",
+     "hazcam",
+     "front"
+    ],
+    "text": "A black-and-white wide-angle view of flat, layered rock slabs and fine sand ripples in front of the rover, with the dark shadow of the rover and its arm in the foreground. Mesas and buttes stand along the horizon."
+   },
+   "earth_date": "2026-12-04",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/fcam/FLB_849624159EDR_F1270468FHAZ00302M_.JPG",
+   "id": "curiosity-5093-FLB_849624159EDR_F1270468FHAZ00302M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/fcam/FLB_849624159EDR_F1270468FHAZ00302M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/fcam/FLB_849624159EDR_F1270468FHAZ00302M_.JPG",
+   "imageid": "FLB_849624159EDR_F1270468FHAZ00302M_",
+   "nasa_url": "https://mars.nasa.gov/raw_images/1660019",
+   "rover": "curiosity",
+   "sol": 5093,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/fcam/FLB_849624159EDR_F1270468FHAZ00302M_.JPG",
+   "title": "Sol 5093: Front Hazard Avoidance Camera (Front Hazcam)"
+  },
+  {
+   "camera": "FHAZ_RIGHT_B",
+   "caption": "This image was taken by Front Hazard Avoidance Camera (Front Hazcam) onboard NASA's Mars rover Curiosity on Sol 5093 (2026-12-04 03:55:59 UTC).",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-04T03:55:59.000Z",
+   "description": {
+    "features": [
+     "rocks",
+     "layered rock",
+     "sand",
+     "shadow",
+     "sky"
+    ],
+    "generated_at": "2026-12-06T05:00:26Z",
+    "label": "Sample description written for the demo \u2014 not Grok output",
+    "model": "n/a (written while viewing the image; not produced by the pipeline)",
+    "provider": "sample",
+    "quality": "ok",
+    "source": "sample",
+    "tags": [
+     "layered rock",
+     "rover shadow",
+     "sand ripples",
+     "slabs",
+     "horizon",
+     "hazcam",
+     "front"
+    ],
+    "text": "A grey wide-angle view with layered rock slabs and sand ripples ahead, and the rover's long shadow, including its arm, stretching across the foreground. Hills and mesas sit in the distance and wheels are at both lower corners."
+   },
+   "earth_date": "2026-12-04",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/fcam/FRB_849624159EDR_F1270468FHAZ00302M_.JPG",
+   "id": "curiosity-5093-FRB_849624159EDR_F1270468FHAZ00302M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/fcam/FRB_849624159EDR_F1270468FHAZ00302M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/fcam/FRB_849624159EDR_F1270468FHAZ00302M_.JPG",
+   "imageid": "FRB_849624159EDR_F1270468FHAZ00302M_",
+   "nasa_url": "https://mars.nasa.gov/raw_images/1660020",
+   "rover": "curiosity",
+   "sol": 5093,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/fcam/FRB_849624159EDR_F1270468FHAZ00302M_.JPG",
+   "title": "Sol 5093: Front Hazard Avoidance Camera (Front Hazcam)"
+  },
+  {
+   "camera": "MAST_LEFT",
+   "caption": "This image was taken by Mast Camera (Mastcam) onboard NASA's Mars rover Curiosity on Sol 5093 (2026-12-04 04:01:47 UTC).",
+   "credit": "NASA/JPL-Caltech/MSSS",
+   "date_taken": "2026-12-04T04:01:47.000Z",
+   "description": {
+    "features": [
+     "rocks",
+     "layered rock",
+     "sand"
+    ],
+    "generated_at": "2026-12-06T05:00:26Z",
+    "label": "Sample description written for the demo \u2014 not Grok output",
+    "model": "n/a (written while viewing the image; not produced by the pipeline)",
+    "provider": "sample",
+    "quality": "ok",
+    "source": "sample",
+    "tags": [
+     "layered rock",
+     "outcrop",
+     "slabs",
+     "sand",
+     "rocks",
+     "orange",
+     "mastcam",
+     "landscape"
+    ],
+    "text": "A tall colour view of layered, flaky rock outcrops, with thin slabs and ledges stacked above flat sandy ground and a few dark rocks scattered in front. The light looks warm and the rocks are in orange-tan tones."
+   },
+   "earth_date": "2026-12-04",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/msss/05093/mcam/5093ML1103550001207912E01_DXXX.jpg",
+   "id": "curiosity-5093-5093ML1103550001207912E01_DXXX",
+   "image": "https://mars.nasa.gov/msl-raw-images/msss/05093/mcam/5093ML1103550001207912E01_DXXX.jpg",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05093/mcam/5093ML1103550001207912E01_DXXX.jpg",
+   "imageid": "5093ML1103550001207912E01_DXXX",
+   "nasa_url": "https://mars.nasa.gov/raw_images/1660567",
+   "rover": "curiosity",
+   "sol": 5093,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/msss/05093/mcam/5093ML1103550001207912E01_DXXX.jpg",
+   "title": "Sol 5093: Mast Camera (Mastcam)"
+  },
+  {
+   "camera": "MARDI",
+   "caption": "This image was taken by Mars Descent Imager (MARDI) onboard NASA's Mars rover Curiosity on Sol 5093 (2026-12-04 09:25:09 UTC).",
+   "credit": "NASA/JPL-Caltech/MSSS",
+   "date_taken": "2026-12-04T09:25:09.000Z",
+   "description": {
+    "features": [
+     "rocks",
+     "sand",
+     "rover hardware"
+    ],
+    "generated_at": "2026-12-06T05:00:26Z",
+    "label": "Sample description written for the demo \u2014 not Grok output",
+    "model": "n/a (written while viewing the image; not produced by the pipeline)",
+    "provider": "sample",
+    "quality": "ok",
+    "source": "sample",
+    "tags": [
+     "ground",
+     "rock fragments",
+     "orange",
+     "wheel",
+     "grooves",
+     "downward view",
+     "gravel",
+     "soil"
+    ],
+    "text": "A downward-looking colour view of fine, orange-brown ground covered with small pale rock chips and fragments. Straight dark grooves or lines show at the right, and part of a rover wheel is visible at the bottom right."
+   },
+   "earth_date": "2026-12-04",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/msss/05093/mrdi/5093MD0018250000402185E01_DXXX.jpg",
+   "id": "curiosity-5093-5093MD0018250000402185E01_DXXX",
+   "image": "https://mars.nasa.gov/msl-raw-images/msss/05093/mrdi/5093MD0018250000402185E01_DXXX.jpg",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05093/mrdi/5093MD0018250000402185E01_DXXX.jpg",
+   "imageid": "5093MD0018250000402185E01_DXXX",
+   "nasa_url": "https://mars.nasa.gov/raw_images/1660619",
+   "rover": "curiosity",
+   "sol": 5093,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/msss/05093/mrdi/5093MD0018250000402185E01_DXXX.jpg",
+   "title": "Sol 5093: Mars Descent Imager (MARDI)"
+  }
+ ],
+ "rover": "curiosity",
+ "sol": 5093,
+ "summary": {
+  "generated_at": "2026-12-06T05:00:26Z",
+  "label": "Sample summary written for the demo \u2014 not Grok output",
+  "provider": "sample",
+  "source": "sample",
+  "text": "A day of close study of broken, layered ground. The mast cameras show flaky layered outcrops and jumbled rock fragments, the hand lens shows fine orange sand with a few pebbles, and the front cameras look across layered slabs with the rover's own shadow."
+ }
+}

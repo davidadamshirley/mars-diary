@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: NASA raw image problems
+    url: https://www.jpl.nasa.gov/jpl-image-use-policy
+    about: Issues with NASA's own images or feeds should go to NASA. This repo only reports on them.

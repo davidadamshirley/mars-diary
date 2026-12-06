@@ -1,0 +1,20 @@
+# Mars Diary pipeline configuration. Every value here is optional; defaults live in scripts/mdlib/common.py.
+fetch:
+  # Cost/size control: keep at most this many NEW images per rover per run ...
+  max_per_rover_per_run: 40
+  # ... and at most this many from any one camera on any one sol.
+  max_per_camera_per_sol: 4
+  max_pages_per_rover: 40      # safety limit on NASA API pages (100 images each) per rover per run
+  overlap_sols: 1              # re-read the last seen sol too, because images arrive late
+grokbot:
+  batch_size: 20               # images per daily pending batch handed to the Grok Bot routine
+  pending_dir: pending         # gitignored; prepare_batch.py writes pending/YYYY-MM-DD.json
+  results_dir: results         # gitignored; the Grok Bot routine writes results/YYYY-MM-DD.json
+describe:                      # OPTIONAL direct xAI API use (scripts/describe.py --provider xai); billed to XAI_API_KEY
+  provider: xai
+  batch_size: 8
+  max_images_per_run: 120
+  sleep_between_batches_s: 20
+  retries: 3
+  xai_model: grok-4.7
+  xai_requests_per_minute: 30

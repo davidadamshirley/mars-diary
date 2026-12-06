@@ -1,0 +1,53 @@
+{
+ "earth_date": "2026-12-04",
+ "images": [
+  {
+   "camera": "PIXL_MCC",
+   "caption": "NASA's Mars Perseverance rover acquired this image using its PIXL Micro Context Camera, located on the turret at the end of the rover's robotic arm. This image was acquired on Dec. 4, 2026 (Sol 2058) at the local mean solar time of 06:09:18.",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-04T00:34:35.359",
+   "description": {
+    "features": [
+     "rocks",
+     "pitted rock",
+     "close-up"
+    ],
+    "generated_at": "2026-12-06T05:00:26Z",
+    "label": "Sample description written for the demo \u2014 not Grok output",
+    "model": "n/a (written while viewing the image; not produced by the pipeline)",
+    "provider": "sample",
+    "quality": "ok",
+    "source": "sample",
+    "tags": [
+     "rock",
+     "pitted rock",
+     "close-up",
+     "grayscale",
+     "texture",
+     "holes"
+    ],
+    "text": "A grey, close-up view of a pale, pitted rock surface with many small dark holes and a few larger dark hollows. The picture looks low in contrast and slightly hazy, which fits a close-range scientific camera."
+   },
+   "earth_date": "2026-12-04",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02058/ids/edr/browse/pixl/PCW_2058_0849614936_000ECM_N09300007775851591680075J01.png",
+   "id": "perseverance-2058-PCW_2058_0849614936_000ECM_N09300007775851591680075J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02058/ids/edr/browse/pixl/PCW_2058_0849614936_000ECM_N09300007775851591680075J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02058/ids/edr/browse/pixl/PCW_2058_0849614936_000ECM_N09300007775851591680075J01_1200.jpg",
+   "imageid": "PCW_2058_0849614936_000ECM_N09300007775851591680075J",
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/PCW_2058_0849614936_000ECM_N09300007775851591680075J",
+   "rover": "perseverance",
+   "sol": 2058,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02058/ids/edr/browse/pixl/PCW_2058_0849614936_000ECM_N09300007775851591680075J01_320.jpg",
+   "title": "Mars Perseverance Sol 2058: PIXL Camera"
+  }
+ ],
+ "rover": "perseverance",
+ "sol": 2058,
+ "summary": {
+  "generated_at": "2026-12-06T05:00:26Z",
+  "label": "Sample summary written for the demo \u2014 not Grok output",
+  "provider": "sample",
+  "source": "sample",
+  "text": "Only a single image from this sol is in the archive so far: a grey close-up of a pitted pale rock."
+ }
+}
