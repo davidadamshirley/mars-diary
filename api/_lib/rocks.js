@@ -105,13 +105,29 @@ function isHidden(mod, rockId, key) {
 function blobAdapter() { return D.blobAdapter(NAMES_PATH); }
 function emptyStore() { return { v: 1, rocks: {} }; }
 
-async function mutate(adapter, fn) {
+/* Drops stored names that the moderation list now hides (or the filter now refuses), so "hidden" also means "gone from storage"
+   the next time anyone tries to write. Returns true when something was removed. */
+function prune(data, mod) {
+  let removed = false;
+  Object.keys(data.rocks).forEach(function (id) {
+    const names = data.rocks[id].names || {};
+    Object.keys(names).forEach(function (k) {
+      if (isHidden(mod, id, k) || isBlocked(names[k].n, (mod || {}).blocked_terms)) { delete names[k]; removed = true; }
+    });
+    if (!Object.keys(names).length) { delete data.rocks[id]; removed = true; }
+  });
+  return removed;
+}
+
+/* fn(data) edits the store and returns a result; {error} or {noWrite} results are not saved, except that a prune is. */
+async function mutate(adapter, fn, mod) {
   adapter = adapter || blobAdapter();
   for (let attempt = 0; attempt < 8; attempt++) {
     const cur = await adapter.read();
     const data = cur ? cur.data : emptyStore();
+    const pruned = mod ? prune(data, mod) : false;
     const result = fn(data);
-    if (result.error || result.noWrite) return result;
+    if ((result.error || result.noWrite) && !pruned) return result;
     try { await adapter.write(data, cur ? cur.etag : null); return result; }
     catch (e) {
       if (!(e instanceof D.Conflict)) throw e;
@@ -128,7 +144,7 @@ function rockRec(data, id) {
   return data.rocks[id];
 }
 /* Adds a name with its first upvote, or upvotes the existing one. `created` tells which. */
-function suggest(adapter, rockId, name, key) {
+function suggest(adapter, rockId, name, key, mod) {
   return mutate(adapter, function (data) {
     const rec = rockRec(data, rockId);
     if (!rec) return { error: 'store_full' };
@@ -136,15 +152,15 @@ function suggest(adapter, rockId, name, key) {
     if (Object.keys(rec.names).length >= MAX_NAMES_PER_ROCK) return { error: 'this rock has plenty of names already' };
     rec.names[key] = { n: name, u: 1 };
     return { created: true, key: key, name: name, votes: 1 };
-  });
+  }, mod);
 }
-function upvote(adapter, rockId, key) {
+function upvote(adapter, rockId, key, mod) {
   return mutate(adapter, function (data) {
     const rec = data.rocks[rockId], nm = rec && rec.names[key];
     if (!nm) return { error: 'unknown name' };
     nm.u += 1;
     return { key: key, name: nm.n, votes: nm.u };
-  });
+  }, mod);
 }
 async function readStore(adapter) { const cur = await (adapter || blobAdapter()).read(); return cur ? cur.data : emptyStore(); }
 
@@ -193,5 +209,5 @@ function resetLimits() { hits.suggest.clear(); hits.upvote.clear(); voted.clear(
 module.exports = {
   NAMES_PATH, NAME_MIN, NAME_MAX, MAX_NAMES_PER_ROCK, SUGGEST_MAX, UPVOTE_MAX,
   weekIndex, weekStart, featuredIds, loadPool, loadModeration, resetCache, cleanName, isBlocked, isHidden, keyOf,
-  emptyStore, suggest, upvote, readStore, listing, ipHash, rateLimited, alreadyVoted, forgetVote, resetLimits, blobAdapter
+  emptyStore, prune, suggest, upvote, readStore, listing, ipHash, rateLimited, alreadyVoted, forgetVote, resetLimits, blobAdapter
 };

@@ -54,14 +54,14 @@ async function post(req, res) {
       if (c.error) return D.send(res, 400, { ok: false, error: c.error });
       if (R.alreadyVoted(h, id, c.key)) return D.send(res, 409, { ok: false, error: 'you already backed that name' });
       touched = [h, id, c.key];
-      r = await R.suggest(null, id, c.name, c.key);
+      r = await R.suggest(null, id, c.name, c.key, mod);
       status = r.created ? 'created' : 'upvoted';
     } else {
       const key = body.key;
-      if (typeof key !== 'string' || !/^[a-z0-9]{2,60}$/.test(key) || R.isHidden(mod, id, key)) return D.send(res, 400, { ok: false, error: 'unknown name' });
+      if (typeof key !== 'string' || !/^[a-z0-9]{2,60}$/.test(key)) return D.send(res, 400, { ok: false, error: 'unknown name' });
       if (R.alreadyVoted(h, id, key)) return D.send(res, 409, { ok: false, error: 'you already upvoted that name' });
       touched = [h, id, key];
-      r = await R.upvote(null, id, key);
+      r = await R.upvote(null, id, key, mod);
       status = 'upvoted';
     }
     if (r.error) { R.forgetVote.apply(null, touched); return D.send(res, r.error === 'store_full' ? 503 : 400, { ok: false, error: r.error }); }

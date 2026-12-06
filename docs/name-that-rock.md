@@ -27,7 +27,7 @@
 
 ## Moderation
 
-`data/rocks/moderation.json` is the moderation path. Open `/api/rocks` and copy the `key` of the offending name, then add it to `hidden` (hide everywhere) or as `"<imageId>::<key>"` (hide on one rock), and deploy. Hidden names disappear from the listing and cannot be suggested again. `blocked_terms` adds extra words (3+ letters, matched anywhere in the name) to the profanity filter, which also hides stored names that no longer pass. The API reads this file from the live site and caches it for a minute.
+`data/rocks/moderation.json` is the moderation path. Open `/api/rocks` and copy the `key` of the offending name, then add it to `hidden` (hide everywhere) or as `"<imageId>::<key>"` (hide on one rock), and deploy. Hidden names disappear from the listing at once and cannot be suggested again. They are also deleted from the stored blob the next time anyone writes to it (even a refused upvote, so you can force it with a POST `upvote` on the hidden key); after that the key can be taken off the list if you like. `blocked_terms` adds extra words (3+ letters, matched anywhere in the name) to the profanity filter, which also hides stored names that no longer pass. The API reads this file from the live site and caches it for a minute.
 
 ## Tests
 

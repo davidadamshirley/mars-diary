@@ -217,3 +217,29 @@ test('/api/rocks handler: list, suggest, upvote, limits, moderation, origin and 
   r = await call(handler, 'POST', { action: 'suggest', id: week[0], name: 'Fine Name' }, { 'x-real-ip': '4.4.4.4' });
   assert.strictEqual(r.status, 503);
 });
+
+test('hidden names are physically dropped from storage on the next write attempt, even a rejected one', async () => {
+  const a = memAdapter();
+  await R.suggest(a, 'perseverance-1-a', 'Test Entry', 'testentry');
+  await R.suggest(a, 'perseverance-1-b', 'Keep Me', 'keepme');
+  await R.suggest(a, 'perseverance-1-a', 'Also Keep', 'alsokeep');
+  const mod = { hidden: ['testentry'], blocked_terms: [] };
+  assert.ok(R.listing(await R.readStore(a), pool, mod, NOW).rocks['perseverance-1-a'].every((n) => n.key !== 'testentry'));   // hidden at once
+  assert.ok((await R.readStore(a)).rocks['perseverance-1-a'].names.testentry);                                                   // but still stored
+  const r = await R.upvote(a, 'perseverance-1-a', 'testentry', mod);                                                            // refused ...
+  assert.ok(r.error);
+  const names = (await R.readStore(a)).rocks['perseverance-1-a'].names;                                                          // ... yet it cleaned up
+  assert.deepStrictEqual(Object.keys(names).sort(), ['alsokeep']);
+  assert.ok((await R.readStore(a)).rocks['perseverance-1-b'].names.keepme);
+  // a rock left with no names disappears; a name the filter now refuses goes too; with nothing to prune nothing is written
+  await R.suggest(a, 'perseverance-1-c', 'Gone Soon', 'gonesoon');
+  await R.upvote(a, 'perseverance-1-c', 'nobody', { hidden: ['perseverance-1-c::gonesoon'] });
+  assert.ok(!('perseverance-1-c' in (await R.readStore(a)).rocks));
+  await R.suggest(a, 'perseverance-1-a', 'Voldemort Rock', 'voldemortrock');
+  await R.upvote(a, 'perseverance-1-a', 'nobody', { hidden: [], blocked_terms: ['voldemort'] });
+  assert.ok(!('voldemortrock' in (await R.readStore(a)).rocks['perseverance-1-a'].names));
+  let writes = 0;
+  const counting = { read: a.read, write: async (d, e) => { writes++; return a.write(d, e); } };
+  await R.upvote(counting, 'perseverance-1-a', 'nobody', { hidden: ['zzz'] });
+  assert.strictEqual(writes, 0);
+});
