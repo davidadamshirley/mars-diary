@@ -1,0 +1,531 @@
+{
+ "PM-1": {
+  "assessment": "PM-1 sits at -3127 m, low enough for a strong elevation score (0.709), with good power (insolation 149.7 W/m2). Its weak point is terrain: mean slope 2.66 degrees but up to 12.93 degrees within 10 km, and 493 m of local relief, giving a slope score of just 0.113. Ice scores are mixed, with 0.643 at 1-5 m depth (up to 0.857 nearby) but only 0.243 in the top metre. Published notes link it to lobate debris aprons and well developed polygons.",
+  "boulders": {
+   "tiles": [
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/PM-1_ESP_034439_2160_RED_r0c0.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "many bright knobs that may be boulders, mostly toward the top edge",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/PM-1_ESP_034439_2160_RED_r0c1.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "scattered bright knobs that may be boulders",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/PM-1_ESP_034439_2160_RED_r0c2.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "scattered knobs; rough ridged terrain begins at the right edge",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/PM-1_ESP_034439_2160_RED_r1c0.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "fine pitted texture, few knobs",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/PM-1_ESP_034439_2160_RED_r1c1.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "fine pitted texture, few distinct knobs",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/PM-1_ESP_034439_2160_RED_r1c2.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "lineated, rougher texture increasing to the right",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/PM-1_ESP_034439_2160_RED_r2c0.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "small crater near the top",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/PM-1_ESP_034439_2160_RED_r2c1.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "crater about 30-40 m across on the right",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/PM-1_ESP_034439_2160_RED_r2c2.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "steep, ridged rough terrain on the right half",
+     "confidence": "low"
+    }
+   ],
+   "summary": "HiRISE tiles show fine pitted ground with scattered bright knobs that may be boulders, a crater about 30-40 m across, and steep ridged terrain along the eastern side."
+  },
+  "generated": "2026-12-06",
+  "by": "Grok (Grok Bot routine batch)"
+ },
+ "AP-1": {
+  "assessment": "AP-1 is one of the flattest sites in the set: mean slope 0.21 degrees, maximum 0.41 degrees, and only 43 m of relief within 10 km, giving slope and relief scores of 0.93 and 0.957. At -3919 m it scores 0.973 on elevation, helping a lander slow down. Ice is moderate, with 0.434 in the top metre and 0.551 at 1-5 m, but low (0.1) deeper down. Power is good at 142.2 W/m2. Published notes call it the safest-looking site, with no flags raised.",
+  "boulders": {
+   "tiles": [
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/AP-1_ESP_052424_2200_RED_r0c0.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "uniform polygon-patterned ground; no craters or scarps seen",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/AP-1_ESP_052424_2200_RED_r0c1.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "uniform polygon-patterned ground; no craters or scarps seen",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/AP-1_ESP_052424_2200_RED_r0c2.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "uniform polygon-patterned ground; no craters or scarps seen",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/AP-1_ESP_052424_2200_RED_r1c0.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "uniform polygon-patterned ground; no craters or scarps seen",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/AP-1_ESP_052424_2200_RED_r1c1.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": 0,
+     "other_hazards": "uniform polygon-patterned ground; no craters or scarps seen",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/AP-1_ESP_052424_2200_RED_r1c2.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "uniform polygon-patterned ground; no craters or scarps seen",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/AP-1_ESP_052424_2200_RED_r2c0.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "uniform polygon-patterned ground; no craters or scarps seen",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/AP-1_ESP_052424_2200_RED_r2c1.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "uniform polygon-patterned ground; no craters or scarps seen",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/AP-1_ESP_052424_2200_RED_r2c2.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "uniform polygon-patterned ground; no craters or scarps seen",
+     "confidence": "low"
+    }
+   ],
+   "summary": "Tiles show uniform polygon-patterned ground with no clear boulders at 2 m or larger in the centre tile; no craters or scarps were seen."
+  },
+  "generated": "2026-12-06",
+  "by": "Grok (Grok Bot routine batch)"
+ },
+ "AP-9": {
+  "assessment": "AP-9 is very flat and smooth: mean slope 0.08 degrees, maximum 0.26 degrees and 21 m of relief, scoring 0.973 for slope and 0.979 for relief. It has the strongest ice signal of the primary sites, with an ice score of 0.744 (0.577 in the top metre, up to 0.929 at 1-5 m nearby). Elevation is -3901 m. Its risk is latitude: it sits at the edge of the 40 degree limit used for Starship solar power and thermal design. Published notes say it appears slightly rocky and rough.",
+  "boulders": {
+   "tiles": [
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/AP-9_ESP_060811_2205_RED_r0c0.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "polygonal ground, a fracture line on the left",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/AP-9_ESP_060811_2205_RED_r0c1.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "polygonal ground, a small bright rounded feature on the left edge",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/AP-9_ESP_060811_2205_RED_r0c2.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "polygonal ground, faint curved trough",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/AP-9_ESP_060811_2205_RED_r1c0.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "bright rounded feature about 10 m across, possibly a small crater or mound",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/AP-9_ESP_060811_2205_RED_r1c1.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "polygonal ground",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/AP-9_ESP_060811_2205_RED_r1c2.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "polygonal ground with scattered bright spots",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/AP-9_ESP_060811_2205_RED_r2c0.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "polygonal ground with bright spots",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/AP-9_ESP_060811_2205_RED_r2c1.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "polygonal ground with bright spots",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/AP-9_ESP_060811_2205_RED_r2c2.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "polygonal ground with bright spots",
+     "confidence": "low"
+    }
+   ],
+   "summary": "Tiles show polygonal ground with many small bright spots and one bright rounded feature about 10 m across; boulder counts could not be judged confidently at this scale."
+  },
+  "generated": "2026-12-06",
+  "by": "Grok (Grok Bot routine batch)"
+ },
+ "EM-16": {
+  "assessment": "EM-16 sits at -3895 m (elevation score 0.965) with good power at 142 W/m2. Slopes are gentle on average (1.02 degrees, up to 2.27 degrees), but 252 m of local relief lowers its relief score to 0.748. Its ice score of 0.61 is helped by values up to 0.857 at 1-5 m nearby, though deep ice is low (0.05) at the point itself. Published notes link it to a lobate debris apron and nearby brain terrain, with the strongest radar return for shallow ice in the Erebus group.",
+  "boulders": {
+   "tiles": [
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/EM-16_ESP_060429_2200_RED_r0c0.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "smooth hummocky ground; black no-data strip along the top",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/EM-16_ESP_060429_2200_RED_r0c1.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "edge of deeply pitted brain-like terrain on the right; no-data strip at top",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/EM-16_ESP_060429_2200_RED_r0c2.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "deeply pitted brain-like terrain with steep relief",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/EM-16_ESP_060429_2200_RED_r1c0.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "smooth hummocky ground",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/EM-16_ESP_060429_2200_RED_r1c1.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "edge of brain-like terrain on the right half",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/EM-16_ESP_060429_2200_RED_r1c2.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "deeply pitted brain-like terrain",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/EM-16_ESP_060429_2200_RED_r2c0.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "smooth ground; a ridge or scarp near the bottom",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/EM-16_ESP_060429_2200_RED_r2c1.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "brain-like terrain edge and a ridge at the bottom",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/EM-16_ESP_060429_2200_RED_r2c2.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "deeply pitted brain-like terrain",
+     "confidence": "low"
+    }
+   ],
+   "summary": "Tiles show smooth hummocky ground on the west side and deeply pitted brain-like terrain with steep relief across the east; a strip at the top has no image data."
+  },
+  "generated": "2026-12-06",
+  "by": "Grok (Grok Bot routine batch)"
+ },
+ "AP-8": {
+  "assessment": "AP-8 is flat, with mean slope 0.15 degrees, maximum 0.43 degrees and 32 m of relief, scoring 0.95 and 0.968. At -3936 m it has the best elevation score here (0.979). Ice is fairly strong near the surface (0.576 in the top metre) with an overall ice score of 0.553. The main concern is a flag: it lies poleward of the 40 degree latitude limit used for Starship solar power and thermal design, and its power score is 0.787. Published notes call it the safest of its group.",
+  "boulders": {
+   "tiles": [
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/AP-8_ESP_042930_2210_RED_r0c0.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "polygonal ground",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/AP-8_ESP_042930_2210_RED_r0c1.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "polygonal ground with several rounded mounds or degraded craters",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/AP-8_ESP_042930_2210_RED_r0c2.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "polygonal ground with rounded mounds or degraded craters",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/AP-8_ESP_042930_2210_RED_r1c0.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "polygonal ground with a few bright patches",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/AP-8_ESP_042930_2210_RED_r1c1.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "polygonal ground with several rounded mounds or degraded craters",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/AP-8_ESP_042930_2210_RED_r1c2.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "rounded mound or degraded crater at top left",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/AP-8_ESP_042930_2210_RED_r2c0.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "polygonal ground with bright patches",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/AP-8_ESP_042930_2210_RED_r2c1.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "polygonal ground with bright patches",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/AP-8_ESP_042930_2210_RED_r2c2.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "polygonal ground with bright patches",
+     "confidence": "low"
+    }
+   ],
+   "summary": "Tiles show polygonal ground with several rounded mounds or degraded craters, mainly in the northern and central tiles; individual boulders could not be judged confidently."
+  },
+  "generated": "2026-12-06",
+  "by": "Grok (Grok Bot routine batch)"
+ },
+ "EM-15": {
+  "assessment": "EM-15 is at -3611 m, a little higher than nearby sites (elevation score 0.87). Mean slope is 1.74 degrees but reaches 6.15 degrees within 10 km, and 601 m of relief gives low slope and relief scores (0.42 and 0.399). Ice values are moderate, with an ice score of 0.532 and up to 0.787 at 1-5 m nearby. Power is good at 142.2 W/m2 and no flags are raised. Published notes mention a lobate debris apron, well developed polygons and smooth-looking ground.",
+  "boulders": {
+   "tiles": [
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/EM-15_ESP_059308_2200_RED_r0c0.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "densely pitted terrain over much of the tile",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/EM-15_ESP_059308_2200_RED_r0c1.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "smooth ground; pitted terrain edge at lower left",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/EM-15_ESP_059308_2200_RED_r0c2.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "smooth ground",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/EM-15_ESP_059308_2200_RED_r1c0.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "smooth ground",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/EM-15_ESP_059308_2200_RED_r1c1.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "small sharp crater about 10 m across near the top; small bright spots",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/EM-15_ESP_059308_2200_RED_r1c2.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "smooth ground",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/EM-15_ESP_059308_2200_RED_r2c0.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "smooth ground; small crater at bottom",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/EM-15_ESP_059308_2200_RED_r2c1.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "smooth ground",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/EM-15_ESP_059308_2200_RED_r2c2.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "smooth ground",
+     "confidence": "low"
+    }
+   ],
+   "summary": "Most tiles show smooth ground with a small sharp crater near the centre; densely pitted terrain fills the north-west tile."
+  },
+  "generated": "2026-12-06",
+  "by": "Grok (Grok Bot routine batch)"
+ },
+ "PM-7": {
+  "assessment": "PM-7 is the riskiest Starship candidate on terrain. It sits at -2155 m, near the -2 km limit, giving an elevation score of 0.385. Mean slope is 4.14 degrees with a maximum of 8.43 degrees, and local relief reaches 1234 m, so slope and relief both score 0. Ice is moderate (score 0.495, up to 0.857 at 1-5 m nearby) and power is good at 147.8 W/m2. Published notes place it next to lineated valley fill and say it appeared the safest of the Phlegra sites.",
+  "boulders": {
+   "tiles": [
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/PM-7_PSP_009583_2165_RED_r0c0.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "smooth ground with faint streaks",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/PM-7_PSP_009583_2165_RED_r0c1.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "cluster of knobs or small mounds in the upper half",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/PM-7_PSP_009583_2165_RED_r0c2.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "smooth ground; black no-data area on the right",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/PM-7_PSP_009583_2165_RED_r1c0.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "scattered knobs or small mounds",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/PM-7_PSP_009583_2165_RED_r1c1.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "scattered knobs or small mounds in the lower half",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/PM-7_PSP_009583_2165_RED_r1c2.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "smooth ground; no-data area on the right",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/PM-7_PSP_009583_2165_RED_r2c0.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "dense cluster of knobs on the left",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/PM-7_PSP_009583_2165_RED_r2c1.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "lineated texture and a ridge at the bottom",
+     "confidence": "low"
+    },
+    {
+     "file": "/workspace/mars-diary/pending/landing-scout/tiles/PM-7_PSP_009583_2165_RED_r2c2.jpg",
+     "count_ge_1m": null,
+     "count_ge_2m": null,
+     "other_hazards": "curved ridge with lineated bands; no-data area on the right",
+     "confidence": "low"
+    }
+   ],
+   "summary": "Tiles show smooth ground broken by clusters of knobs or small mounds and a curved, lineated ridge in the south-east; part of the frame has no image data."
+  },
+  "generated": "2026-12-06",
+  "by": "Grok (Grok Bot routine batch)"
+ },
+ "DM-EZ": {
+  "assessment": "DM-EZ is a proposed human Exploration Zone with a strong published ice case: radar shows a nearby lobate debris apron of mostly nearly pure water ice, hundreds of metres thick, under 0.5-10 m of overburden. Its computed ice score is 0.557. The terrain is the problem: mean slope 4.55 degrees, up to 11.32 degrees, and 1368 m of relief give slope and relief scores of 0. It also lies poleward of the 40 degree limit, and Golombek et al. (2021) note the area looked too rocky in HiRISE images.",
+  "boulders": null,
+  "generated": "2026-12-06",
+  "by": "Grok (Grok Bot routine batch)"
+ },
+ "PN-EZ": {
+  "assessment": "PN-EZ, a proposed human Exploration Zone among ice-rich mid-latitude terrain, fails two Starship limits. At -435 m it is above the -2 km elevation limit, scoring 0 for elevation, and it lies poleward of the 40 degree latitude limit, with the lowest power value here (138 W/m2). Terrain is rough, with mean slope 5.18 degrees, up to 13.47 degrees, and 1379 m of relief, scoring 0 for slope and relief. Near-surface ice is low at 0.152, though values reach 0.857 at 1-5 m nearby.",
+  "boulders": null,
+  "generated": "2026-12-06",
+  "by": "Grok (Grok Bot routine batch)"
+ },
+ "HV-EZ": {
+  "assessment": "HV-EZ is very good for landing safety and power but poor for ice. Mean slope is 0.17 degrees with a maximum of 0.43 degrees and 36 m of relief, scoring 0.943 and 0.964, and its elevation of -3597 m scores 0.866. Insolation of 168.9 W/m2 gives the best power score in the set (0.946). However, ice values are near zero (0.025 in the top metre, 0 deeper), for an ice score of 0.013. Published notes say it targets possible subsurface caverns along Hebrus Valles.",
+  "boulders": null,
+  "generated": "2026-12-06",
+  "by": "Grok (Grok Bot routine batch)"
+ }
+}
