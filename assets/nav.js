@@ -30,8 +30,8 @@
       closeGroups(g); setGroup(g, open);
     });
     b.addEventListener('keydown', function (e) {
-      if (e.key === 'ArrowDown') { e.preventDefault(); closeGroups(g); setGroup(g, true); links(g)[0].focus(); }
-      else if (e.key === 'ArrowUp') { e.preventDefault(); closeGroups(g); setGroup(g, true); var l = links(g); l[l.length - 1].focus(); }
+      if (e.key === 'ArrowDown') { e.preventDefault(); e.stopPropagation(); closeGroups(g); setGroup(g, true); links(g)[0].focus(); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); e.stopPropagation(); closeGroups(g); setGroup(g, true); var l = links(g); l[l.length - 1].focus(); }
     });
     g.addEventListener('keydown', function (e) {
       var l = links(g), i = l.indexOf(document.activeElement);
