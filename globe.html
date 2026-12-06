@@ -62,6 +62,14 @@
         <p class="fine" id="built"></p>
       </div>
     </section>
+    <div class="gate-poster" data-gate-poster hidden>
+      <img data-src="assets/globe/mars-color-2048.jpg" alt="Mars in true colour, a static preview of the 3D globe" width="2048" height="1024" loading="lazy" decoding="async">
+      <div class="gate-card">
+        <h2>3D globe</h2>
+        <p data-gate-note></p>
+        <p class="gate-actions"><button type="button" class="btn primary" data-gate-load>Load 3D</button> <a class="btn ghost" href="map.html">Open the 2D map</a></p>
+      </div>
+    </div>
     <div id="g-pop" class="g-pop" role="dialog" aria-label="Photos at this location" hidden></div>
     <div id="g-loading" class="g-loading" role="status"><span id="g-loading-text">Loading Mars&hellip;</span><span class="bar"><i id="g-loading-bar"></i></span></div>
     <div id="map-msg" class="map-msg" role="status" hidden></div>
@@ -75,6 +83,6 @@
   </footer>
   <script src="assets/ui.js"></script>
   <script src="assets/common.js"></script>
-  <script type="module" src="assets/globe.js"></script>
+  <script src="assets/gate.js" defer data-scripts="assets/globe.js|module"></script>
 </body>
 </html>

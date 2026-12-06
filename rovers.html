@@ -50,7 +50,12 @@
       <div class="rv-head"><h2 id="h-perseverance">Perseverance</h2><p class="meta">Mars 2020 &middot; Jezero Crater</p></div>
       <div class="rv-grid">
         <div class="rv-stage">
-          <p class="rv-loading">Loading 3D model&hellip;</p><p class="rv-fail">The 3D viewer needs WebGL. Pick a part from the list to read about it.</p>
+          <div class="gate-poster rv-poster" data-gate-poster hidden>
+          <svg class="rv-poster-art" viewBox="0 0 240 130" aria-hidden="true" focusable="false"><path d="M52 64h136l14 22H38z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M120 64V30h26M104 30h16M86 64l8-22h18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><g fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="56" cy="102" r="13"/><circle cx="120" cy="102" r="13"/><circle cx="184" cy="102" r="13"/></g><path d="M56 89V86M120 89V86M184 89V86" stroke="currentColor" stroke-width="2.5"/></svg>
+          <p data-gate-note></p>
+          <button type="button" class="btn primary" data-gate-load>Load 3D</button>
+        </div>
+        <p class="rv-loading">Loading 3D model&hellip;</p><p class="rv-fail">The 3D viewer needs WebGL. Pick a part from the list to read about it.</p>
           <div class="rv-tools"><button type="button" class="rv-spin" aria-pressed="true">Auto-rotate</button><button type="button" class="rv-reset">Reset view</button></div>
           <p class="rv-hint">Drag to spin &middot; scroll or pinch to zoom &middot; tap a dot</p>
         </div>
@@ -66,7 +71,12 @@
       <div class="rv-head"><h2 id="h-curiosity">Curiosity</h2><p class="meta">Mars Science Laboratory &middot; Gale Crater</p></div>
       <div class="rv-grid">
         <div class="rv-stage">
-          <p class="rv-loading">Loading 3D model&hellip;</p><p class="rv-fail">The 3D viewer needs WebGL. Pick a part from the list to read about it.</p>
+          <div class="gate-poster rv-poster" data-gate-poster hidden>
+          <svg class="rv-poster-art" viewBox="0 0 240 130" aria-hidden="true" focusable="false"><path d="M52 64h136l14 22H38z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M120 64V30h26M104 30h16M86 64l8-22h18" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><g fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="56" cy="102" r="13"/><circle cx="120" cy="102" r="13"/><circle cx="184" cy="102" r="13"/></g><path d="M56 89V86M120 89V86M184 89V86" stroke="currentColor" stroke-width="2.5"/></svg>
+          <p data-gate-note></p>
+          <button type="button" class="btn primary" data-gate-load>Load 3D</button>
+        </div>
+        <p class="rv-loading">Loading 3D model&hellip;</p><p class="rv-fail">The 3D viewer needs WebGL. Pick a part from the list to read about it.</p>
           <div class="rv-tools"><button type="button" class="rv-spin" aria-pressed="true">Auto-rotate</button><button type="button" class="rv-reset">Reset view</button></div>
           <p class="rv-hint">Drag to spin &middot; scroll or pinch to zoom &middot; tap a dot</p>
         </div>
@@ -131,7 +141,7 @@
     <p class="foot-links"><a href="diary/index.html">Diary</a> <a href="science/index.html">Science</a> <a href="about.html">About</a> <a href="feed.xml">RSS</a></p>
   </footer>
   <script src="assets/ui.js"></script>
-  <script type="module" src="assets/vendor/model-viewer.min.js"></script>
+  <script src="assets/gate.js" defer data-scripts="assets/vendor/model-viewer.min.js|module"></script>
   <script src="assets/common.js"></script>
   <script src="assets/rovers.js"></script>
 </body>
