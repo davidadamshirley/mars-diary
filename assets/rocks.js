@@ -117,7 +117,7 @@
       el('a', { class: 'rk-photo', href: rock.page_url, 'aria-label': 'Open the photo page for this rock' }, [
         MD.lazyImg(rock.image_url, 'Mars rock photo. ' + (rock.description || ''))]),
       el('div', { class: 'rk-body' }, [
-        el('p', { class: 'rk-meta', text: meta }),
+        el('p', { class: 'rk-meta' }, [el('span', { class: 'pill pill-' + rock.rover, text: MD.ROVER_NAMES[rock.rover] || rock.rover }), ' ' + meta.split(' \u00B7 ').slice(1).join(' \u00B7 ')]),
         el('p', { class: 'rk-desc', text: rock.description || '' }),
         score,
         el('p', { class: 'rk-credit' }, ['Image: ' + rock.credit + ' \u00B7 ', el('a', { href: rock.page_url, text: 'Photo page' })]),
@@ -154,7 +154,7 @@
     document.getElementById('week-date').textContent = 'Week of ' + MD.formatDate(state.week || weekStart(now));
     gridEl.textContent = '';
     var shown = ids.map(rockById).filter(Boolean);
-    if (!shown.length) { note('No rocks yet', 'No photo that Grok described as rock is in the archive yet. Check back after the next daily batch.'); renderHall(); return; }
+    if (!shown.length) { MDUI.empty(gridEl, 'No photo that Grok described as rock is in the archive yet. Check back after the next daily batch.', 'No rocks yet'); renderHall(); return; }
     if (state.writable === false) note('Naming is offline', 'The shared name list is not reachable right now, so names cannot be added or upvoted. The rocks are still here.', 'warn');
     else { statusEl.className = 'rk-note'; statusEl.textContent = ''; }
     shown.forEach(function (r) { gridEl.appendChild(card(r)); });
@@ -162,10 +162,20 @@
   }
 
   function getJson(url) { return fetch(url, { headers: { accept: 'application/json' } }).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }); }
+  function load() {
+  statusEl.className = 'rk-note'; statusEl.textContent = '';
+  MDUI.skeleton(gridEl, { tiles: 3, label: 'Loading this week\u2019s rocks' });
+  MDUI.skeleton(hallEl, { lines: 3 });
   getJson('data/rocks/rocks.json').then(function (pool) {
     state.pool = pool;
     return getJson(API + '/api/rocks').then(function (j) {
       state.writable = !!j.writable; state.names = j.rocks || {}; state.featured = j.featured || []; state.week = j.week || null;
     }).catch(function () { state.writable = false; });
-  }).then(showRocks).catch(function () { note('Could not load the rocks', 'Please reload the page in a moment.', 'warn'); hallEl.textContent = ''; });
+  }).then(function () { MDUI.done(gridEl); MDUI.done(hallEl); showRocks(); }).catch(function () {
+    statusEl.textContent = '';
+    MDUI.error(gridEl, 'The list of rocks could not be loaded. Check your connection and try again.', load, 'Rocks unavailable');
+    hallEl.textContent = '';
+  });
+  }
+  load();
 })();

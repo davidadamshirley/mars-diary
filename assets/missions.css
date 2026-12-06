@@ -88,7 +88,7 @@
   font: 400 .72rem var(--body); letter-spacing: .16em; text-transform: uppercase; color: #fff;
 }
 .tl-rows { display: flex; flex-direction: column; gap: .42rem; }
-.tl-row {
+.tl-row { min-height: 44px;
   display: grid; grid-template-columns: 11.5rem 1fr 7.2rem; gap: .6rem; align-items: center;
   min-height: 2rem; text-decoration: none; color: inherit;
 }

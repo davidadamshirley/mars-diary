@@ -39,13 +39,15 @@
   <div id="sample-banner" class="banner" role="note" hidden></div>
   <main id="main" class="image-page" tabindex="-1">
     <p class="back"><a id="back" href="index.html">&larr; Back to the diary</a></p>
-    <div id="content"><p class="loading">Loading image&hellip;</p></div>
+    <h1 id="img-title" class="sr-only">Mars rover image</h1>
+    <div id="content" aria-busy="true"><div class="sk-wrap" aria-hidden="true"><div class="skeleton sk-image"></div><div class="skeleton sk-line"></div><div class="skeleton sk-line short"></div></div></div>
   </main>
   <footer id="site-footer" class="site-footer">
     <p class="foot-credit">Raw images and data: NASA/JPL-Caltech and the instrument teams credited on each page. Raw images are unprocessed. This site is not affiliated with NASA and is not endorsed by NASA.</p>
     <p>Built by David Adam Shirley (<a href="https://x.com/xdas83" rel="noopener">@xdas83</a>) · descriptions by Grok · <a href="https://github.com/davidadamshirley/mars-diary" rel="noopener">Open source (MIT)</a> · <a href="https://www.jpl.nasa.gov/jpl-image-use-policy" rel="noopener">JPL image use policy</a></p>
     <p class="foot-links"><a href="diary/index.html">Diary</a> <a href="science/index.html">Science</a> <a href="about.html">About</a> <a href="feed.xml">RSS</a></p>
   </footer>
+  <script src="assets/ui.js"></script>
   <script src="assets/common.js"></script>
   <script src="assets/locator.js"></script>
   <script src="assets/image.js"></script>

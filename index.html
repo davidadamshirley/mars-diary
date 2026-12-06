@@ -79,7 +79,7 @@
 
   <main id="main" tabindex="-1">
     <div id="status" class="status" role="status" aria-live="polite"></div>
-    <div id="content"><p class="loading">Loading the diary&hellip;</p></div>
+    <div id="content" aria-busy="true"><div class="sk-wrap" aria-hidden="true"><div class="skeleton sk-line"></div><div class="skeleton sk-line"></div><div class="sk-grid"><div class="skeleton sk-tile"></div><div class="skeleton sk-tile"></div><div class="skeleton sk-tile"></div></div></div><noscript><p class="muted">The diary needs JavaScript. The <a href="diary/index.html">daily diary pages</a> work without it.</p></noscript></div>
   </main>
 
   <footer id="site-footer" class="site-footer">
@@ -87,6 +87,7 @@
     <p>Built by David Adam Shirley (<a href="https://x.com/xdas83" rel="noopener">@xdas83</a>) · descriptions by Grok · <a href="https://github.com/davidadamshirley/mars-diary" rel="noopener">Open source (MIT)</a> · <a href="https://www.jpl.nasa.gov/jpl-image-use-policy" rel="noopener">JPL image use policy</a></p>
     <p class="foot-links"><a href="diary/index.html">Diary</a> <a href="science/index.html">Science</a> <a href="about.html">About</a> <a href="feed.xml">RSS</a></p>
   </footer>
+  <script src="assets/ui.js"></script>
   <noscript><p class="banner" style="position:static">Mars Diary needs JavaScript to browse the diary. The <a href="feed.xml">RSS feed</a> works without it.</p></noscript>
   <script src="assets/common.js"></script>
   <script src="assets/app.js"></script>

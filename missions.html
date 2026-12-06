@@ -46,11 +46,11 @@
     </div>
 
     <div id="m-filters" class="m-filters" aria-label="Filters"></div>
-    <p id="m-count" class="m-count">Loading missions&hellip;</p>
+    <p id="m-count" class="m-count" aria-live="polite"></p>
     <p id="m-empty" class="m-empty">No missions match these filters.</p>
 
     <div class="tl-scroll" id="m-timeline"></div>
-    <div id="m-cards" class="m-cards"></div>
+    <div id="m-cards" class="m-cards" aria-busy="true"><div class="sk-wrap" aria-hidden="true"><div class="sk-grid"><div class="skeleton sk-tile"></div><div class="skeleton sk-tile"></div><div class="skeleton sk-tile"></div></div></div><noscript><p class="muted">The missions timeline needs JavaScript to load <a href="data/missions.json">data/missions.json</a>.</p></noscript></div>
 
     <section class="m-legend" aria-labelledby="windows-title">
       <h2 id="windows-title">Launch windows</h2>
@@ -71,6 +71,7 @@
     <p>Built by David Adam Shirley (<a href="https://x.com/xdas83" rel="noopener">@xdas83</a>) · descriptions by Grok · <a href="https://github.com/davidadamshirley/mars-diary" rel="noopener">Open source (MIT)</a> · <a href="https://www.jpl.nasa.gov/jpl-image-use-policy" rel="noopener">JPL image use policy</a></p>
     <p class="foot-links"><a href="diary/index.html">Diary</a> <a href="science/index.html">Science</a> <a href="about.html">About</a> <a href="feed.xml">RSS</a></p>
   </footer>
+  <script src="assets/ui.js"></script>
   <noscript><p class="banner" style="position:static">The missions timeline needs JavaScript to load <a href="data/missions.json">data/missions.json</a>.</p></noscript>
   <script src="assets/common.js"></script>
   <script src="assets/missions.js"></script>

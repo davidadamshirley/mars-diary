@@ -11,7 +11,7 @@ function loadClient() {
   const stub = { textContent: '', className: '', appendChild() {}, setAttribute() {} };
   const window = {};
   const ctx = {
-    window, MD: { el: () => stub, ROVER_NAMES: {} }, document: { getElementById: () => stub },
+    window, MD: { el: () => stub, ROVER_NAMES: {} }, MDUI: { skeleton() {}, done() {}, error() {}, empty() {} }, document: { getElementById: () => stub },
     location: { hostname: 'localhost' }, localStorage: { getItem: () => null, setItem() {} },
     fetch: () => new Promise(() => {}), Date, Math, JSON, Array, Object, Promise, console
   };

@@ -309,3 +309,6 @@ input[type="range"] { min-height: var(--tap); }
 @media (max-width: 768px) {
   input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="button"]):not([type="submit"]), select, textarea { font-size: 16px !important; }
 }
+
+/* image page placeholder (reserves the space the photo will take, so nothing jumps) */
+.sk-image { width: 100%; aspect-ratio: 16 / 9; max-height: 70vh; border-radius: 0; }

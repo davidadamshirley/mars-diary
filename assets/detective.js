@@ -100,13 +100,13 @@
     no.addEventListener('click', function () { cast('rock', no); });
     crowdBlock(it, compare);
 
-    var m = [MD.ROVER_NAMES[it.rover] || it.rover, 'Sol ' + it.sol, MD.formatDate(it.earth_date), it.camera.replace(/_/g, ' ')].filter(Boolean).join(' · ');
+    var m = ['Sol ' + it.sol, MD.formatDate(it.earth_date), it.camera.replace(/_/g, ' ')].filter(Boolean).join(' · ');
     return el('article', { class: 'det-card', 'aria-label': 'Pick ' + rank }, [
       el('a', { class: 'det-photo', href: it.page_url, 'aria-label': 'Open this photo' }, [
         MD.lazyImg(it.image_url, 'Mars rover photo flagged by Grok: ' + it.grok_reason),
         el('span', { class: 'det-rank', text: 'Pick ' + rank })]),
       el('div', { class: 'det-body' }, [
-        el('p', { class: 'det-meta' }, [m + ' · ', el('a', { href: it.page_url, text: 'Photo page' })]),
+        el('p', { class: 'det-meta' }, [el('span', { class: 'pill pill-' + it.rover, text: MD.ROVER_NAMES[it.rover] || it.rover }), ' ' + m + ' · ', el('a', { href: it.page_url, text: 'Photo page' })]),
         el('p', { class: 'det-score' }, ['Grok\u2019s unusualness', el('b', { text: it.grok_score + '/10' })]),
         el('p', { class: 'det-reason', text: it.grok_reason }),
         el('div', { class: 'det-vote', role: 'group', 'aria-label': 'Your vote' }, [yes, no]),
@@ -142,7 +142,7 @@
       .slice(0, 15);
     boardEl.textContent = '';
     if (!rows.length) {
-      boardEl.appendChild(el('p', { class: 'muted', text: items.length ? 'No votes yet. Be the first on today\u2019s picks.' : 'The leaderboard fills once Grok\u2019s first picks arrive and people vote.' }));
+      MDUI.empty(boardEl, items.length ? 'No votes yet. Be the first on today\u2019s picks.' : 'The leaderboard fills once Grok\u2019s first picks arrive and people vote.');
       return;
     }
     var t = el('table', { class: 'det-table' });
@@ -160,6 +160,11 @@
     boardEl.appendChild(t);
   }
 
+  function load() {
+  var picksHost = document.getElementById('picks');
+  statusEl.className = 'det-note'; statusEl.textContent = '';
+  MDUI.skeleton(picksHost, { tiles: 3, lines: 2, label: 'Loading today\u2019s picks' });
+  MDUI.skeleton(boardEl, { lines: 4 });
   Promise.all([
     MD.fetchJSON('data/oddities/oddities.json'),
     fetch(API + '/api/votes', { cache: 'no-store' }).then(function (r) { if (!r.ok) throw new Error(); return r.json(); }).catch(function () { return null; })
@@ -168,11 +173,16 @@
     var v = res[1];
     if (v && v.enabled) { state.backend = true; state.votes = v.images || {}; } else { state.backend = false; }
     document.getElementById('data-count').textContent = String(state.odd.count || 0);
+    MDUI.done(picksHost); MDUI.done(boardEl);
+    picksHost.textContent = '';
     renderPicks(); renderBoard();
   }).catch(function () {
-    note('Could not load the oddities list', 'Please reload the page. The data lives at data/oddities/oddities.json.', 'warn');
+    statusEl.textContent = '';
+    MDUI.error(picksHost, 'The list of flagged photos could not be loaded. Check your connection and try again.', load, 'Picks unavailable');
     boardEl.textContent = '';
   });
+  }
+  load();
   // The download links point at the live API; static copies of Grok's columns sit next to them.
   ['dl-csv', 'dl-json'].forEach(function (id) { var a = document.getElementById(id); a.setAttribute('href', API + '/' + a.getAttribute('href')); });
 })();

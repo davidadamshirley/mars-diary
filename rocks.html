@@ -47,13 +47,13 @@
 
     <section aria-labelledby="week-title">
       <h2 id="week-title" class="rk-h">This week&rsquo;s rocks <span id="week-date" class="muted"></span></h2>
-      <div id="status" class="rk-note" role="status" aria-live="polite">Loading&hellip;</div>
-      <div id="rocks" class="rk-grid"></div>
+      <div id="status" class="rk-note" role="status" aria-live="polite"></div>
+      <div id="rocks" class="rk-grid" aria-busy="true"><div class="sk-wrap" aria-hidden="true"><div class="skeleton sk-block"></div></div></div>
     </section>
 
     <section aria-labelledby="hall-title">
       <h2 id="hall-title" class="rk-h">Favourite names so far</h2>
-      <div id="hall"><p class="muted">Loading&hellip;</p></div>
+      <div id="hall" aria-busy="true"><div class="sk-wrap" aria-hidden="true"><div class="skeleton sk-line"></div><div class="skeleton sk-line"></div></div></div>
     </section>
 
     <section aria-labelledby="rules-title" class="rk-rules">
@@ -72,6 +72,7 @@
     <p>Built by David Adam Shirley (<a href="https://x.com/xdas83" rel="noopener">@xdas83</a>) · descriptions by Grok · <a href="https://github.com/davidadamshirley/mars-diary" rel="noopener">Open source (MIT)</a> · <a href="https://www.jpl.nasa.gov/jpl-image-use-policy" rel="noopener">JPL image use policy</a></p>
     <p class="foot-links"><a href="diary/index.html">Diary</a> <a href="science/index.html">Science</a> <a href="about.html">About</a> <a href="feed.xml">RSS</a></p>
   </footer>
+  <script src="assets/ui.js"></script>
   <script src="assets/common.js"></script>
   <script src="assets/rocks.js"></script>
 </body>

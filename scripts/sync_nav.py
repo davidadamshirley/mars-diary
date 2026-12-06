@@ -288,6 +288,23 @@ def sync_footer(rel: str, text: str) -> str:
     return text[:j] + new + text[j:]
 
 
+NO_UI_PAGES = {"window.html"}     # full-screen stage with its own script; no shared helpers needed
+
+
+def sync_ui_script(rel: str, text: str) -> str:
+    """assets/ui.js (reveal, skeletons, error states) goes right after the footer so it runs before the page scripts."""
+    pre = "../" if "/" in rel else ""
+    tag = f'  <script src="{pre}assets/ui.js"></script>\n'
+    text = re.sub(r'[ \t]*<script src="(?:\.\./)?assets/ui\.js"></script>\n', "", text)
+    if rel in NO_UI_PAGES:
+        return text
+    i = text.find("</footer>")
+    if i == -1:
+        raise SystemExit(f"{rel}: no footer to anchor ui.js")
+    j = text.find("\n", i) + 1
+    return text[:j] + tag + text[j:]
+
+
 def sync_text(rel: str, text: str) -> str:
     m = HEADER_RE.search(text)
     if not m:
@@ -306,7 +323,7 @@ def sync_text(rel: str, text: str) -> str:
         text, n = CSS_LINK_RE.subn(add, text, count=1)
         if not n:
             raise SystemExit(f"{rel}: could not find the main stylesheet link")
-    return sync_footer(rel, sync_badges(rel, text))
+    return sync_ui_script(rel, sync_footer(rel, sync_badges(rel, text)))
 
 
 def main(argv=None) -> int:

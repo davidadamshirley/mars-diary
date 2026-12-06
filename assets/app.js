@@ -75,7 +75,7 @@
     var art = el('article', { class: 'sol', 'aria-labelledby': 'h-' + c.rover + '-' + c.sol });
     var head = el('header', { class: 'sol-head' }, [
       el('h3', { id: 'h-' + c.rover + '-' + c.sol }, [el('a', { href: href, text: metaLine(c.rover, c.sol, c.earth_date) })]),
-      el('p', { class: 'counts', text: c.count + (c.count === 1 ? ' image' : ' images') + ' \u00b7 ' + c.described + ' described' })]);
+      el('p', { class: 'counts' }, [el('span', { class: 'pill pill-' + c.rover, text: MD.ROVER_NAMES[c.rover] }), ' ' + c.count + (c.count === 1 ? ' image' : ' images') + ' \u00b7 ' + c.described + ' described'])]);
     art.appendChild(head);
     if (c.summary && c.summary.text) {
       art.appendChild(el('p', { class: 'summary', text: c.summary.text }));
@@ -109,13 +109,16 @@
         var batch = list.slice(shown, shown + 6); shown += batch.length;
         batch.forEach(function (it) {
           if (it.card) { grid.appendChild(renderCard(it.card)); return; }
-          var ph = el('div', { class: 'sol loading', text: 'Loading Sol ' + it.meta.sol + '…' }); grid.appendChild(ph);
-          getSol(rover, it.meta.sol).then(function (doc) { grid.replaceChild(renderCard(cardFromSolDoc(doc)), ph); })
-            .catch(function () { ph.textContent = 'Could not load Sol ' + it.meta.sol; });
+          var ph = el('div', { class: 'sol' }); MDUI.skeleton(ph, { lines: 3, tiles: 3, label: 'Loading Sol ' + it.meta.sol }); grid.appendChild(ph);
+          (function load() {
+            delete solCache[rover + '/' + it.meta.sol];
+            getSol(rover, it.meta.sol).then(function (doc) { grid.replaceChild(renderCard(cardFromSolDoc(doc)), ph); })
+              .catch(function () { MDUI.error(ph, 'Sol ' + it.meta.sol + ' could not be loaded. Check your connection and try again.', function () { MDUI.skeleton(ph, { lines: 3, tiles: 3, label: 'Loading Sol ' + it.meta.sol }); load(); }); });
+          })();
         });
         btn.hidden = shown >= list.length;
       }
-      if (!list.length) sec.appendChild(el('p', { class: 'muted', text: 'No sols match these filters.' }));
+      if (!list.length) { var em = el('div'); sec.appendChild(em); MDUI.empty(em, 'No sols for this rover match the filters. Clear the filters to see every sol.', 'No sols found'); }
       sec.appendChild(btn); btn.addEventListener('click', more); more();
       root.appendChild(sec);
     });
@@ -130,8 +133,10 @@
     var root = $('content'); root.innerHTML = '';
     if (!rover) { renderDiary(); return; }
     var sol = num(state.min);
-    root.appendChild(el('p', { class: 'loading', text: 'Loading Sol ' + sol + '…' }));
+    MDUI.skeleton(root, { lines: 2, tiles: 6, label: 'Loading Sol ' + sol });
+    delete solCache[rover + '/' + sol];
     getSol(rover, sol).then(function (doc) {
+      MDUI.done(root);
       root.innerHTML = '';
       var cams = cameraSet();
       var imgs = doc.images.filter(function (i) { return !cams || cams.has(i.camera); });
@@ -143,8 +148,9 @@
       var grid = el('div', { class: 'grid' }); root.appendChild(grid);
       imgs.forEach(function (i) { grid.appendChild(imageCard({ i: i.id, s: i.sol, c: i.camera, u: i.thumb, d: i.description ? i.description.text : '', g: i.description ? i.description.tags : [], sample: i.description && i.description.source === 'sample', pending: !i.description }, rover)); });
       $('status').textContent = imgs.length + ' images from Sol ' + sol;
-    }).catch(function () {
-      root.innerHTML = ''; root.appendChild(el('p', { class: 'muted', text: 'No saved images for Sol ' + sol + ' yet.' }));
+    }).catch(function (e) {
+      if (/HTTP 404/.test(String(e && e.message))) MDUI.empty(root, 'No saved images for Sol ' + sol + ' yet. Pick another sol or clear the filters.', 'Nothing here yet');
+      else MDUI.error(root, 'Sol ' + sol + ' could not be loaded. Check your connection and try again.', renderSol);
     });
   }
 
@@ -187,12 +193,16 @@
     render();
   }
 
-  Promise.all([MD.fetchJSON('data/index/manifest.json'), MD.fetchJSON('data/index/latest.json')]).then(function (r) {
-    manifest = r[0]; latest = r[1];
-    MD.sampleBanner(manifest);
-    init();
-  }).catch(function (e) {
-    $('content').innerHTML = '';
-    $('content').appendChild(el('p', { class: 'muted', text: 'Could not load the diary index (' + e.message + '). If you opened this file directly, serve it with: python3 -m http.server' }));
-  });
+  function boot() {
+    MDUI.skeleton($('content'), { lines: 3, tiles: 6, label: 'Loading the diary' });
+    Promise.all([MD.fetchJSON('data/index/manifest.json'), MD.fetchJSON('data/index/latest.json')]).then(function (r) {
+      manifest = r[0]; latest = r[1];
+      MD.sampleBanner(manifest);
+      MDUI.done($('content'));
+      init();
+    }).catch(function (e) {
+      MDUI.error($('content'), 'The diary index could not be loaded (' + e.message + '). If you opened this file directly, serve it with: python3 -m http.server', boot, 'Diary unavailable');
+    });
+  }
+  boot();
 })();

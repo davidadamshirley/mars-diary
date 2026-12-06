@@ -46,13 +46,13 @@
 
     <section aria-labelledby="picks-title">
       <h2 id="picks-title" class="det-h">Today&rsquo;s picks <span id="picks-date" class="muted"></span></h2>
-      <div id="status" class="det-note" role="status" aria-live="polite">Loading&hellip;</div>
-      <div id="picks" class="det-picks"></div>
+      <div id="status" class="det-note" role="status" aria-live="polite"></div>
+      <div id="picks" class="det-picks" aria-busy="true"><div class="sk-wrap" aria-hidden="true"><div class="skeleton sk-block"></div><div class="skeleton sk-line"></div></div></div>
     </section>
 
     <section aria-labelledby="board-title">
       <h2 id="board-title" class="det-h">Most-voted oddities</h2>
-      <div id="board"><p class="muted">Loading&hellip;</p></div>
+      <div id="board" aria-busy="true"><div class="sk-wrap" aria-hidden="true"><div class="skeleton sk-line"></div><div class="skeleton sk-line"></div><div class="skeleton sk-line short"></div></div></div>
     </section>
 
     <section aria-labelledby="data-title" class="det-data">
@@ -83,6 +83,7 @@
     <p>Built by David Adam Shirley (<a href="https://x.com/xdas83" rel="noopener">@xdas83</a>) · descriptions by Grok · <a href="https://github.com/davidadamshirley/mars-diary" rel="noopener">Open source (MIT)</a> · <a href="https://www.jpl.nasa.gov/jpl-image-use-policy" rel="noopener">JPL image use policy</a></p>
     <p class="foot-links"><a href="diary/index.html">Diary</a> <a href="science/index.html">Science</a> <a href="about.html">About</a> <a href="feed.xml">RSS</a></p>
   </footer>
+  <script src="assets/ui.js"></script>
   <script src="assets/common.js"></script>
   <script src="assets/detective.js"></script>
 </body>

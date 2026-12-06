@@ -6,12 +6,14 @@
   function creditFor(im) {
     return im.credit || 'NASA/JPL-Caltech';
   }
-  function fail(msg) { root.innerHTML = ''; root.appendChild(el('p', { class: 'muted', text: msg })); }
+  function fail(msg, title) { MDUI.empty(root, msg, title || 'Image not found'); }
 
   var id = new URLSearchParams(location.search).get('id');
   var parsed = MD.parseId(id);
   if (!parsed || !MD.ROVER_NAMES[parsed.rover]) { fail('No image selected. Go back to the diary and pick one.'); return; }
 
+  function load() {
+  MDUI.skeleton(root, { block: true, lines: 3, label: 'Loading image' });
   var manifestP = MD.fetchJSON('data/index/manifest.json').then(function (m) { MD.sampleBanner(m); return m; }).catch(function () { return null; });
   Promise.all([MD.fetchJSON('data/sols/' + parsed.rover + '/' + parsed.sol + '.json'), manifestP]).then(function (res) {
     var doc = res[0], manifest = res[1];
@@ -29,14 +31,14 @@
     document.getElementById('back').href = 'index.html?rover=' + im.rover + '&sol=' + im.sol;
     document.getElementById('back').textContent = '\u2190 ' + rover + ' sol ' + im.sol;
 
-    root.innerHTML = '';
+    MDUI.done(root); root.textContent = '';
     var fig = el('figure', { class: 'big' }, [
       el('img', { src: im.image_large || im.image, alt: alt, referrerpolicy: 'no-referrer', decoding: 'async' }),
       el('figcaption', { class: 'credit', text: 'Image: ' + creditFor(im) })]);
     var wrap = el('div', { class: 'image-layout' });
     var main = el('div', { class: 'desc-col' });
-    main.appendChild(el('p', { class: 'meta', text: [rover, 'Sol ' + im.sol, MD.formatDate(im.earth_date)].filter(Boolean).join(' \u00b7 ') }));
-    main.appendChild(el('h1', { class: 'sr-only', text: d ? 'Description' : 'Awaiting a description' }));
+    main.appendChild(el('p', { class: 'meta' }, [el('span', { class: 'pill pill-' + im.rover, text: rover }), ' ' + ['Sol ' + im.sol, MD.formatDate(im.earth_date)].filter(Boolean).join(' \u00b7 ') + ' ', d ? MD.provenanceBadge(d) : null]));
+    document.getElementById('img-title').textContent = d ? 'Description of ' + rover + ' image from sol ' + im.sol : rover + ' image from sol ' + im.sol + ' (awaiting a description)';
     if (d) {
       main.appendChild(el('p', { class: 'desc', text: d.text }));
       var tags = el('ul', { class: 'chips tags', 'aria-label': 'Tags' });
@@ -96,5 +98,10 @@
     if (idx < doc.images.length - 1) nav.appendChild(el('a', { class: 'btn ghost', href: MD.imageHref(doc.images[idx + 1].id), text: 'Next \u2192' }));
     wrap.appendChild(main); wrap.appendChild(side);
     root.appendChild(fig); root.appendChild(wrap); root.appendChild(nav);
-  }).catch(function () { fail('Could not load this image’s data.'); });
+  }).catch(function (e) {
+    if (/HTTP 404/.test(String(e && e.message))) fail('This sol has no saved data, so the image is not in the archive.');
+    else MDUI.error(root, 'This image’s data could not be loaded. Check your connection and try again.', load, 'Image unavailable');
+  });
+  }
+  load();
 })();

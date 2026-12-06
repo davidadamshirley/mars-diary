@@ -311,12 +311,17 @@
     }
   }
 
-  MD.fetchJSON('data/missions.json').then(function (json) {
-    data = json;
-    renderIntro();
-    refresh();
-  }).catch(function (err) {
-    $('m-count').textContent = 'Could not load the missions list.';
-    $('m-cards').appendChild(MD.el('p', { class: 'notes', text: String(err && err.message || err) }));
-  });
+  function load() {
+    MDUI.skeleton($('m-cards'), { tiles: 4, label: 'Loading missions' });
+    MD.fetchJSON('data/missions.json').then(function (json) {
+      data = json;
+      MDUI.done($('m-cards'));
+      renderIntro();
+      refresh();
+    }).catch(function (err) {
+      $('m-count').textContent = '';
+      MDUI.error($('m-cards'), 'The missions list could not be loaded (' + String(err && err.message || err) + ').', load, 'Missions unavailable');
+    });
+  }
+  load();
 })();
