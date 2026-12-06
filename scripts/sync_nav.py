@@ -8,6 +8,11 @@ The nav list lives here, once. Run after adding a page or changing the list:
 
 To add a page: append it to NAV below, create the .html file, run this script. Styles are in assets/nav.css and
 the hamburger toggle in assets/nav.js; both are linked from every page by this script.
+
+The same NAV list also drives the homepage section badges (the pill row directly under the hero photo on
+index.html). New nav destinations appear there automatically. Optional category/icon overrides live in
+BADGE_CATEGORY and BADGE_ICONS; otherwise they are inferred from the label and path. Badge styles are in
+assets/style.css (.menu-badges).
 """
 from __future__ import annotations
 
@@ -39,13 +44,140 @@ NAV = [
 CURRENT_OVERRIDE = {"index.html": None, "image.html": None, "plan/base.html": "plan/index.html", "plan/landing.html": "plan/index.html", "plan/trip.html": "plan/index.html",
                     **{f"science/{n}.html": "science/index.html" for n in ("clock", "weather", "traverse", "cameras", "seasons", "citizen")}}
 
+# Homepage badge category by target path. Missing entries are inferred by badge_category().
+BADGE_CATEGORY = {
+    "diary/index.html": "diary",
+    "map.html": "explore",
+    "globe.html": "explore",
+    "timelapse.html": "explore",
+    "rovers.html": "explore",
+    "window.html": "explore",
+    "missions.html": "missions",
+    "detective.html": "community",
+    "soundscape.html": "listen",
+    "plan/index.html": "plan",
+    "science/index.html": "science",
+    "about.html": "about",
+    "feed.xml": "about",
+}
+
+# 24x24 stroke fragments (viewBox 0 0 24 24). Keyed by a short icon id from badge_icon_key().
+BADGE_ICONS = {
+    "diary": '<path d="M7 3.5h10A1.5 1.5 0 0 1 18.5 5v14a1.5 1.5 0 0 1-1.5 1.5H8A2.5 2.5 0 0 1 5.5 18V5A1.5 1.5 0 0 1 7 3.5z"/><path d="M9 7.5h6M9 11.5h6M9 15.5h4"/>',
+    "map": '<path d="M4.5 7 9 4.5l6 2.5 4.5-2.5v13L15 20l-6-2.5-4.5 2.5z"/><path d="M9 4.5v13M15 7v13"/>',
+    "globe": '<circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4c2.6 2.8 3.8 5.5 3.8 8S14.6 17.2 12 20c-2.6-2.8-3.8-5.5-3.8-8S9.4 6.8 12 4z"/>',
+    "timelapse": '<circle cx="12" cy="12" r="8"/><path d="M12 8v4.3l3.2 1.9"/>',
+    "missions": '<path d="M12 3c3 2.2 5 6 5 10.5 0 0-2.2-.6-5-2.3C9.2 13 7 13.5 7 13.5 7 9 9 5.2 12 3z"/><path d="M10.2 14.2 7 21l3.2-1.4L12 21l1.8-1.4L17 21l-3.2-6.8"/>',
+    "detective": '<circle cx="10.5" cy="10.5" r="5.5"/><path d="m15 15 5 5"/>',
+    "window": '<rect x="3.5" y="5" width="17" height="14" rx="1.5"/><path d="M3.5 10.5h17M12 10.5V19"/>',
+    "listen": '<path d="M4.5 10h2.2L10 6.5v11L6.7 14H4.5z"/><path d="M14.2 9a3.6 3.6 0 0 1 0 6M16.8 6.4a6.6 6.6 0 0 1 0 11.2"/>',
+    "rovers": '<path d="M7 11.5h10l2 4.5H5z"/><circle cx="8.5" cy="17.5" r="1.8"/><circle cx="15.5" cy="17.5" r="1.8"/><path d="M12 11.5V8M9.5 8h5M7.5 11.5 9 7.5h2"/>',
+    "plan": '<circle cx="12" cy="12" r="3"/><path d="M12 3.5v3M12 17.5v3M3.5 12h3M17.5 12h3M6.4 6.4l2.1 2.1M15.5 15.5l2.1 2.1M17.6 6.4l-2.1 2.1M8.5 15.5l-2.1 2.1"/>',
+    "science": '<path d="M9 3.5h6M12 3.5v5L7 18.2A3.4 3.4 0 0 0 10 21.5h4a3.4 3.4 0 0 0 3-3.3L12 8.5"/><path d="M8.6 14.5h6.8"/>',
+    "about": '<circle cx="12" cy="12" r="8"/><path d="M12 11v6M12 7.2v.8"/>',
+    "rss": '<circle cx="6.2" cy="17.8" r="1.4"/><path d="M5 11.8a7 7 0 0 1 7.2 7.2M5 6.5A12.3 12.3 0 0 1 17.5 19"/>',
+    "rock": '<path d="M3.5 18.5 8 8.5l4.2 3.2L15 6.5l5.5 12z"/><path d="M8 8.5l2.5 10"/>',
+    "citizen": '<circle cx="9" cy="8" r="2.4"/><path d="M4.6 18.5v-1.3A3.9 3.9 0 0 1 8.5 13.3h1A3.9 3.9 0 0 1 13.4 17.2v1.3"/><circle cx="16.2" cy="8.6" r="2"/><path d="M13.8 18.5v-1A3.3 3.3 0 0 1 16.7 14h.4a3.3 3.3 0 0 1 3.1 3.2v1.3"/>',
+    "page": '<rect x="4" y="4" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1"/>',
+}
+
 HEADER_RE = re.compile(r'(<header class="(?:site-header[^"]*|bar)"[^>]*>)(.*?)(</header>)', re.S)
 NAV_PART_RE = re.compile(r'\s*<button class="nav-toggle".*?</button>|\s*<nav\b.*?</nav>|\s*<a class="navlink"[^>]*>.*?</a>', re.S)
 CSS_LINK_RE = re.compile(r'(?P<ind>[ \t]*)<link rel="stylesheet" href="(?P<pre>(?:\.\./)?)assets/(?:style|window)\.css">\n')
+BADGES_RE = re.compile(r'\n[ \t]*<!--site-badges:start-->.*?<!--site-badges:end-->', re.S)
+HERO_RE = re.compile(r'(<section class="hero"[^>]*>.*?</section>)', re.S)
 
 
 def pages() -> list[Path]:
     return sorted(ROOT.glob("*.html")) + sorted((ROOT / "plan").glob("*.html")) + sorted((ROOT / "science").glob("*.html")) + sorted((ROOT / "diary").glob("*.html"))
+
+
+def badge_category(label: str, target: str) -> str:
+    """Category used for badge colour. Explicit map first, then path/label heuristics for new pages."""
+    if target in BADGE_CATEGORY:
+        return BADGE_CATEGORY[target]
+    t, l = target.lower(), label.lower()
+    base = posixpath.basename(t)
+    if "citizen" in t or "citizen" in l:
+        return "community"
+    if "name-that-rock" in t or "name that rock" in l or ( "rock" in l and "name" in l):
+        return "community"
+    if t.startswith("science/") or "science" in l:
+        return "science"
+    if t.startswith("plan/") or l == "plan":
+        return "plan"
+    if "detective" in t or "detective" in l:
+        return "community"
+    if "soundscape" in t or l in ("listen", "soundscape"):
+        return "listen"
+    if "mission" in t or "mission" in l:
+        return "missions"
+    if t.startswith("diary/") or l in ("diary", "home"):
+        return "diary"
+    if l in ("about", "rss") or base in ("about.html", "feed.xml"):
+        return "about"
+    if t.startswith("map") or "globe" in t or "timelapse" in t or "rover" in t or "window" in t:
+        return "explore"
+    return "explore"
+
+
+def badge_icon_key(label: str, target: str) -> str:
+    l = label.lower().strip()
+    base = posixpath.basename(target).lower().removesuffix(".html").removesuffix(".xml")
+    aliases = {
+        "diary": "diary", "index": "diary", "home": "diary",
+        "map": "map",
+        "globe": "globe",
+        "timelapse": "timelapse",
+        "missions": "missions", "mission": "missions",
+        "detective": "detective",
+        "window": "window",
+        "listen": "listen", "soundscape": "listen",
+        "rovers": "rovers", "rover": "rovers",
+        "plan": "plan",
+        "science": "science",
+        "about": "about",
+        "rss": "rss", "feed": "rss",
+        "name that rock": "rock", "name-that-rock": "rock", "rock": "rock",
+        "citizen": "citizen", "citizen science": "citizen",
+    }
+    return aliases.get(l) or aliases.get(base) or "page"
+
+
+def badges_html() -> str:
+    """Homepage pill row, one badge per NAV entry, always as a complete start/end block."""
+    items = []
+    for label, target in NAV:
+        cat = badge_category(label, target)
+        icon = BADGE_ICONS[badge_icon_key(label, target)]
+        items.append(
+            f'<a class="menu-badge cat-{cat}" href="{target}">'
+            f'<svg class="menu-badge-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" '
+            f'fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">'
+            f"{icon}</svg><span>{label}</span></a>"
+        )
+    inner = "".join(items)
+    return (
+        "  <!--site-badges:start-->\n"
+        '  <div class="menu-badges-wrap">\n'
+        '    <nav class="menu-badges" aria-label="Sections">'
+        f"{inner}</nav>\n"
+        "  </div>\n"
+        "  <!--site-badges:end-->"
+    )
+
+
+def sync_badges(rel: str, text: str) -> str:
+    """Keep the homepage badge row in sync with NAV; strip a leftover block from any other page."""
+    if rel != "index.html":
+        return BADGES_RE.sub("", text)
+    block = badges_html()
+    if BADGES_RE.search(text):
+        return BADGES_RE.sub("\n" + block, text)
+    m = HERO_RE.search(text)
+    if not m:
+        raise SystemExit(f"{rel}: no hero section to place menu badges under")
+    return text[: m.end()] + "\n\n" + block + text[m.end() :]
 
 
 def nav_html(rel: str, indent: str) -> str:
@@ -82,7 +214,7 @@ def sync_text(rel: str, text: str) -> str:
         text, n = CSS_LINK_RE.subn(add, text, count=1)
         if not n:
             raise SystemExit(f"{rel}: could not find the main stylesheet link")
-    return text
+    return sync_badges(rel, text)
 
 
 def main(argv=None) -> int:
