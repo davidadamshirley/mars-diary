@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Name That Rock: playful nicknames for Mars rocks | Mars Diary</title>
+  <meta name="description" content="Suggest a playful, unofficial nickname for a striking Mars rock and upvote your favourites. Rocks come from archived NASA rover photos and rotate weekly.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <!--seo:start-->
+  <link rel="canonical" href="https://marsdiary.app/rocks.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mars Diary">
+  <meta property="og:title" content="Name That Rock: playful nicknames for Mars rocks | Mars Diary">
+  <meta property="og:description" content="An open, plain-English archive of NASA Perseverance and Curiosity raw rover images.">
+  <meta property="og:url" content="https://marsdiary.app/rocks.html">
+  <meta property="og:image" content="https://marsdiary.app/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="alternate" type="application/rss+xml" title="Mars Diary" href="feed.xml">
+  <!--seo:end-->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;500&family=Barlow+Condensed:wght@300;400;500&display=swap">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/nav.css">
+  <script src="assets/nav.js" defer></script>
+  <link rel="stylesheet" href="assets/rocks.css">
+  <script>document.documentElement.className="js"</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Mars Diary home">
+      <svg viewBox="0 0 32 32" width="22" height="22" aria-hidden="true"><circle cx="16" cy="16" r="14" fill="none" stroke="#fff" stroke-width="1.2"/><path d="M5 20c6-3 10 2 22-3" fill="none" stroke="#fff" stroke-width="1.2"/></svg>
+      <span>Mars Diary</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><span class="bar-line"></span><span class="bar-line"></span><span class="bar-line"></span></button>
+    <nav id="site-nav" aria-label="Main"><a href="diary/index.html">Diary</a><a href="map.html">Map</a><a href="globe.html">Globe</a><a href="timelapse.html">Timelapse</a><a href="missions.html">Missions</a><a href="detective.html">Detective</a><a href="rocks.html" aria-current="page">Rocks</a><a href="window.html">Window</a><a href="soundscape.html">Listen</a><a href="rovers.html">Rovers</a><a href="plan/index.html">Plan</a><a href="science/index.html">Science</a><a href="about.html">About</a><a href="feed.xml">RSS</a></nav>
+  </header>
+  <main id="main" class="rocks" tabindex="-1">
+    <section class="rk-hero">
+      <p class="eyebrow">Unofficial &middot; just for fun</p>
+      <h1>Name That Rock</h1>
+      <p class="rk-lede">Every week a few striking rocks from the rovers&rsquo; photo archive are up for a nickname. Suggest one, upvote the ones that make you smile, and watch the favourites rise.</p>
+      <p class="rk-unofficial" role="note"><strong>Unofficial nicknames.</strong> These names are made up by visitors for fun. NASA&rsquo;s science teams name the rocks and targets they study themselves, and nothing on this page is an official name.</p>
+    </section>
+
+    <section aria-labelledby="week-title">
+      <h2 id="week-title" class="rk-h">This week&rsquo;s rocks <span id="week-date" class="muted"></span></h2>
+      <div id="status" class="rk-note" role="status" aria-live="polite">Loading&hellip;</div>
+      <div id="rocks" class="rk-grid"></div>
+    </section>
+
+    <section aria-labelledby="hall-title">
+      <h2 id="hall-title" class="rk-h">Favourite names so far</h2>
+      <div id="hall"><p class="muted">Loading&hellip;</p></div>
+    </section>
+
+    <section aria-labelledby="rules-title" class="rk-rules">
+      <h2 id="rules-title" class="rk-h">How this works, honestly</h2>
+      <ul>
+        <li><strong>Where the rocks come from.</strong> Photos that Grok described as showing rock or layered rock, from NASA&rsquo;s raw Perseverance and Curiosity images. Where Grok gave a photo an unusualness score, higher scores go first. Each photo links to its page with the NASA/JPL-Caltech credit. The rocks rotate every Monday (UTC).</li>
+        <li><strong>Names.</strong> 2 to 30 characters: letters, numbers, spaces, apostrophes, hyphens, ! and ?. Names with swearing, slurs or links are refused, and a moderation list in the open-source repo can hide any name.</li>
+        <li><strong>Votes.</strong> One upvote per name per visitor. Suggesting a name that exists counts as an upvote for it. It is a friendly popularity contest, not a measurement, and a determined person could still stuff the ballot.</li>
+        <li><strong>Privacy.</strong> No account, cookie or tracking, and no personal data is stored. Your browser remembers which names you upvoted. The server stores only the names and vote counts; your IP address is never saved, only used briefly as a scrambled hash to limit spam.</li>
+        <li><strong>Not science.</strong> This site is not affiliated with NASA. Real findings and official names come from the mission teams at NASA/JPL.</li>
+      </ul>
+    </section>
+  </main>
+  <footer id="site-footer" class="site-footer"></footer>
+  <script src="assets/common.js"></script>
+  <script src="assets/rocks.js"></script>
+</body>
+</html>

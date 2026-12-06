@@ -32,6 +32,7 @@ NAV = [
     ("Timelapse", "timelapse.html"),
     ("Missions", "missions.html"),
     ("Detective", "detective.html"),
+    ("Rocks", "rocks.html"),
     ("Window", "window.html"),
     ("Listen", "soundscape.html"),
     ("Rovers", "rovers.html"),
