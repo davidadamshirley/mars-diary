@@ -76,9 +76,16 @@ def test_pages_feed_sitemap_and_assets():
     assert "Built by David Adam Shirley" in footer and "@xdas83" in footer
 
 
+# Narrow, documented exemption: the Landing Scout heatmap layers are derived MOLA/SWIM grids (0.5 degree cells,
+# 720x240 px, 8-bit grey+alpha) written by scripts/plan/build_landing_data.py. They are computed data, not NASA
+# photographs, and are fetched by plan/landing.html as raster layers. Only PNGs directly in this folder are exempt.
+DERIVED_GRID_DIR = Path("data/plan/landing/grid")
+
+
 def test_no_binary_images_or_secrets_in_repo():
     bad = [p for p in ROOT.rglob("*") if p.is_file() and ".git" not in p.parts and "logs" not in p.parts
-           and p.suffix.lower() in (".jpg", ".jpeg", ".png", ".gif", ".webp") and p.name != "og.png" and "docs" not in p.parts and "globe" not in p.parts and "timelapse" not in p.parts]
+           and p.suffix.lower() in (".jpg", ".jpeg", ".png", ".gif", ".webp") and p.name != "og.png" and "docs" not in p.parts and "globe" not in p.parts and "timelapse" not in p.parts
+           and p.relative_to(ROOT).parent != DERIVED_GRID_DIR]
     assert bad == []
     for p in ROOT.rglob("*"):
         if p.is_file() and p.suffix in (".py", ".js", ".md", ".yml", ".json", ".html", ".sh") and ".git" not in p.parts:
