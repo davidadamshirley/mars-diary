@@ -83,6 +83,18 @@
     return b;
   };
 
+  /* Adds a Retry button after an inline message (for pages that show errors in their own markup). */
+  MDUI.retry = function (host, fn) {
+    var old = host.parentNode.querySelector('.retry-row[data-for="' + (host.id || '') + '"]');
+    if (old) old.remove();
+    var row = el('p', 'retry-row'); row.setAttribute('data-for', host.id || '');
+    var btn = el('button', 'btn retry', 'Retry'); btn.type = 'button';
+    btn.addEventListener('click', function () { row.remove(); fn(); });
+    row.appendChild(btn);
+    host.parentNode.insertBefore(row, host.nextSibling);
+    return row;
+  };
+
   /* ---- static pages: reveal the main blocks as they scroll into view */
   var AUTO = ['.page-head', '.sci .cards > *', '.sci main > section', '.plan-cards > li', '.prose > h2', '.rv-rover', '.dy .sol', '.dy .entry', '.hover-card', '.sci .callout'];
   function auto() { if (!reduce) MDUI.reveal(document.querySelectorAll(AUTO.join(','))); }

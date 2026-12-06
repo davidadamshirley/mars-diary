@@ -70,6 +70,7 @@
       apiState = 'error';
       set('em-km', 'Unavailable'); set('em-au', '—'); set('em-light', '—'); set('em-round', '—'); set('em-rate', '—');
       set('em-note', 'JPL Horizons could not be reached just now. We do not estimate this from the Mars–Sun distance; try again later.');
+      if (window.MDUI && document.getElementById('em-note')) MDUI.retry(document.getElementById('em-note'), function () { set('em-km', 'Loading…'); set('em-note', ''); loadDistance(); });
     });
   }
 

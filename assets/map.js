@@ -12,7 +12,10 @@
   var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var $ = function (id) { return document.getElementById(id); };
   var msg = $('map-msg');
-  function showMsg(t) { msg.hidden = false; msg.textContent = t; }
+  function showMsg(t, retry) {
+    msg.hidden = false; msg.textContent = t;
+    if (retry) { var b = document.createElement('button'); b.type = 'button'; b.className = 'btn retry'; b.textContent = 'Retry'; b.addEventListener('click', retry); msg.appendChild(document.createTextNode(' ')); msg.appendChild(b); }
+  }
 
   if (!window.L || !L.markerClusterGroup) { showMsg('The map library could not be loaded. Browse the diary instead.'); return; }
 
@@ -229,6 +232,6 @@
     });
   }).catch(function () {
     $('counts').textContent = 'Map data unavailable.';
-    showMsg('Could not load the map data. Please try again later or browse the diary.');
+    showMsg('Could not load the map data. Check your connection and retry, or browse the diary.', function () { location.reload(); });
   });
 })();

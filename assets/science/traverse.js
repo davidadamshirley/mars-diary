@@ -56,7 +56,8 @@
     });
   }
 
-  ROVERS.forEach(function (r) {
+  function loadRover(r) {
+    $(r.key + '-asof').classList.remove('err');
     fetch(r.url).then(function (res) { if (!res.ok) throw new Error('HTTP ' + res.status); return res.json(); }).then(function (geo) {
       var s = summarise(geo), k = r.key;
       done[k] = s;
@@ -72,6 +73,8 @@
     }).catch(function () {
       set(r.key + '-asof', 'NASA’s waypoint file could not be loaded just now. Nothing is estimated in its place.');
       $(r.key + '-asof').classList.add('err');
+      if (window.MDUI) MDUI.retry($(r.key + '-asof').closest('p'), function () { set(r.key + '-asof', 'Loading NASA\u2019s waypoint file\u2026'); loadRover(r); });
     });
-  });
+  }
+  ROVERS.forEach(loadRover);
 })();

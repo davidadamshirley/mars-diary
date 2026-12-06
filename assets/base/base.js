@@ -494,7 +494,7 @@
         setTimeout(function () { b.textContent = 'Copy link to this base'; }, 1800);
       });
       setPoint(S.lat, S.lon, false);
-    }).catch(function (e) { msg('Could not load the Mars data: ' + e.message); });
+    }).catch(function (e) { msg('Could not load the Mars data: ' + e.message + '. Check your connection and try again.'); if (window.MDUI) MDUI.retry($('msg'), boot); });
   }
   boot();
 })();

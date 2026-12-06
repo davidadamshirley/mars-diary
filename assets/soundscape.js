@@ -118,7 +118,10 @@
       if (was) playFrom(0);
     });
     document.addEventListener('visibilitychange', function () { /* keep playing in the background on purpose: it is a drift */ });
+    function loadList() {
+    $('ss-q-note').textContent = 'Loading photos\u2026'; $('ss-start').disabled = true;
     loadPlaylist().then(function () {
+      $('ss-start').disabled = false;
       applyFilter();
       var ul = $('ss-credits');
       Object.keys(state.data.clips).forEach(function (k) {
@@ -128,9 +131,12 @@
       var q = new URLSearchParams(location.search).get('id');
       if (q) { var n = state.items.map(function (x) { return x.image.id; }).indexOf(q); if (n >= 0) $('ss-start').querySelector('small').textContent = 'Starts with the photo you chose.'; state.startAt = Math.max(0, n); }
     }).catch(function () {
-      $('ss-q-note').textContent = 'Could not load the photo list.';
+      $('ss-q-note').textContent = 'Could not load the photo list. Check your connection and try again.';
       $('ss-start').disabled = true;
+      MDUI.retry($('ss-q-note'), loadList);
     });
+    }
+    loadList();
   }
   init();
 })();

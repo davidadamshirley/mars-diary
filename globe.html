@@ -57,7 +57,7 @@
         <div class="group" role="group" aria-label="Display"><button type="button" class="chip" id="t-terrain" aria-pressed="true">Terrain</button><button type="button" class="chip" id="t-labels" aria-pressed="true">Labels</button><button type="button" class="chip" id="t-rotate" aria-pressed="true">Auto-rotate</button></div>
         <div class="range"><label for="exag">Terrain exaggeration <output id="exag-out">6&times;</output></label><input type="range" id="exag" min="1" max="20" step="1" value="6"></div>
         <p class="fine" id="exag-note">Terrain exaggerated 6&times; (real MOLA elevation)</p>
-        <p class="counts" id="counts" aria-live="polite">Loading photo data&hellip;</p>
+        <p class="counts" id="counts" aria-live="polite"><span class="skeleton sk-line short" aria-hidden="true"></span><span class="sr-only">Loading photo data</span></p>
         <ul class="legend" aria-label="Legend"><li><i class="mk mk-perseverance"></i>Perseverance</li><li><i class="mk mk-curiosity"></i>Curiosity</li><li><i class="mk mk-sample"></i>Sample text (hollow)</li><li><i class="mk-now"></i>Last known position</li></ul>
         <p class="fine" id="built"></p>
       </div>

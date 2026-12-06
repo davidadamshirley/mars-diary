@@ -26,7 +26,10 @@ const TEX = {
 };
 
 const msg = $('map-msg');
-function showMsg(t) { msg.hidden = false; msg.textContent = t; }
+function showMsg(t, retry) {
+  msg.hidden = false; msg.textContent = t;
+  if (retry) { var b = document.createElement('button'); b.type = 'button'; b.className = 'btn retry'; b.textContent = 'Retry'; b.addEventListener('click', retry); msg.appendChild(document.createTextNode(' ')); msg.appendChild(b); }
+}
 function fatal(text) {
   const l = $('g-loading'); if (l) l.hidden = true;
   msg.hidden = false; msg.textContent = '';
@@ -605,7 +608,7 @@ function start() {
     $('built').textContent = 'Positions as of data built ' + (d.generated_at || 'unknown') + '.';
     buildLocs(d.images || []);
     Object.keys(d.rovers || {}).forEach((r) => addNow(r, d.rovers[r].current));
-  }).catch((e) => { console.error('DATA', e && e.stack || e); $('counts').textContent = 'Photo data unavailable.'; showMsg('Could not load the photo data. The globe still works.'); });
+  }).catch((e) => { console.error('DATA', e && e.stack || e); $('counts').textContent = 'Photo data unavailable.'; showMsg('Could not load the photo data. The globe still works.', () => location.reload()); });
   Promise.all([texP, manP, travP, dataP]).then(() => {
     applyTerrain(); refreshPins();
     const q = params.get('image');

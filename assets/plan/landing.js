@@ -347,6 +347,9 @@
 
   function init() {
     buildLut(); wire(); initMap();
+    loadSites();
+  }
+  function loadSites() {
     var j = function (u) { return fetch(D + u).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }); };
     Promise.all([j('sites.json'), j('sources.json'), j('grok_notes.json').catch(function () { return {}; })]).then(function (r) {
       sites = r[0]; sources = r[1]; grok = r[2] || {};
@@ -358,7 +361,10 @@
       if (map) fit(null, false);
       loadGrid();
       // let the sticky header/panel settle, then allow late-arriving grok notes with no re-render needed
-    }).catch(function () { $('load-msg').textContent = 'Site data could not be loaded. Try reloading the page.'; });
+    }).catch(function () {
+      $('load-msg').hidden = false; $('load-msg').textContent = 'Site data could not be loaded. Check your connection and try again.';
+      if (window.MDUI) MDUI.retry($('load-msg'), function () { $('load-msg').textContent = 'Loading site data\u2026'; loadSites(); });
+    });
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init); else init();
 })();

@@ -71,12 +71,17 @@
     });
   }
 
+  function load() {
+    MDUI.skeleton($('tl-grid'), { tiles: 6, label: 'Loading the clips' });
+    MD.fetchJSON(DIR + 'manifest.json').then(function (m) {
+      clips = (m.clips || []).slice().sort(function (a, b) { return a.start_utc < b.start_utc ? 1 : -1; });
+      if (!clips.length) { MDUI.empty($('tl-grid'), 'No timelapse clips have been made yet. New clips appear here after the next daily batch.', 'No clips yet'); return; }
+      MDUI.done($('tl-grid'));
+      var f = $('tl-filter'); f.hidden = false;
+      f.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) { rover = b.dataset.rover; render(); } });
+      render();
+    }).catch(function () { MDUI.error($('tl-grid'), 'The clips could not be loaded. Check your connection and try again.', load, 'Clips unavailable'); });
+  }
   MD.footer();
-  MD.fetchJSON(DIR + 'manifest.json').then(function (m) {
-    clips = (m.clips || []).slice().sort(function (a, b) { return a.start_utc < b.start_utc ? 1 : -1; });
-    if (!clips.length) { $('tl-grid').innerHTML = '<p class="empty">No clips yet.</p>'; return; }
-    var f = $('tl-filter'); f.hidden = false;
-    f.addEventListener('click', function (e) { var b = e.target.closest('button'); if (b) { rover = b.dataset.rover; render(); } });
-    render();
-  }).catch(function () { $('tl-grid').innerHTML = '<p class="empty">The clips could not be loaded.</p>'; });
+  load();
 })();

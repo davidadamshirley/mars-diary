@@ -10,6 +10,8 @@
   function temp(c) { return c === null ? dash : c + ' °C (' + f(c) + ' °F)'; }
   function date(s) { var d = new Date(s + 'T00:00:00Z'); return isNaN(d) ? s : d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }); }
 
+  function load() {
+  $('w-asof').classList.remove('err');
   fetch(URL).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(function (j) {
     var soles = (j.soles || []).filter(function (s) { return num(s.sol) !== null; })
       .sort(function (a, b) { return num(b.sol) - num(a.sol); });
@@ -63,5 +65,8 @@
     set('w-asof', 'The NASA weather feed could not be loaded just now.');
     set('w-lag', 'Nothing is shown in its place. Try again later, or see NASA’s Curiosity pages linked below.');
     $('w-asof').classList.add('err');
+    if (window.MDUI) MDUI.retry($('w-lag'), function () { set('w-asof', 'Loading NASA\u2019s Curiosity weather feed\u2026'); set('w-lag', ''); load(); });
   });
+  }
+  load();
 })();
