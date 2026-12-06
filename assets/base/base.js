@@ -371,7 +371,7 @@
     var name = (PRESETS.filter(function (x) { return Math.abs(x.lat - st.lat) < 0.02 && Math.abs(x.lon - st.lon) < 0.02; })[0] || {}).name;
     var where = (name ? name + ' (' : '') + latStr(st.lat) + ', ' + lonStr(st.lon) + (name ? ')' : '');
     var sun = k.Hh >= 3.3 ? 'plenty of sunlight for Mars' : k.Hh >= 2.5 ? 'moderate sunlight' : 'weak sunlight';
-    p.push('<p><b>' + esc(where) + '</b> sits ' + fmt(st.elev) + ' m ' + (st.elev < 0 ? 'below' : 'above') + ' the Mars datum, where the air pressure averages ' + fmt(st.pressure) + ' Pa (about ' + fmt(st.pressure / 1013.25 * 100, 1) + '% of Earth sea level). It gets ' + sun + ': ' + fmt(k.Hh, 1) + ' kWh per square metre per sol on flat ground. Your ' + fmt(S.area) + ' m\u00b2 array would average ' + fmt(k.arrKw / 1000, 2) + ' MW over the year (' + esc(scenLabel(S.scen)) + ').</p>');
+    p.push('<p><b>' + esc(where) + '</b> sits ' + fmt(st.elev) + ' m ' + (st.elev < 0 ? 'below' : 'above') + ' the Mars datum, where the air pressure averages ' + fmt(st.pressure) + ' Pa (about ' + fmt(st.pressure / 101325 * 100, 1) + '% of Earth sea level). It gets ' + sun + ': ' + fmt(k.Hh, 1) + ' kWh per square metre per sol on flat ground. Your ' + fmt(S.area) + ' m\u00b2 array would average ' + fmt(k.arrKw / 1000, 2) + ' MW over the year (' + esc(scenLabel(S.scen)) + ').</p>');
     var lo = r.worstYear, dd = r.deepYear;
     p.push('<p>Dust is the main risk to power. Across the 13 Mars years on record, the worst year here (MY' + lo.y + ') delivered ' + fmt(Math.abs(lo.dAnnual) * 100, 0) + '% ' + (lo.dAnnual < 0 ? 'less' : 'more') + ' energy than a typical year, and its deepest 10-sol stretch dropped ' + fmt(Math.abs(dd.dDip) * 100, 0) + '% below a typical year\u2019s. ' + (k.yrsOver3 ? 'In ' + k.yrsOver3 + ' of the 13 years dust opacity rose above 3 here.' : 'In none of the 13 years did dust opacity reach 3 here, though storms elsewhere did.') + '</p>');
     p.push('<p>The ground ranges from about ' + fmt(k.Tmin - 273.15) + ' to ' + fmt(k.Tmax - 273.15) + ' \u00b0C' + (k.frostMax > 0.5 ? ', and carbon-dioxide frost forms in winter (up to ' + fmt(k.frostMax) + ' kg per m\u00b2)' : '') + '. This is a bare-surface estimate, a little colder than real rover measurements.</p>');
@@ -474,7 +474,7 @@
       var fill = lineChart({ x0: 0, x1: 360, y0: 0, y1: fTop, xticks: lsTicks(), xlabel: 'Season when production starts (Ls, degrees)', ylabel: 'Days to fill one ship',
         aria: 'Days to fill one ship against the season in which production starts.', series: [{ x: fx, y: fy, color: '#5be3a0', w: 2.2 }],
         marks: [{ x: S.ls0, y: (r.runSel.fillSols || 0) * C.EARTH_DAY_PER_SOL, color: '#fff', t: 'your start', anchor: S.ls0 > 270 ? 'end' : 'start', dx: S.ls0 > 270 ? -8 : 8 }] });
-      $('charts').innerHTML += chartBox('Best season to start', 'Starting just before the dusty, hazy months costs weeks. This shows the same plant started at every point in the year.', fill, '');
+      $('charts').innerHTML += chartBox('Best season to start', 'The same plant and array, started at each season of the year. Starting into the dark, dusty months is slower.', fill, '');
     }
   }
   function chartBox(t, sub, svg, leg) { return '<article class="chart"><h3>' + t + '</h3><p class="sub">' + sub + '</p>' + svg + leg + '</article>'; }
