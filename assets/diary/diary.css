@@ -1,13 +1,13 @@
 /* Mars Diary daily entries (diary/*.html) and the "latest entry" strip on the home page. Mobile first. */
 .dy { --accent: #f0864a; --ok: #b8e0b0; --warn: #ffcf8a; --card: #0b0b0b; }
-.dy main { max-width: 900px; margin: 0 auto; padding: 5.5rem var(--pad) 4rem; }
+.dy main { max-width: 900px; margin: 0 auto; padding: var(--page-top) var(--pad) 4rem; }
 .dy p { max-width: 68ch; overflow-wrap: anywhere; }
 .dy .small { font-size: .85rem; }
 .dy .crumb { font: 400 .72rem var(--body); letter-spacing: .22em; text-transform: uppercase; color: var(--muted); margin: 0 0 .6rem; }
 .dy .crumb a { display: inline-flex; align-items: center; min-height: 44px; }
 .dy .kicker { font: 400 .74rem var(--body); letter-spacing: .22em; text-transform: uppercase; color: var(--muted); margin: 1.4rem 0 .5rem; }
 .dy .headline { font-size: clamp(1.55rem, 7vw, 3rem); letter-spacing: .12em; margin: 0 0 .9rem; overflow-wrap: anywhere; }
-.dy .page-title { font-size: clamp(2rem, 9vw, 3.6rem); letter-spacing: .16em; margin: 0 0 1rem; }
+.dy .page-title { font-size: var(--fs-h1); letter-spacing: .16em; margin: 0 0 1rem; }
 .dy h2 { font-size: clamp(1.2rem, 5vw, 1.7rem); letter-spacing: .16em; margin: 0 0 .7rem; overflow-wrap: anywhere; }
 .dy h3 { font-size: .95rem; letter-spacing: .18em; margin: 1.6rem 0 .6rem; }
 .dy .lede { color: #dcdcdc; font-size: 1.05rem; margin: 0 0 1.2rem; }
@@ -15,13 +15,8 @@
 .dy .by { margin: .2rem 0 .8rem; }
 .dy .latest-flag { margin: 0 0 .4rem; }
 
-/* Badges: same vocabulary as the science pages */
-.dy .tag { display: inline-block; font: 500 .72rem var(--body); letter-spacing: .16em; text-transform: uppercase; border: 1px solid var(--line-strong);
-  border-radius: 999px; padding: .2rem .55rem; margin: 0 .35rem .35rem 0; vertical-align: middle; }
-.dy .tag.measured { border-color: var(--ok); color: var(--ok); }
-.dy .tag.stale { border-color: var(--warn); color: var(--warn); }
-.dy .tag.static { border-color: #bbb; color: #ddd; }
-.dy .tag.grok { border-color: var(--accent); color: var(--accent); }
+/* Badges: .tag uses the shared pill component (style.css) */
+.dy .tag { margin: 0 .35rem .35rem 0; vertical-align: middle; }
 
 .dy .rover-chips, .dy .tags { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; margin: .6rem 0; max-width: none; }
 .dy .chip { display: inline-flex; align-items: center; border: 1px solid var(--line); border-radius: 999px; padding: .2rem .75rem; font-size: .85rem; color: #e6e6e6; text-decoration: none; }

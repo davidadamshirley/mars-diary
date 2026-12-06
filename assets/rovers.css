@@ -1,7 +1,7 @@
 /* Meet the rovers page. Same black theme and type as style.css. */
-.rv-page { padding: 7.5rem var(--pad) 3rem; max-width: var(--max); margin: 0 auto; }
+.rv-page { padding: var(--page-top) var(--pad) 3rem; max-width: var(--max); margin: 0 auto; }
 .rv-hero { margin-bottom: 3rem; }
-.rv-hero h1 { font-size: clamp(2rem, 6vw, 3.6rem); letter-spacing: .24em; margin-bottom: 1.4rem; }
+.rv-hero h1 { font-size: var(--fs-h1); letter-spacing: .22em; margin-bottom: 1.4rem; }
 .rv-intro { max-width: 68ch; color: #dcdcdc; margin: 0 0 1.6rem; }
 .rv-jump { display: flex; flex-wrap: wrap; gap: .5rem 1.8rem; margin: 0; font: 400 .72rem var(--body); letter-spacing: .22em; text-transform: uppercase; }
 .rv-jump a { text-decoration: none; border-bottom: 1px solid var(--line); padding-bottom: .2rem; }

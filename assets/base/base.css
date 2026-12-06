@@ -1,7 +1,7 @@
 /* Mars Base Planner (plan/base.html). Builds on the site theme in ../style.css. */
 .base-page { --mars: #ff6a3d; --ice: #62d4ee; --ok: #5be3a0; --warn: #ffb347; --bad: #ff6b6b; --sun: #ffd36b; }
-.base-main { max-width: 1360px; margin: 0 auto; padding: 6rem var(--pad) 5rem; }
-.base-main h1 { font-size: clamp(2.2rem, 7vw, 4.2rem); letter-spacing: .2em; }
+.base-main { max-width: 1360px; margin: 0 auto; padding: var(--page-top) var(--pad) 5rem; }
+.base-main h1 { font-size: var(--fs-h1); letter-spacing: .22em; }
 .base-main .lede { max-width: 46rem; color: #d6d6d6; margin: 1rem 0 1.8rem; }
 .base-main .eyebrow a { text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.4); }
 .base-main h2 { font-size: 1.05rem; letter-spacing: .26em; margin: 3rem 0 1rem; }
@@ -15,11 +15,11 @@
 #bmap { position: absolute; inset: 0; background: #0b0b0b; }
 .map-tools { position: absolute; left: 10px; top: 10px; z-index: 500; display: flex; gap: .4rem; flex-wrap: wrap; max-width: calc(100% - 64px); }
 .chip, .base-main button, .base-main select, .base-main input[type=number], .base-main input[type=text] {
-  font: 400 .72rem var(--body); letter-spacing: .16em; text-transform: uppercase; color: #fff; background: rgba(0,0,0,.78); border: 1px solid var(--line); border-radius: 0; padding: .5rem .75rem; }
+  font: 400 .72rem var(--body); letter-spacing: .16em; text-transform: uppercase; color: #fff; background: rgba(0,0,0,.78); border: 1px solid var(--line); border-radius: 0; padding: .5rem .75rem; min-height: 44px; }
 .base-main button { cursor: pointer; }
 .base-main button:hover { border-color: #fff; }
 .base-main button[aria-pressed=true] { background: #fff; color: #000; border-color: #fff; }
-.base-main input[type=number], .base-main select { text-transform: none; letter-spacing: .02em; font-size: .9rem; width: 100%; }
+.base-main input[type=number], .base-main select { text-transform: none; letter-spacing: .02em; font-size: 1rem; width: 100%; min-height: 44px; }
 .base-main select option { background: #000; }
 .map-note { position: absolute; left: 10px; bottom: 6px; z-index: 500; font: 300 .72rem var(--body); color: #cfcfcf; background: rgba(0,0,0,.6); padding: .15rem .45rem; }
 .side { padding: 1.1rem 1.2rem 1.3rem; display: flex; flex-direction: column; gap: 1rem; }
@@ -34,12 +34,12 @@
 
 /* assumptions */
 .assume-wrap { border: 1px solid var(--line); margin-top: 1rem; }
-.assume-wrap > summary { cursor: pointer; padding: .9rem 1.2rem; font: 400 .72rem var(--body); letter-spacing: .22em; text-transform: uppercase; }
+.assume-wrap > summary { cursor: pointer; min-height: 44px; padding: .9rem 1.2rem; font: 400 .72rem var(--body); letter-spacing: .22em; text-transform: uppercase; }
 .assume { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr)); gap: .9rem 1.1rem; padding: .4rem 1.2rem 1.3rem; }
 .assume .grp { grid-column: 1 / -1; font: 400 .72rem var(--body); letter-spacing: .26em; text-transform: uppercase; color: var(--mars); margin-top: .6rem; border-top: 1px solid var(--line); padding-top: .8rem; }
 .assume .src { display: block; font: 300 .72rem/1.35 var(--body); letter-spacing: 0; text-transform: none; color: #8d8d8d; margin-top: .25rem; }
 .assume .chk { display: flex; align-items: center; gap: .55rem; letter-spacing: .12em; }
-.assume .chk input { width: 18px; height: 18px; margin: 0; accent-color: var(--ok); }
+.assume .chk input { margin: 0; accent-color: var(--ok); }
 
 /* narrator */
 .narr { border: 1px solid var(--line); border-left: 3px solid var(--mars); padding: 1.1rem 1.3rem; margin-top: 1.4rem; background: #070707; }
@@ -77,7 +77,7 @@
 /* tables / method */
 .method { max-width: 70rem; }
 .method details { border-top: 1px solid var(--line); padding: .2rem 0; }
-.method summary { cursor: pointer; padding: .8rem 0; font: 400 .72rem var(--body); letter-spacing: .2em; text-transform: uppercase; }
+.method summary { cursor: pointer; min-height: 44px; padding: .8rem 0; font: 400 .72rem var(--body); letter-spacing: .2em; text-transform: uppercase; }
 .method p, .method li { font-size: .92rem; line-height: 1.65; color: #d2d2d2; }
 .method code { font-size: .85em; background: #111; padding: .05rem .3rem; }
 .method table { border-collapse: collapse; width: 100%; font-size: .84rem; margin: .6rem 0 1rem; display: block; overflow-x: auto; }
@@ -85,6 +85,7 @@
 .method th:first-child, .method td:first-child { text-align: left; }
 .method th { font: 400 .72rem var(--body); letter-spacing: .18em; color: var(--muted); text-transform: uppercase; }
 .method ul { padding-left: 1.1rem; }
+.leaflet-marker-icon:has(> .pin) { display: flex; align-items: center; justify-content: center; }
 .pin { width: 16px; height: 16px; border-radius: 50%; background: var(--mars); border: 2px solid #fff; box-shadow: 0 0 0 6px rgba(255,106,61,.28); }
 
 @media (max-width: 860px) {

@@ -101,7 +101,7 @@
     animate: !reduceMotion, spiderfyDistanceMultiplier: 1.4,
     iconCreateFunction: function (c) {
       var n = c.getChildCount();
-      return L.divIcon({ html: '<span>' + n + '</span>', className: 'mk-cluster', iconSize: [34, 34] });
+      return L.divIcon({ html: '<span>' + n + '</span>', className: 'mk-cluster', iconSize: [44, 44] });
     }
   });
   var state = { perseverance: true, curiosity: true, grokOnly: false };

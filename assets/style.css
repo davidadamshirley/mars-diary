@@ -18,7 +18,7 @@
   --fs-h3: clamp(1.1rem, 2.6vw, 1.35rem); --fs-h2: clamp(1.5rem, 4.5vw, 2.4rem); --fs-h1: clamp(2rem, 6vw, 3.6rem);
   /* ---- spacing, radii, shadows */
   --sp-1: .25rem; --sp-2: .5rem; --sp-3: .75rem; --sp-4: 1rem; --sp-5: 1.5rem; --sp-6: 2.5rem; --sp-7: 4rem;
-  --pad: clamp(1.25rem, 5vw, 4rem); --max: 1360px; --header-h: 64px; --tap: 44px;
+  --pad: clamp(1.25rem, 5vw, 4rem); --max: 1360px; --header-h: 64px; --tap: 44px; --page-top: calc(var(--header-h) + 2.5rem);
   --r-sm: 4px; --r-md: 8px; --r-lg: 14px; --r-pill: 999px;
   --shadow-1: 0 1px 2px rgba(0,0,0,.5), 0 4px 14px rgba(0,0,0,.35); --shadow-2: 0 2px 4px rgba(0,0,0,.5), 0 14px 34px rgba(0,0,0,.55);
   /* ---- motion */
@@ -118,8 +118,6 @@ button.more { margin: 1rem 0 0; }
 .result .meta { font: 400 .72rem var(--body); color: var(--muted); }
 .result p { margin: .5rem 0 0; font-size: .95rem; line-height: 1.5; color: #e2e2e2; }
 
-.badge { display: inline-block; font: 400 .72rem var(--body); letter-spacing: .2em; border: 1px solid var(--line); padding: .25rem .6rem; color: #d0d0d0; margin-top: .6rem; }
-.badge-sample { border-style: dashed; color: #bbb; }
 
 /* -------------------------------------------------------- image page */
 .image-page { max-width: none; padding: 4.5rem 0 5rem; }
@@ -147,8 +145,8 @@ button.more { margin: 1rem 0 0; }
 .pager { max-width: var(--max); margin: 0 auto; padding: 2rem var(--pad) 0; display: flex; justify-content: space-between; gap: 1rem; }
 
 /* ------------------------------------------------------------- about */
-.prose { max-width: 820px; padding-top: 8rem; }
-.prose h1 { font-size: clamp(2rem, 6vw, 3.6rem); letter-spacing: .26em; margin-bottom: 2.5rem; }
+.prose { max-width: 820px; padding-top: var(--page-top); }
+.prose h1 { font-size: var(--fs-h1); letter-spacing: .22em; margin-bottom: 2.5rem; }
 .prose h2 { font: 400 .9rem var(--body); letter-spacing: .3em; margin: 3.5rem 0 1rem; padding-top: 1.6rem; border-top: 1px solid var(--line); }
 .prose p, .prose li { color: #dcdcdc; }
 .prose .pipeline { padding-left: 1.3rem; }
@@ -182,8 +180,6 @@ button.more { margin: 1rem 0 0; }
 .loc-pin i { display: block; width: 12px; height: 12px; margin: 6px; border-radius: 50%; border: 2px solid #000; box-shadow: 0 0 0 1px #fff, 0 0 10px rgba(255,255,255,.6); }
 
 /* Citizen Mars Detective badge (image pages) */
-.badge-flag { border-color: #fff; color: #fff; text-decoration: none; }
-.badge-flag:hover { background: #fff; color: #000; }
 .flag-reason { margin: .6rem 0 1.6rem; max-width: 36rem; font-size: .95rem; color: #d0d0d0; }
 
 /* -------------------------------------------------- homepage section badges
@@ -234,9 +230,9 @@ button.more { margin: 1rem 0 0; }
 
 /* ======================================================= shared components */
 /* Inner-page header: eyebrow + h1 + lede, same spacing below the fixed header everywhere. */
-.page-head { max-width: 62rem; padding: calc(var(--header-h) + var(--sp-5)) 0 var(--sp-5); margin: 0; }
+.page-head { max-width: 62rem; padding: 0 0 var(--sp-5); margin: 0; }
 .page-head .eyebrow, .page-head .crumb { margin: 0 0 var(--sp-3); color: var(--muted); }
-.page-head h1 { font-size: var(--fs-h1); letter-spacing: .22em; margin: 0 0 var(--sp-4); }
+.page-head h1, .prose h1 { font-size: var(--fs-h1); letter-spacing: .22em; margin: 0 0 var(--sp-4); }
 .page-head .lede { max-width: 62ch; color: #dcdcdc; font-size: var(--fs-lede); margin: 0; }
 
 /* Cards */
@@ -250,14 +246,19 @@ a.card-ui:hover, .card-ui.lift:hover { transform: translateY(-3px); border-color
 .btn:active, button:active { transform: translateY(1px); }
 .btn[disabled], button[disabled] { opacity: .45; cursor: not-allowed; }
 
-/* Pills: rover badges, data-kind labels, provenance labels. Colour is never the only cue: each has text. */
-.pill { --pill: var(--muted); display: inline-flex; align-items: center; gap: .4em; min-height: 24px; padding: .1rem .65rem; border: 1px solid color-mix(in srgb, var(--pill) 60%, transparent);
-  border-radius: var(--r-pill); background: color-mix(in srgb, var(--pill) 10%, #000); color: var(--pill); font: 500 var(--fs-label) var(--body); letter-spacing: .14em; text-transform: uppercase; white-space: nowrap; text-decoration: none; }
+/* Pills: rover badges, data-kind labels, provenance labels. Colour is never the only cue: each has text.
+   .pill is the component; .sci .tag / .dy .tag (generated science and diary pages) and .badge (provenance) share it. */
+.pill, .sci .tag, .dy .tag, .badge { --pill: var(--muted); display: inline-flex; align-items: center; gap: .4em; min-height: 24px; padding: .1rem .65rem; border: 1px solid color-mix(in srgb, var(--pill) 60%, transparent);
+  border-radius: var(--r-pill); background: color-mix(in srgb, var(--pill) 10%, #000); color: var(--pill); font: 500 var(--fs-label) var(--body); letter-spacing: .14em; text-transform: uppercase; white-space: nowrap; text-decoration: none; margin-top: 0; }
 .pill-perseverance { --pill: var(--rover-perseverance); } .pill-curiosity { --pill: var(--rover-curiosity); }
-.pill-measured { --pill: var(--kind-measured); } .pill-computed { --pill: var(--kind-computed); }
-.pill-modelled { --pill: var(--kind-modelled); } .pill-archive { --pill: var(--kind-archive); }
-.pill-grok { --pill: var(--kind-grok); } .pill-sample { --pill: var(--kind-sample); border-style: dashed; }
+.pill-measured, .tag.measured { --pill: var(--kind-measured); } .pill-computed, .tag.computed { --pill: var(--kind-computed); }
+.pill-modelled, .tag.modelled, .tag.ephemeris { --pill: var(--kind-modelled); } .pill-archive, .tag.archive, .tag.stale { --pill: var(--kind-archive); }
+.pill-grok, .tag.grok, .badge-ai { --pill: var(--kind-grok); } .pill-sample, .tag.static, .badge-sample { --pill: var(--kind-sample); }
+.pill-sample, .badge-sample { border-style: dashed; }
+.badge-pending { --pill: var(--muted); }
 .pill-perseverance::before, .pill-curiosity::before { content: ""; width: .55em; height: .55em; border-radius: 50%; background: currentColor; }
+.badge-flag { --pill: #fff; }
+a.badge-flag:hover { background: #fff; color: #000; }
 
 /* Loading skeletons, empty and error states */
 .skeleton { position: relative; overflow: hidden; background: var(--surface-2); border-radius: var(--r-sm); min-height: 1em; }
@@ -294,4 +295,17 @@ a.card-ui:hover, .card-ui.lift:hover { transform: translateY(-3px); border-color
   .tile img { transition: none; } a.tile:hover img, .result:hover .tile img { transform: none; }
   a.card-ui:hover, .card-ui.lift:hover, .hover-lift:hover, .btn:active, button:active { transform: none; }
   .skeleton::after { animation: none; display: none; }
+}
+
+/* ====================================================== tap targets (>=44px) */
+.brand { min-height: var(--tap); }
+.leaflet-touch .leaflet-bar a, .leaflet-bar a { width: var(--tap) !important; height: var(--tap) !important; line-height: var(--tap) !important; }
+/* the wrapping label is the 44px target */
+input[type="checkbox"], input[type="radio"] { width: 24px; height: 24px; margin: 0; accent-color: var(--ok); flex: none; }
+input[type="range"] { min-height: var(--tap); }
+.sol h3 a { display: inline-flex; align-items: center; min-height: var(--tap); }
+
+/* iOS Safari zooms the page when a focused field is under 16px */
+@media (max-width: 768px) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="button"]):not([type="submit"]), select, textarea { font-size: 16px !important; }
 }

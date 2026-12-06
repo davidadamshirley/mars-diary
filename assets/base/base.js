@@ -111,7 +111,7 @@
     baseLayers[baseKey].addTo(map);
     map.fitBounds([[-90, -180], [90, 180]]);
     marker = L.marker([S.lat, S.lon], { draggable: true, keyboard: true, title: 'Base location',
-      icon: L.divIcon({ className: '', html: '<div class="pin"></div>', iconSize: [16, 16], iconAnchor: [8, 8] }) }).addTo(map);
+      icon: L.divIcon({ className: '', html: '<div class="pin"></div>', iconSize: [44, 44], iconAnchor: [22, 22] }) }).addTo(map);
     marker.on('dragend', function () { var p = marker.getLatLng(); setPoint(p.lat, p.lng, true); });
     map.on('click', function (e) { setPoint(e.latlng.lat, e.latlng.lng, true); });
     document.querySelectorAll('[data-base]').forEach(function (b) {

@@ -1,10 +1,10 @@
 /* Mars Diary science pages (science/*.html). Mobile first; builds on assets/style.css. */
 .sci { --accent: #f0864a; --accent-2: #9fd3ff; --card: #0b0b0b; --ok: #b8e0b0; --warn: #ffcf8a; }
-.sci main { padding-top: 5.5rem; max-width: 1100px; }
+.sci main { padding-top: var(--page-top); max-width: 1100px; }
 
 .sci .crumb { font: 400 .72rem var(--body); letter-spacing: .22em; text-transform: uppercase; color: var(--muted); margin: 0 0 1rem; }
 .sci .crumb a { display: inline-flex; min-height: 44px; align-items: center; }
-.sci h1 { font-size: clamp(2rem, 9vw, 4rem); letter-spacing: .16em; margin: 0 0 1rem; }
+.sci h1 { font-size: var(--fs-h1); letter-spacing: .16em; margin: 0 0 1rem; }
 .sci h2 { font-size: clamp(1.25rem, 5vw, 1.9rem); letter-spacing: .18em; margin: 0 0 1rem; }
 .sci h3 { font-size: 1rem; letter-spacing: .18em; margin: 0 0 .6rem; }
 .sci .lede { max-width: 66ch; color: #dcdcdc; margin: 0 0 1.5rem; font-size: 1.05rem; }
@@ -28,14 +28,8 @@
 .sci .kv dt { font: 400 .72rem var(--body); letter-spacing: .16em; color: var(--muted); align-self: center; }
 .sci .kv dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
 
-/* Provenance badges */
-.sci .tag { display: inline-block; font: 500 .72rem var(--body); letter-spacing: .16em; text-transform: uppercase; border: 1px solid var(--line-strong);
-  border-radius: 999px; padding: .2rem .55rem; margin: 0 .35rem .35rem 0; vertical-align: middle; white-space: nowrap; }
-.sci .tag.measured { border-color: var(--ok); color: var(--ok); }
-.sci .tag.computed { border-color: var(--accent-2); color: var(--accent-2); }
-.sci .tag.ephemeris { border-color: #d7b6ff; color: #d7b6ff; }
-.sci .tag.archive, .sci .tag.stale { border-color: var(--warn); color: var(--warn); }
-.sci .tag.static { border-color: #bbb; color: #ddd; }
+/* Provenance badges: .tag uses the shared pill component (style.css) */
+.sci .tag { margin: 0 .35rem .35rem 0; vertical-align: middle; }
 
 .sci .callout { border-left: 2px solid var(--warn); padding: .8rem 1rem; background: rgba(255,207,138,.06); border-radius: 0 8px 8px 0; margin: 1rem 0; }
 .sci .callout p { margin: .3rem 0; }

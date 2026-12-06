@@ -86,7 +86,7 @@
   }
   function makeMarker(s) {
     var c = GROUPS[s.group].color;
-    var icon = L.divIcon({ className: 'sm-wrap', iconSize: [26, 26], iconAnchor: [13, 13], html: '<span class="sm g-' + s.group + '" style="--c:' + c + '"></span>' });
+    var icon = L.divIcon({ className: 'sm-wrap', iconSize: [44, 44], iconAnchor: [22, 22], html: '<span class="sm g-' + s.group + '" style="--c:' + c + '"></span>' });
     var m = L.marker([s.lat, s.lon], { icon: icon, title: s.name, keyboard: true, riseOnHover: true, alt: s.name });
     m.on('click', function () { select(s.id, true); });
     return m;

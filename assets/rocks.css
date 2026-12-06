@@ -1,7 +1,7 @@
 /* Name That Rock: uses the site theme from style.css. Mobile first; 44px tap targets; no horizontal scroll at 375px. */
-.rocks { padding-top: 6rem; max-width: var(--max); margin: 0 auto; padding-left: var(--pad); padding-right: var(--pad); overflow-wrap: anywhere; }
-.rk-hero { max-width: 900px; padding: 1.5rem 0 .5rem; }
-.rk-hero h1 { font-size: clamp(2rem, 8vw, 4.2rem); letter-spacing: .2em; margin-bottom: 1.2rem; }
+.rocks { padding-top: var(--page-top); max-width: var(--max); margin: 0 auto; padding-left: var(--pad); padding-right: var(--pad); overflow-wrap: anywhere; }
+.rk-hero { max-width: 900px; padding: 0 0 .5rem; }
+.rk-hero h1 { font-size: var(--fs-h1); letter-spacing: .22em; margin-bottom: 1.2rem; }
 .rk-lede { font-size: clamp(1.05rem, 2.4vw, 1.4rem); color: #e4e4e4; max-width: 44em; margin: 0 0 1.4rem; }
 .rk-unofficial { border: 1px dashed var(--line-strong); padding: 1rem 1.2rem; max-width: 46rem; margin: 0; color: #e8e8e8; font-size: .98rem; }
 .rk-unofficial strong { font: 400 .72rem var(--body); letter-spacing: .2em; text-transform: uppercase; display: block; margin-bottom: .3rem; }

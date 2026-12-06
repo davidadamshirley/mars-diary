@@ -28,6 +28,7 @@
 </head>
 <body class="win">
   <main id="stage" class="stage" aria-label="Live view from a Mars rover">
+    <h1 class="sr-only">Live Mars Window</h1>
     <div class="photo-wrap" id="photo-wrap">
       <img class="photo" id="photo-a" alt="" referrerpolicy="no-referrer" decoding="async">
       <img class="photo" id="photo-b" alt="" referrerpolicy="no-referrer" decoding="async">
@@ -86,7 +87,7 @@
       </figcaption>
     </figure>
 
-    <p class="credit" id="credit">Images: NASA/JPL-Caltech. Weather: NASA/JPL, CAB (REMS).</p>
+    <footer id="site-footer" class="site-footer compact credit">Images: NASA/JPL-Caltech. Weather: NASA/JPL, CAB (REMS). This site is not affiliated with NASA. <a href="about.html">About</a></footer>
     <p class="status" id="status" role="status"></p>
 
     <section class="about" id="about" hidden aria-labelledby="about-title">
@@ -108,9 +109,6 @@
       <p class="small">Open source: <a href="https://github.com/davidadamshirley/mars-diary" rel="noopener">github.com/davidadamshirley/mars-diary</a>. Shortcuts: T TV mode, F fullscreen, R switch rover, &larr; &rarr; photos, I this panel.</p>
     </section>
   </main>
-  <footer id="site-footer" class="site-footer compact">
-    <p>Images: NASA/JPL-Caltech · this site is not affiliated with NASA · <a href="about.html">About</a> · <a href="https://www.jpl.nasa.gov/jpl-image-use-policy" rel="noopener">Image use policy</a></p>
-  </footer>
   <noscript><p style="position:fixed;inset:auto 1rem 1rem;color:#fff">The Live Mars Window needs JavaScript.</p></noscript>
   <script src="assets/mars-time.js"></script>
   <script src="assets/window.js"></script>

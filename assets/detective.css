@@ -1,7 +1,7 @@
 /* Citizen Mars Detective: uses the site theme from style.css. */
-.detective { padding-top: 6.5rem; }
-.det-hero { max-width: 900px; padding: 2rem 0 1rem; }
-.det-hero h1 { font-size: clamp(2rem, 6.5vw, 4.2rem); letter-spacing: .22em; margin-bottom: 1.4rem; }
+.detective { padding-top: var(--page-top); }
+.det-hero { max-width: 900px; padding: 0 0 1rem; }
+.det-hero h1 { font-size: var(--fs-h1); letter-spacing: .22em; margin-bottom: 1.4rem; }
 .det-lede { font-size: clamp(1.1rem, 2.4vw, 1.4rem); color: #e4e4e4; max-width: 44em; margin: 0; }
 .det-lede em { font-style: normal; border-bottom: 1px solid var(--line-strong); }
 .det-h { font: 400 .9rem var(--body); letter-spacing: .3em; padding-top: 1.6rem; margin: 4rem 0 1.4rem; border-top: 1px solid var(--line); }

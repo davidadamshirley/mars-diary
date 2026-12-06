@@ -1,6 +1,6 @@
 /* Timelapse page. Same black theme and type as style.css. */
-.tl-page { padding-top: 7.5rem; }
-.tl-page h1 { font-size: clamp(2rem, 6vw, 3.6rem); letter-spacing: .26em; margin-bottom: 1.6rem; }
+.tl-page { padding-top: var(--page-top); }
+.tl-page h1 { font-size: var(--fs-h1); letter-spacing: .22em; margin-bottom: 1.6rem; }
 .tl-intro { max-width: 68ch; color: #dcdcdc; margin: 0 0 2rem; }
 .tl-filter { justify-content: flex-start; margin: 0 0 .5rem; }
 .tl-filter button[aria-pressed="true"] { color: #fff; border-bottom-color: #fff; }

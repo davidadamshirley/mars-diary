@@ -1,11 +1,11 @@
 /* Mars Diary: Earth to Mars trip planner (/plan/trip.html). Builds on style.css variables. */
 :root { --earth: #4aa3ff; --mars: #ff6a3d; --ok: #5be3a0; --warn: #ffb347; --bad: #ff6b6b; }
 body.trip-page { background: #000; }
-.trip-main { max-width: 1280px; margin: 0 auto; padding: 5.6rem var(--pad) 5rem; }
+.trip-main { max-width: 1280px; margin: 0 auto; padding: var(--page-top) var(--pad) 5rem; }
 .trip-intro { margin-bottom: 1.4rem; }
 .trip-intro .eyebrow { margin: 0 0 .8rem; color: var(--muted); }
 .trip-intro .eyebrow a { text-decoration: none; }
-.trip-intro h1 { font-size: clamp(2.2rem, 7vw, 4.4rem); letter-spacing: .2em; font-weight: 300; }
+.trip-intro h1 { font-size: var(--fs-h1); letter-spacing: .22em; font-weight: 300; }
 .lede { max-width: 46rem; color: #d6d6d6; margin: 1rem 0 0; }
 .trip-main h2 { font-size: 1.25rem; letter-spacing: .28em; font-weight: 300; margin: 0 0 .8rem; }
 .trip-main h3 { font: 400 .78rem var(--body); letter-spacing: .24em; color: var(--muted); margin: 1.8rem 0 .6rem; }
@@ -22,7 +22,7 @@ body.trip-page { background: #000; }
 .tof-out { font: 300 1.5rem var(--head); letter-spacing: .18em; text-transform: uppercase; margin-left: auto; padding-bottom: .4rem; }
 .controls .btn { padding: .7rem 1.2rem; min-height: 44px; }
 .presets { display: flex; flex-wrap: wrap; gap: .5rem; padding: .9rem 0 .4rem; }
-.chip, .seg button { font: 400 .72rem var(--body); letter-spacing: .16em; text-transform: uppercase; padding: .55rem .9rem; min-height: 40px; border: 1px solid var(--line); background: transparent; color: #fff; cursor: pointer; }
+.chip, .seg button { font: 400 .72rem var(--body); letter-spacing: .16em; text-transform: uppercase; padding: .55rem .9rem; min-height: 44px; border: 1px solid var(--line); background: transparent; color: #fff; cursor: pointer; }
 .chip:hover, .seg button:hover { background: #fff; color: #000; }
 .chip[aria-pressed="true"], .seg button[aria-pressed="true"] { border-color: #fff; background: rgba(255,255,255,.14); }
 .chip[aria-pressed="true"]:hover, .seg button[aria-pressed="true"]:hover { background: #fff; color: #000; }
@@ -77,7 +77,7 @@ input[type=range]:focus-visible { outline: 1px solid #fff; outline-offset: -4px;
 .bar { height: 10px; border: 1px solid var(--line); }
 .bar-labels { display: flex; justify-content: space-between; font: 400 .72rem var(--body); letter-spacing: .14em; color: var(--muted); text-transform: uppercase; margin-top: .3rem; gap: 1rem; }
 .check { display: inline-flex; align-items: center; gap: .6rem; font: 400 .72rem var(--body); letter-spacing: .12em; text-transform: uppercase; min-height: 44px; }
-.check input { width: 18px; height: 18px; accent-color: var(--ok); }
+.check input { accent-color: var(--ok); }
 
 /* ship */
 .ship-grid { display: grid; grid-template-columns: minmax(260px, 380px) 1fr; gap: 2rem; align-items: start; }

@@ -42,7 +42,7 @@ body.map-page { height: 100vh; height: 100dvh; min-height: 0; display: flex; fle
 .mk-wrap:focus-visible i, .mk-now:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
 .mk-cluster { background: rgba(10,10,10,.82); border: 1px solid rgba(255,255,255,.7); border-radius: 50%; color: #fff; text-align: center; backdrop-filter: blur(4px);
   box-shadow: 0 0 0 4px rgba(255,255,255,.1); }
-.mk-cluster span { display: block; line-height: 32px; font: 400 .8rem/32px var(--body); }
+.mk-cluster span { display: block; line-height: 42px; font: 400 .8rem/42px var(--body); }
 .marker-cluster-small, .marker-cluster-medium, .marker-cluster-large { background: none; }
 .mk-now { background: none; border: 0; }
 .mk-now i { position: absolute; inset: 5px; border-radius: 50%; border: 2px solid #fff; background: rgba(0,0,0,.4); }

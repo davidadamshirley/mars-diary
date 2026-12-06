@@ -13,13 +13,13 @@
   --today: #fff;
 }
 
-.missions-page { padding-top: 7.2rem; padding-bottom: 5rem; max-width: none; }
+.missions-page { padding-top: var(--page-top); padding-bottom: 5rem; max-width: none; }
 .missions-page .intro {
   max-width: var(--max); margin: 0 auto 2.4rem; padding: 0;
 }
 .missions-page .eyebrow { color: var(--muted); font: 400 .72rem var(--body); margin: 0 0 1rem; }
 .missions-page h1 {
-  font-size: clamp(2.2rem, 7vw, 4.2rem); letter-spacing: .22em; margin: 0 0 1.2rem;
+  font-size: var(--fs-h1); letter-spacing: .22em; margin: 0 0 1.2rem;
 }
 .missions-page .lede { max-width: 68ch; color: #dcdcdc; margin: 0; font-size: 1.05rem; }
 

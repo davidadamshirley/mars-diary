@@ -261,10 +261,9 @@ def footer_html(rel: str) -> str:
               "This site is not affiliated with NASA and is not endorsed by NASA.")
     links = " ".join(f'<a href="{posixpath.relpath(t, here)}">{l}</a>' for l, t in FOOTER_LINKS)
     if rel in COMPACT_FOOTER_PAGES:
-        return ('  <footer id="site-footer" class="site-footer compact">\n'
-                '    <p>Images: NASA/JPL-Caltech · this site is not affiliated with NASA · '
-                f'<a href="{posixpath.relpath("about.html", here)}">About</a> · <a href="https://www.jpl.nasa.gov/jpl-image-use-policy" rel="noopener">Image use policy</a></p>\n'
-                '  </footer>\n')
+        # full-screen app page: the footer is the credit line inside the stage (see .credit in assets/window.css)
+        return ('    <footer id="site-footer" class="site-footer compact credit">Images: NASA/JPL-Caltech. Weather: NASA/JPL, CAB (REMS). '
+                f'This site is not affiliated with NASA. <a href="{posixpath.relpath("about.html", here)}">About</a></footer>\n')
     return ('  <footer id="site-footer" class="site-footer">\n'
             f'    <p class="foot-credit">{credit}</p>\n'
             '    <p>Built by David Adam Shirley (<a href="https://x.com/xdas83" rel="noopener">@xdas83</a>) · descriptions by Grok · '
