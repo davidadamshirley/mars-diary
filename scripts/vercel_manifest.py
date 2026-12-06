@@ -26,7 +26,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 ROOT_FILES = {"feed.xml", "sitemap.xml", "site.json", "package.json", "package-lock.json", "vercel.json"}
-SITE_DIRS = ("assets/", "data/", "api/")
+SITE_DIRS = ("assets/", "data/", "api/", "plan/")
 SKIP_SUFFIXES = (".md", ".py", ".pyc", ".map")
 
 
