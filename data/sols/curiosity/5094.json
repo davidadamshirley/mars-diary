@@ -14,7 +14,7 @@
      "sky"
     ],
     "generated_at": "2026-12-06T05:00:26Z",
-    "label": "Sample description written for the demo \u2014 not Grok output",
+    "label": "Sample description written for the demo — not Grok output",
     "model": "n/a (written while viewing the image; not produced by the pipeline)",
     "provider": "sample",
     "quality": "ok",
@@ -44,6 +44,84 @@
    "title": "Sol 5094: Right Navigation Camera"
   },
   {
+   "camera": "NAV_RIGHT_B",
+   "caption": "This image was taken by Right Navigation Camera onboard NASA's Mars rover Curiosity on Sol 5094 (2026-12-05 03:02:59 UTC).",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-05T03:02:59.000Z",
+   "description": {
+    "features": [
+     "rocks",
+     "sky",
+     "horizon"
+    ],
+    "generated_at": "2026-12-06T06:04:21Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "rocky plain",
+     "rounded hill",
+     "hazy ridges",
+     "bright sky",
+     "gravel",
+     "landscape"
+    ],
+    "text": "A black-and-white view looks across a rocky, gravel-strewn plain toward a low, rounded hill in the middle distance. Beyond it, hazy ridges fade into a bright, washed-out sky."
+   },
+   "earth_date": "2026-12-05",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/ncam/NRB_849707380EDR_M1270468NCAM00579M_.JPG",
+   "id": "curiosity-5094-NRB_849707380EDR_M1270468NCAM00579M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/ncam/NRB_849707380EDR_M1270468NCAM00579M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/ncam/NRB_849707380EDR_M1270468NCAM00579M_.JPG",
+   "imageid": "NRB_849707380EDR_M1270468NCAM00579M_",
+   "nasa_url": "https://mars.nasa.gov/raw_images/1660553",
+   "rover": "curiosity",
+   "sol": 5094,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/ncam/NRB_849707380EDR_M1270468NCAM00579M_.JPG",
+   "title": "Sol 5094: Right Navigation Camera"
+  },
+  {
+   "camera": "NAV_RIGHT_B",
+   "caption": "This image was taken by Right Navigation Camera onboard NASA's Mars rover Curiosity on Sol 5094 (2026-12-05 03:04:13 UTC).",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-05T03:04:13.000Z",
+   "description": {
+    "features": [
+     "rocks",
+     "layered rock",
+     "sky",
+     "horizon"
+    ],
+    "generated_at": "2026-12-06T06:04:21Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "layered ridge",
+     "rocky foreground",
+     "bright sky",
+     "horizon",
+     "landscape"
+    ],
+    "text": "A low, layered ridge crosses the middle of a black-and-white landscape, with a darker band running along its face. Rocky, uneven ground fills the foreground under a bright, almost featureless sky."
+   },
+   "earth_date": "2026-12-05",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/ncam/NRB_849707453EDR_M1270468NCAM00579M_.JPG",
+   "id": "curiosity-5094-NRB_849707453EDR_M1270468NCAM00579M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/ncam/NRB_849707453EDR_M1270468NCAM00579M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/ncam/NRB_849707453EDR_M1270468NCAM00579M_.JPG",
+   "imageid": "NRB_849707453EDR_M1270468NCAM00579M_",
+   "nasa_url": "https://mars.nasa.gov/raw_images/1660555",
+   "rover": "curiosity",
+   "sol": 5094,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/ncam/NRB_849707453EDR_M1270468NCAM00579M_.JPG",
+   "title": "Sol 5094: Right Navigation Camera"
+  },
+  {
    "camera": "FHAZ_LEFT_B",
    "caption": "This image was taken by Front Hazard Avoidance Camera (Front Hazcam) onboard NASA's Mars rover Curiosity on Sol 5094 (2026-12-05 08:35:10 UTC).",
    "credit": "NASA/JPL-Caltech",
@@ -57,7 +135,7 @@
      "sky"
     ],
     "generated_at": "2026-12-06T05:00:26Z",
-    "label": "Sample description written for the demo \u2014 not Grok output",
+    "label": "Sample description written for the demo — not Grok output",
     "model": "n/a (written while viewing the image; not produced by the pipeline)",
     "provider": "sample",
     "quality": "ok",
@@ -99,7 +177,7 @@
      "sky"
     ],
     "generated_at": "2026-12-06T05:00:26Z",
-    "label": "Sample description written for the demo \u2014 not Grok output",
+    "label": "Sample description written for the demo — not Grok output",
     "model": "n/a (written while viewing the image; not produced by the pipeline)",
     "provider": "sample",
     "quality": "ok",
@@ -139,7 +217,7 @@
      "sky"
     ],
     "generated_at": "2026-12-06T05:00:26Z",
-    "label": "Sample description written for the demo \u2014 not Grok output",
+    "label": "Sample description written for the demo — not Grok output",
     "model": "n/a (written while viewing the image; not produced by the pipeline)",
     "provider": "sample",
     "quality": "dark",
@@ -179,7 +257,7 @@
      "sky"
     ],
     "generated_at": "2026-12-06T05:00:26Z",
-    "label": "Sample description written for the demo \u2014 not Grok output",
+    "label": "Sample description written for the demo — not Grok output",
     "model": "n/a (written while viewing the image; not produced by the pipeline)",
     "provider": "sample",
     "quality": "dark",
@@ -218,7 +296,7 @@
      "close-up"
     ],
     "generated_at": "2026-12-06T05:00:26Z",
-    "label": "Sample description written for the demo \u2014 not Grok output",
+    "label": "Sample description written for the demo — not Grok output",
     "model": "n/a (written while viewing the image; not produced by the pipeline)",
     "provider": "sample",
     "quality": "ok",
@@ -246,15 +324,107 @@
    "sol": 5094,
    "thumb": "https://mars.nasa.gov/msl-raw-images/msss/05094/mhli/5094MH0003120001900362C00_DXXX.jpg",
    "title": "Sol 5094: Mars Hand Lens Imager (MAHLI)"
+  },
+  {
+   "camera": "MAHLI",
+   "caption": "NASA's Mars rover Curiosity acquired this image using its Mars Hand Lens Imager (MAHLI), located on the turret at the end of the rover's robotic arm, on December 5, 2026, Sol 5094 of the Mars Science Laboratory Mission, at 13:20:43 UTC.",
+   "credit": "NASA/JPL-Caltech/MSSS",
+   "date_taken": "2026-12-05T13:20:43.000Z",
+   "description": {
+    "features": [
+     "rover hardware",
+     "close-up"
+    ],
+    "generated_at": "2026-12-06T06:04:21Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "metal mesh",
+     "sieve",
+     "sample cup",
+     "pale crumb",
+     "close-up"
+    ],
+    "text": "A downward look into a shiny cylindrical cup shows a circular woven metal mesh at the bottom. A small pale crumb of material sits on the mesh, and the inner walls catch bright radial reflections."
+   },
+   "earth_date": "2026-12-05",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/msss/05094/mhli/5094MH0003120011900363C00_DXXX.jpg",
+   "id": "curiosity-5094-5094MH0003120011900363C00_DXXX",
+   "image": "https://mars.nasa.gov/msl-raw-images/msss/05094/mhli/5094MH0003120011900363C00_DXXX.jpg",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05094/mhli/5094MH0003120011900363C00_DXXX.jpg",
+   "imageid": "5094MH0003120011900363C00_DXXX",
+   "nasa_url": "https://mars.nasa.gov/raw_images/1660831",
+   "rover": "curiosity",
+   "sol": 5094,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/msss/05094/mhli/5094MH0003120011900363C00_DXXX.jpg",
+   "title": "Sol 5094: Mars Hand Lens Imager (MAHLI)"
+  },
+  {
+   "camera": "MAHLI",
+   "caption": "NASA's Mars rover Curiosity acquired this image using its Mars Hand Lens Imager (MAHLI), located on the turret at the end of the rover's robotic arm, on December 5, 2026, Sol 5094 of the Mars Science Laboratory Mission, at 13:22:28 UTC.",
+   "credit": "NASA/JPL-Caltech/MSSS",
+   "date_taken": "2026-12-05T13:22:28.000Z",
+   "description": {
+    "features": [
+     "rover hardware",
+     "close-up"
+    ],
+    "generated_at": "2026-12-06T06:04:21Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "metal mesh",
+     "sieve",
+     "sample cup",
+     "glare",
+     "close-up"
+    ],
+    "text": "Another downward view into a cylindrical cup shows a circular metal mesh catching bright glare and faint rainbow fringes. A small pale flake and a few dark specks rest on the mesh."
+   },
+   "earth_date": "2026-12-05",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/msss/05094/mhli/5094MH0003260001900364C00_DXXX.jpg",
+   "id": "curiosity-5094-5094MH0003260001900364C00_DXXX",
+   "image": "https://mars.nasa.gov/msl-raw-images/msss/05094/mhli/5094MH0003260001900364C00_DXXX.jpg",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05094/mhli/5094MH0003260001900364C00_DXXX.jpg",
+   "imageid": "5094MH0003260001900364C00_DXXX",
+   "nasa_url": "https://mars.nasa.gov/raw_images/1660836",
+   "rover": "curiosity",
+   "sol": 5094,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/msss/05094/mhli/5094MH0003260001900364C00_DXXX.jpg",
+   "title": "Sol 5094: Mars Hand Lens Imager (MAHLI)"
+  },
+  {
+   "camera": "MAHLI",
+   "caption": "NASA's Mars rover Curiosity acquired this image using its Mars Hand Lens Imager (MAHLI), located on the turret at the end of the rover's robotic arm, on December 5, 2026, Sol 5094 of the Mars Science Laboratory Mission, at 13:24:17 UTC.",
+   "credit": "NASA/JPL-Caltech/MSSS",
+   "date_taken": "2026-12-05T13:24:17.000Z",
+   "earth_date": "2026-12-05",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/msss/05094/mhli/5094MH0003260001900365C00_DXXX.jpg",
+   "id": "curiosity-5094-5094MH0003260001900365C00_DXXX",
+   "image": "https://mars.nasa.gov/msl-raw-images/msss/05094/mhli/5094MH0003260001900365C00_DXXX.jpg",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05094/mhli/5094MH0003260001900365C00_DXXX.jpg",
+   "imageid": "5094MH0003260001900365C00_DXXX",
+   "nasa_url": "https://mars.nasa.gov/raw_images/1660834",
+   "rover": "curiosity",
+   "sol": 5094,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/msss/05094/mhli/5094MH0003260001900365C00_DXXX.jpg",
+   "title": "Sol 5094: Mars Hand Lens Imager (MAHLI)"
   }
  ],
  "rover": "curiosity",
  "sol": 5094,
  "summary": {
-  "generated_at": "2026-12-06T05:00:26Z",
-  "label": "Sample summary written for the demo \u2014 not Grok output",
-  "provider": "sample",
-  "source": "sample",
-  "text": "Curiosity looked ahead and behind. The front cameras show its arm above layered rock slabs and sand ripples, the rear cameras caught dark wheel tracks, the hand-lens camera peered into a mesh sieve, and the navigation camera shows a ridge of layered rock in the distance."
+  "generated_at": "2026-12-06T06:04:21Z",
+  "label": "Summarised by Grok",
+  "model": "grok (Grok Bot)",
+  "provider": "grok-bot",
+  "source": "ai",
+  "text": "Curiosity looked into a metal sample sieve holding a small pale crumb, then turned its navigation camera toward a rocky plain, a rounded hill and a layered ridge under a bright sky."
  }
 }
