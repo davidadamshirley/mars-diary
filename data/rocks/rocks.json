@@ -1,0 +1,236 @@
+{
+ "count": 12,
+ "note": "Unofficial fun nicknames. NASA/JPL science teams name their own targets. Images: NASA/JPL-Caltech raw images.",
+ "per_week": 3,
+ "rocks": [
+  {
+   "camera": "NAV_RIGHT_B",
+   "credit": "NASA/JPL-Caltech",
+   "description": "A low, layered ridge crosses the middle of a black-and-white landscape, with a darker band running along its face. Rocky, uneven ground fills the foreground under a bright, almost featureless sky.",
+   "earth_date": "2026-12-05",
+   "grok_score": null,
+   "id": "curiosity-5094-NRB_849707453EDR_M1270468NCAM00579M_",
+   "image_url": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/ncam/NRB_849707453EDR_M1270468NCAM00579M_.JPG",
+   "page_url": "image.html?id=curiosity-5094-NRB_849707453EDR_M1270468NCAM00579M_",
+   "rover": "curiosity",
+   "sol": 5094,
+   "tags": [
+    "layered ridge",
+    "rocky foreground",
+    "bright sky",
+    "horizon",
+    "landscape"
+   ]
+  },
+  {
+   "camera": "MAST_LEFT",
+   "credit": "NASA/JPL-Caltech/MSSS",
+   "description": "Tan, sloping ground is crossed by many thin, flat slabs of layered rock poking through the sand. Small darker stones are scattered among the pale beds.",
+   "earth_date": "2026-12-04",
+   "grok_score": null,
+   "id": "curiosity-5093-5093ML1103550011207913E01_DXXX",
+   "image_url": "https://mars.nasa.gov/msl-raw-images/msss/05093/mcam/5093ML1103550011207913E01_DXXX.jpg",
+   "page_url": "image.html?id=curiosity-5093-5093ML1103550011207913E01_DXXX",
+   "rover": "curiosity",
+   "sol": 5093,
+   "tags": [
+    "layered rock",
+    "tan slope",
+    "sand",
+    "rock slabs",
+    "stones"
+   ]
+  },
+  {
+   "camera": "MAST_LEFT",
+   "credit": "NASA/JPL-Caltech/MSSS",
+   "description": "Layered rock slabs poke through a sandy tan slope, with a smoother patch of sand curving across the lower middle. Small stones are scattered over the beds and the sandy hollow.",
+   "earth_date": "2026-12-04",
+   "grok_score": null,
+   "id": "curiosity-5093-5093ML1103550061207918E01_DXXX",
+   "image_url": "https://mars.nasa.gov/msl-raw-images/msss/05093/mcam/5093ML1103550061207918E01_DXXX.jpg",
+   "page_url": "image.html?id=curiosity-5093-5093ML1103550061207918E01_DXXX",
+   "rover": "curiosity",
+   "sol": 5093,
+   "tags": [
+    "layered rock",
+    "sand",
+    "rock slabs",
+    "sandy slope",
+    "stones"
+   ]
+  },
+  {
+   "camera": "PIXL_MCC",
+   "credit": "NASA/JPL-Caltech",
+   "description": "A close-up greyscale view shows a pale, slightly shiny rock surface pitted with irregular dark holes. Small dark specks are scattered across the uneven, worn-looking face.",
+   "earth_date": "2026-12-03",
+   "grok_score": null,
+   "id": "perseverance-2057-PCW_2057_0849590445_000ECM_N09300007775851590002075J",
+   "image_url": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/pixl/PCW_2057_0849590445_000ECM_N09300007775851590002075J01_800.jpg",
+   "page_url": "image.html?id=perseverance-2057-PCW_2057_0849590445_000ECM_N09300007775851590002075J",
+   "rover": "perseverance",
+   "sol": 2057,
+   "tags": [
+    "close-up",
+    "pitted rock",
+    "dark holes",
+    "pale surface",
+    "shiny patches"
+   ]
+  },
+  {
+   "camera": "SHERLOC_WATSON",
+   "credit": "NASA/JPL-Caltech",
+   "description": "A large pale rock filled with many small pits and darker holes fills most of the frame. Brown dusty ground is visible at the lower left, and a shadow falls across the right side.",
+   "earth_date": "2026-12-03",
+   "grok_score": null,
+   "id": "perseverance-2057-SIF_2057_0849551970_140EBY_N0930000SRLC02531_0000LMJ",
+   "image_url": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/shrlc/SIF_2057_0849551970_140EBY_N0930000SRLC02531_0000LMJ01_800.jpg",
+   "page_url": "image.html?id=perseverance-2057-SIF_2057_0849551970_140EBY_N0930000SRLC02531_0000LMJ",
+   "rover": "perseverance",
+   "sol": 2057,
+   "tags": [
+    "pitted rock",
+    "close-up",
+    "pale stone",
+    "holes",
+    "dusty ground"
+   ]
+  },
+  {
+   "camera": "MAST_RIGHT",
+   "credit": "NASA/JPL-Caltech/MSSS",
+   "description": "A close-up of a cracked, pale surface is dotted with many small pebbles and a few larger stones. The ground appears patchy, with lighter crust-like areas broken by darker cracks.",
+   "earth_date": "2026-12-04",
+   "grok_score": null,
+   "id": "curiosity-5093-5093MR1103570012602823C00_DXXX",
+   "image_url": "https://mars.nasa.gov/msl-raw-images/msss/05093/mcam/5093MR1103570012602823C00_DXXX.jpg",
+   "page_url": "image.html?id=curiosity-5093-5093MR1103570012602823C00_DXXX",
+   "rover": "curiosity",
+   "sol": 5093,
+   "tags": [
+    "pebbles",
+    "cracked surface",
+    "close-up",
+    "pale crust",
+    "stones"
+   ]
+  },
+  {
+   "camera": "CHEMCAM_RMI",
+   "credit": "NASA/JPL-Caltech/LANL/CNES/CNRS/IRAP/IAS/LPG",
+   "description": "A circular close-up of a mottled rock surface is brightly overexposed in the centre. Pale, uneven patches sit against darker speckled areas, with the corners of the frame fading to black.",
+   "earth_date": "2026-12-04",
+   "grok_score": null,
+   "id": "curiosity-5093-CR0_849615917EDR_F1270246CCAM03092M_",
+   "image_url": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/ccam/CR0_849615917EDR_F1270246CCAM03092M_.JPG",
+   "page_url": "image.html?id=curiosity-5093-CR0_849615917EDR_F1270246CCAM03092M_",
+   "rover": "curiosity",
+   "sol": 5093,
+   "tags": [
+    "close-up",
+    "mottled rock",
+    "overexposed",
+    "circular frame",
+    "pale patches"
+   ]
+  },
+  {
+   "camera": "FRONT_HAZCAM_LEFT_A",
+   "credit": "NASA/JPL-Caltech",
+   "description": "Pale, pitted rocks sit on a tan, sandy surface, including a large blocky stone in the lower left. Smaller scattered rocks and a shadowed patch appear toward the upper left.",
+   "earth_date": "2026-12-03",
+   "grok_score": null,
+   "id": "perseverance-2057-FLF_2057_0849551464_020ECM_N0930000FHAZ02008_01_090J",
+   "image_url": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/fcam/FLF_2057_0849551464_020ECM_N0930000FHAZ02008_01_090J01_800.jpg",
+   "page_url": "image.html?id=perseverance-2057-FLF_2057_0849551464_020ECM_N0930000FHAZ02008_01_090J",
+   "rover": "perseverance",
+   "sol": 2057,
+   "tags": [
+    "pitted rocks",
+    "sandy ground",
+    "pale stones",
+    "tan soil",
+    "scattered rocks"
+   ]
+  },
+  {
+   "camera": "SUPERCAM_RMI",
+   "credit": "NASA/JPL-Caltech/LANL/CNES/IRAP",
+   "description": "A circular close-up shows a rough, bumpy, tan rock surface dusted with fine grains. The edges of the frame darken into a vignette, and a few tiny bright glints appear on the uneven texture.",
+   "earth_date": "2026-12-03",
+   "grok_score": null,
+   "id": "perseverance-2057-LRF_2057_0849545664_550EBY_N0930000SCAM01057_0010I4J",
+   "image_url": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/scam/LRF_2057_0849545664_550EBY_N0930000SCAM01057_0010I4J01_800.jpg",
+   "page_url": "image.html?id=perseverance-2057-LRF_2057_0849545664_550EBY_N0930000SCAM01057_0010I4J",
+   "rover": "perseverance",
+   "sol": 2057,
+   "tags": [
+    "close-up",
+    "rough rock",
+    "circular frame",
+    "dusty surface",
+    "vignette"
+   ]
+  },
+  {
+   "camera": "NAV_RIGHT_B",
+   "credit": "NASA/JPL-Caltech",
+   "description": "A black-and-white view looks across a rocky, gravel-strewn plain toward a low, rounded hill in the middle distance. Beyond it, hazy ridges fade into a bright, washed-out sky.",
+   "earth_date": "2026-12-05",
+   "grok_score": null,
+   "id": "curiosity-5094-NRB_849707380EDR_M1270468NCAM00579M_",
+   "image_url": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/ncam/NRB_849707380EDR_M1270468NCAM00579M_.JPG",
+   "page_url": "image.html?id=curiosity-5094-NRB_849707380EDR_M1270468NCAM00579M_",
+   "rover": "curiosity",
+   "sol": 5094,
+   "tags": [
+    "rocky plain",
+    "rounded hill",
+    "hazy ridges",
+    "bright sky",
+    "gravel"
+   ]
+  },
+  {
+   "camera": "NAV_LEFT_B",
+   "credit": "NASA/JPL-Caltech",
+   "description": "A high-contrast look down at the ground shows a brightly speckled, gravelly surface. Darker patches appear near the top of the frame, and much of the scene is washed out by glare.",
+   "earth_date": "2026-12-04",
+   "grok_score": null,
+   "id": "curiosity-5093-NLB_849621650EDR_D1270252TRAV01536M_",
+   "image_url": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05093/opgs/edr/ncam/NLB_849621650EDR_D1270252TRAV01536M_.JPG",
+   "page_url": "image.html?id=curiosity-5093-NLB_849621650EDR_D1270252TRAV01536M_",
+   "rover": "curiosity",
+   "sol": 5093,
+   "tags": [
+    "gravel",
+    "glare",
+    "high contrast",
+    "ground",
+    "dark patches"
+   ]
+  },
+  {
+   "camera": "NAVCAM_LEFT",
+   "credit": "NASA/JPL-Caltech",
+   "description": "A gently sloping dusty plain is scattered with many small and medium rocks. The ground curves slightly toward a sliver of dark sky in the upper right.",
+   "earth_date": "2026-12-03",
+   "grok_score": null,
+   "id": "perseverance-2057-NLF_2057_0849550833_800ECM_N0930000NCAM00347_04_195J",
+   "image_url": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/ncam/NLF_2057_0849550833_800ECM_N0930000NCAM00347_04_195J01_800.jpg",
+   "page_url": "image.html?id=perseverance-2057-NLF_2057_0849550833_800ECM_N0930000NCAM00347_04_195J",
+   "rover": "perseverance",
+   "sol": 2057,
+   "tags": [
+    "rocky plain",
+    "dusty slope",
+    "scattered stones",
+    "sky",
+    "tan ground"
+   ]
+  }
+ ],
+ "schema": 1
+}

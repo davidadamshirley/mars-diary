@@ -15,7 +15,7 @@ from xml.sax.saxutils import escape
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from mdlib import oddities  # noqa: E402
+from mdlib import oddities, rocks  # noqa: E402
 from mdlib.cameras import ROVERS, camera_long_name, camera_name, provenance_label  # noqa: E402
 from mdlib import mapdata  # noqa: E402
 from mdlib import diary_extras  # noqa: E402
@@ -119,6 +119,7 @@ def build(root: Path, *, now: str | None = None) -> dict:
     write_json(idx / "latest.json", latest)
     mapdata.build_map(root, now=now)
     oddities.build(root)
+    rocks.build(root)
     site = load_site(root)
     (root / "feed.xml").write_text(build_feed(feed_items, site, now), encoding="utf-8")
     if os.environ.get("NO_MAP_FETCH") != "1":
@@ -177,7 +178,7 @@ def build_sitemap(images: list, site: dict, now: str, diary_days: list | None = 
     base = site["base_url"]
     day = now[:10]
     urls = [(base, day), (base + "about.html", day), (base + "map.html", day), (base + "globe.html", day), (base + "missions.html", day), (base + "timelapse.html", day),
-            (base + "detective.html", day), (base + "window.html", day), (base + "soundscape.html", day), (base + "plan/trip.html", day), (base + "plan/base.html", day), (base + "rovers.html", day)]
+            (base + "detective.html", day), (base + "rocks.html", day), (base + "window.html", day), (base + "soundscape.html", day), (base + "plan/trip.html", day), (base + "plan/base.html", day), (base + "rovers.html", day)]
     urls += [(base + "science/" + p, day) for p in ("", "clock.html", "weather.html", "traverse.html", "cameras.html", "seasons.html", "citizen.html")]
     if diary_days:
         urls.append((base + "diary/", diary_days[-1]))
@@ -201,6 +202,7 @@ PAGES = {"index.html": ("Mars Diary: what the Mars rovers saw today", ""),
          "missions.html": ("Future Mars missions | Mars Diary", "missions.html"),
          "timelapse.html": ("Timelapse: rover's-eye drives | Mars Diary", "timelapse.html"),
          "detective.html": ("Citizen Mars Detective: Grok's oddest Mars photos | Mars Diary", "detective.html"),
+         "rocks.html": ("Name That Rock: playful nicknames for Mars rocks | Mars Diary", "rocks.html"),
          "window.html": ("Live Mars Window: what is outside the rover right now | Mars Diary", "window.html"),
          "soundscape.html": ("Mars Soundscape | Mars Diary", "soundscape.html"),
          "rovers.html": ("Meet the rovers: 3D Perseverance and Curiosity | Mars Diary", "rovers.html"),
