@@ -94,6 +94,50 @@
    "title": "Sol 5095: Chemistry & Camera (ChemCam)"
   },
   {
+   "camera": "MAST_RIGHT",
+   "caption": "This image was taken by Mast Camera (Mastcam) onboard NASA's Mars rover Curiosity on Sol 5095 (2026-12-06 03:06:32 UTC).",
+   "credit": "NASA/JPL-Caltech/MSSS",
+   "date_taken": "2026-12-06T03:06:32.000Z",
+   "description": {
+    "features": [
+     "rocks",
+     "shadow"
+    ],
+    "generated_at": "2026-12-07T21:27:04Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "A lone angular rock stands out on an even pebble-covered surface.",
+    "oddity_score": 3,
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "angular rock",
+     "pebbles",
+     "grit",
+     "flat ground",
+     "pale patches"
+    ],
+    "text": "A single angular rock sits on a flat surface densely covered with small pale pebbles and grit. The rock casts a short shadow, and paler patches of bedrock show through in places."
+   },
+   "earth_date": "2026-12-06",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/msss/05095/mcam/5095MR1103680002602860C00_DXXX.jpg",
+   "id": "curiosity-5095-5095MR1103680002602860C00_DXXX",
+   "image": "https://mars.nasa.gov/msl-raw-images/msss/05095/mcam/5095MR1103680002602860C00_DXXX.jpg",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05095/mcam/5095MR1103680002602860C00_DXXX.jpg",
+   "imageid": "5095MR1103680002602860C00_DXXX",
+   "loc": {
+    "lat": -4.827608,
+    "lon": 137.388412,
+    "q": "approx"
+   },
+   "nasa_url": "https://mars.nasa.gov/raw_images/1661227",
+   "rover": "curiosity",
+   "sol": 5095,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/msss/05095/mcam/5095MR1103680002602860C00_DXXX.jpg",
+   "title": "Sol 5095: Mast Camera (Mastcam)"
+  },
+  {
    "camera": "NAV_RIGHT_B",
    "caption": "This image was taken by Right Navigation Camera onboard NASA's Mars rover Curiosity on Sol 5095 (2026-12-06 03:07:37 UTC).",
    "credit": "NASA/JPL-Caltech",
@@ -139,6 +183,30 @@
    "site": 127,
    "sol": 5095,
    "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05095/opgs/edr/ncam/NRB_849794056EDR_S1270468NCAM00594M_.JPG",
+   "title": "Sol 5095: Right Navigation Camera"
+  },
+  {
+   "camera": "NAV_RIGHT_B",
+   "caption": "This image was taken by Right Navigation Camera onboard NASA's Mars rover Curiosity on Sol 5095 (2026-12-06 03:07:49 UTC).",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-06T03:07:49.000Z",
+   "drive": 468,
+   "earth_date": "2026-12-06",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05095/opgs/edr/ncam/NRB_849794069EDR_S1270468NCAM00594M_.JPG",
+   "id": "curiosity-5095-NRB_849794069EDR_S1270468NCAM00594M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05095/opgs/edr/ncam/NRB_849794069EDR_S1270468NCAM00594M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05095/opgs/edr/ncam/NRB_849794069EDR_S1270468NCAM00594M_.JPG",
+   "imageid": "NRB_849794069EDR_S1270468NCAM00594M_",
+   "loc": {
+    "lat": -4.827608,
+    "lon": 137.388412,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/raw_images/1661095",
+   "rover": "curiosity",
+   "site": 127,
+   "sol": 5095,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05095/opgs/edr/ncam/NRB_849794069EDR_S1270468NCAM00594M_.JPG",
    "title": "Sol 5095: Right Navigation Camera"
   },
   {
@@ -191,6 +259,30 @@
   },
   {
    "camera": "NAV_RIGHT_B",
+   "caption": "This image was taken by Right Navigation Camera onboard NASA's Mars rover Curiosity on Sol 5095 (2026-12-06 03:12:16 UTC).",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-06T03:12:16.000Z",
+   "drive": 468,
+   "earth_date": "2026-12-06",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05095/opgs/edr/ncam/NRB_849794335EDR_S1270468NCAM00594M_.JPG",
+   "id": "curiosity-5095-NRB_849794335EDR_S1270468NCAM00594M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05095/opgs/edr/ncam/NRB_849794335EDR_S1270468NCAM00594M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05095/opgs/edr/ncam/NRB_849794335EDR_S1270468NCAM00594M_.JPG",
+   "imageid": "NRB_849794335EDR_S1270468NCAM00594M_",
+   "loc": {
+    "lat": -4.827608,
+    "lon": 137.388412,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/raw_images/1661106",
+   "rover": "curiosity",
+   "site": 127,
+   "sol": 5095,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05095/opgs/edr/ncam/NRB_849794335EDR_S1270468NCAM00594M_.JPG",
+   "title": "Sol 5095: Right Navigation Camera"
+  },
+  {
+   "camera": "NAV_RIGHT_B",
    "caption": "This image was taken by Right Navigation Camera onboard NASA's Mars rover Curiosity on Sol 5095 (2026-12-06 03:15:24 UTC).",
    "credit": "NASA/JPL-Caltech",
    "date_taken": "2026-12-06T03:15:24.000Z",
@@ -211,6 +303,30 @@
    "site": 127,
    "sol": 5095,
    "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05095/opgs/edr/ncam/NRB_849794524EDR_S1270468NCAM00594M_.JPG",
+   "title": "Sol 5095: Right Navigation Camera"
+  },
+  {
+   "camera": "NAV_RIGHT_B",
+   "caption": "This image was taken by Right Navigation Camera onboard NASA's Mars rover Curiosity on Sol 5095 (2026-12-06 03:15:37 UTC).",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-06T03:15:37.000Z",
+   "drive": 468,
+   "earth_date": "2026-12-06",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05095/opgs/edr/ncam/NRB_849794537EDR_S1270468NCAM00594M_.JPG",
+   "id": "curiosity-5095-NRB_849794537EDR_S1270468NCAM00594M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05095/opgs/edr/ncam/NRB_849794537EDR_S1270468NCAM00594M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05095/opgs/edr/ncam/NRB_849794537EDR_S1270468NCAM00594M_.JPG",
+   "imageid": "NRB_849794537EDR_S1270468NCAM00594M_",
+   "loc": {
+    "lat": -4.827608,
+    "lon": 137.388412,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/raw_images/1661117",
+   "rover": "curiosity",
+   "site": 127,
+   "sol": 5095,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05095/opgs/edr/ncam/NRB_849794537EDR_S1270468NCAM00594M_.JPG",
    "title": "Sol 5095: Right Navigation Camera"
   },
   {
@@ -283,6 +399,30 @@
    "site": 127,
    "sol": 5095,
    "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05095/opgs/edr/ncam/NRB_849794714EDR_S1270468NCAM00593M_.JPG",
+   "title": "Sol 5095: Right Navigation Camera"
+  },
+  {
+   "camera": "NAV_RIGHT_B",
+   "caption": "This image was taken by Right Navigation Camera onboard NASA's Mars rover Curiosity on Sol 5095 (2026-12-06 03:18:48 UTC).",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-06T03:18:48.000Z",
+   "drive": 468,
+   "earth_date": "2026-12-06",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05095/opgs/edr/ncam/NRB_849794727EDR_S1270468NCAM00593M_.JPG",
+   "id": "curiosity-5095-NRB_849794727EDR_S1270468NCAM00593M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05095/opgs/edr/ncam/NRB_849794727EDR_S1270468NCAM00593M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05095/opgs/edr/ncam/NRB_849794727EDR_S1270468NCAM00593M_.JPG",
+   "imageid": "NRB_849794727EDR_S1270468NCAM00593M_",
+   "loc": {
+    "lat": -4.827608,
+    "lon": 137.388412,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/raw_images/1661129",
+   "rover": "curiosity",
+   "site": 127,
+   "sol": 5095,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05095/opgs/edr/ncam/NRB_849794727EDR_S1270468NCAM00593M_.JPG",
    "title": "Sol 5095: Right Navigation Camera"
   },
   {
