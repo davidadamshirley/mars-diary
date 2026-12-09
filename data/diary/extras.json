@@ -937,10 +937,10 @@
    "url": "https://science.nasa.gov/blog/sols-4507-4508-just-keep-driving/"
   }
  ],
- "fetched_at": "2026-12-09T08:24:18Z",
+ "fetched_at": "2026-12-09T21:24:47Z",
  "traverse": {
   "curiosity": {
-   "last_sol": 5093,
+   "last_sol": 5096,
    "per_sol": {
     "4893": {
      "dist_m": 8.39,
@@ -1129,13 +1129,17 @@
     "5093": {
      "dist_m": 31.71,
      "drives": 1
+    },
+    "5096": {
+     "dist_m": 31.11,
+     "drives": 1
     }
    },
    "source": "https://mars.nasa.gov/mmgis-maps/MSL/Layers/json/MSL_waypoints.json",
-   "total_km": 38.43
+   "total_km": 38.46
   },
   "perseverance": {
-   "last_sol": 2060,
+   "last_sol": 2063,
    "per_sol": {
     "1825": {
      "dist_m": 3.26,
@@ -1310,7 +1314,11 @@
      "drives": 1
     },
     "2060": {
-     "dist_m": 32.97,
+     "dist_m": 32.93,
+     "drives": 1
+    },
+    "2063": {
+     "dist_m": 0.22,
      "drives": 1
     }
    },

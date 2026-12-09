@@ -233,12 +233,40 @@
    "caption": "This image was taken by Mast Camera (Mastcam) onboard NASA's Mars rover Curiosity on Sol 5094 (2026-12-05 03:09:01 UTC).",
    "credit": "NASA/JPL-Caltech/MSSS",
    "date_taken": "2026-12-05T03:09:01.000Z",
+   "description": {
+    "features": [
+     "layered rock",
+     "rocks",
+     "sky"
+    ],
+    "generated_at": "2026-12-09T21:24:43Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Clear banded layers on a slope; striking but typical for this terrain.",
+    "oddity_score": 3,
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "layered rock",
+     "banded slope",
+     "ledges",
+     "rubble",
+     "grayscale"
+    ],
+    "text": "A grayscale view shows banded rock layers sloping across the frame under a pale, empty sky. Dark ledges run diagonally, with lighter, rubble-strewn ground below them and a few white patches at the bottom."
+   },
    "earth_date": "2026-12-05",
    "full_res": "https://mars.nasa.gov/msl-raw-images/msss/05094/mcam/5094MR1103610022602835C00_DXXX.jpg",
    "id": "curiosity-5094-5094MR1103610022602835C00_DXXX",
    "image": "https://mars.nasa.gov/msl-raw-images/msss/05094/mcam/5094MR1103610022602835C00_DXXX.jpg",
    "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05094/mcam/5094MR1103610022602835C00_DXXX.jpg",
    "imageid": "5094MR1103610022602835C00_DXXX",
+   "loc": {
+    "lat": -4.827608,
+    "lon": 137.388412,
+    "q": "approx"
+   },
    "nasa_url": "https://mars.nasa.gov/raw_images/1660886",
    "rover": "curiosity",
    "sol": 5094,

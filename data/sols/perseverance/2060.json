@@ -154,6 +154,30 @@
    "date_taken": "2026-12-06T09:15:00.003",
    "drive": 226,
    "earth_date": "2026-12-06",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NLF_2060_0849818957_522ECM_N0930226NCAM00709_01_090J01.png",
+   "id": "perseverance-2060-NLF_2060_0849818957_522ECM_N0930226NCAM00709_01_090J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NLF_2060_0849818957_522ECM_N0930226NCAM00709_01_090J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NLF_2060_0849818957_522ECM_N0930226NCAM00709_01_090J01_1200.jpg",
+   "imageid": "NLF_2060_0849818957_522ECM_N0930226NCAM00709_01_090J",
+   "loc": {
+    "lat": 18.435552,
+    "lon": 77.232747,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NLF_2060_0849818957_522ECM_N0930226NCAM00709_01_090J",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2060,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NLF_2060_0849818957_522ECM_N0930226NCAM00709_01_090J01_320.jpg",
+   "title": "Mars Perseverance Sol 2060: Left Navigation Camera (Navcam)"
+  },
+  {
+   "camera": "NAVCAM_LEFT",
+   "caption": "NASA's Mars Perseverance rover acquired this image using its onboard Left Navigation Camera (Navcam). The camera is located high on the rover's mast and aids in driving. This image was acquired on Dec. 6, 2026 (Sol 2060) at the local mean solar time of 13:18:42.",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-06T09:15:00.003",
+   "drive": 226,
+   "earth_date": "2026-12-06",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NLF_2060_0849818957_522ECM_N0930226NCAM00709_09_090J01.png",
    "id": "perseverance-2060-NLF_2060_0849818957_522ECM_N0930226NCAM00709_09_090J",
    "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NLF_2060_0849818957_522ECM_N0930226NCAM00709_09_090J01_800.jpg",
@@ -170,6 +194,30 @@
    "sol": 2060,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NLF_2060_0849818957_522ECM_N0930226NCAM00709_09_090J01_320.jpg",
    "title": "Mars Perseverance Sol 2060: Left Navigation Camera (Navcam)"
+  },
+  {
+   "camera": "NAVCAM_RIGHT",
+   "caption": "NASA's Mars Perseverance rover acquired this image using its onboard Right Navigation Camera (Navcam). The camera is located high on the rover's mast and aids in driving. This image was acquired on Dec. 6, 2026 (Sol 2060) at the local mean solar time of 13:18:42.",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-06T09:15:00.028",
+   "drive": 226,
+   "earth_date": "2026-12-06",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NRF_2060_0849818957_522ECM_N0930226NCAM00709_01_090J01.png",
+   "id": "perseverance-2060-NRF_2060_0849818957_522ECM_N0930226NCAM00709_01_090J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NRF_2060_0849818957_522ECM_N0930226NCAM00709_01_090J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NRF_2060_0849818957_522ECM_N0930226NCAM00709_01_090J01_1200.jpg",
+   "imageid": "NRF_2060_0849818957_522ECM_N0930226NCAM00709_01_090J",
+   "loc": {
+    "lat": 18.435552,
+    "lon": 77.232747,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NRF_2060_0849818957_522ECM_N0930226NCAM00709_01_090J",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2060,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NRF_2060_0849818957_522ECM_N0930226NCAM00709_01_090J01_320.jpg",
+   "title": "Mars Perseverance Sol 2060: Right Navigation Camera (Navcam)"
   },
   {
    "camera": "NAVCAM_RIGHT",
@@ -248,6 +296,30 @@
    "date_taken": "2026-12-06T09:19:27.028",
    "drive": 226,
    "earth_date": "2026-12-06",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FLF_2060_0849819224_566ECM_N0930226FHAZ02008_02_090J01.png",
+   "id": "perseverance-2060-FLF_2060_0849819224_566ECM_N0930226FHAZ02008_02_090J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FLF_2060_0849819224_566ECM_N0930226FHAZ02008_02_090J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FLF_2060_0849819224_566ECM_N0930226FHAZ02008_02_090J01_1200.jpg",
+   "imageid": "FLF_2060_0849819224_566ECM_N0930226FHAZ02008_02_090J",
+   "loc": {
+    "lat": 18.435552,
+    "lon": 77.232747,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FLF_2060_0849819224_566ECM_N0930226FHAZ02008_02_090J",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2060,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FLF_2060_0849819224_566ECM_N0930226FHAZ02008_02_090J01_320.jpg",
+   "title": "Mars Perseverance Sol 2060: Front Left Hazard Avoidance Camera (Hazcam)"
+  },
+  {
+   "camera": "FRONT_HAZCAM_LEFT_A",
+   "caption": "NASA's Mars Perseverance rover acquired this image of the area in front of it using its onboard Front Left Hazard Avoidance Camera A. This image was acquired on Dec. 6, 2026 (Sol 2060) at the local mean solar time of 13:23:02.",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-06T09:19:27.028",
+   "drive": 226,
+   "earth_date": "2026-12-06",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FLF_2060_0849819224_566ECM_N0930226FHAZ02008_04_090J01.png",
    "id": "perseverance-2060-FLF_2060_0849819224_566ECM_N0930226FHAZ02008_04_090J",
    "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FLF_2060_0849819224_566ECM_N0930226FHAZ02008_04_090J01_800.jpg",
@@ -263,6 +335,30 @@
    "site": 93,
    "sol": 2060,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FLF_2060_0849819224_566ECM_N0930226FHAZ02008_04_090J01_320.jpg",
+   "title": "Mars Perseverance Sol 2060: Front Left Hazard Avoidance Camera (Hazcam)"
+  },
+  {
+   "camera": "FRONT_HAZCAM_LEFT_A",
+   "caption": "NASA's Mars Perseverance rover acquired this image of the area in front of it using its onboard Front Left Hazard Avoidance Camera A. This image was acquired on Dec. 6, 2026 (Sol 2060) at the local mean solar time of 13:23:02.",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-06T09:19:27.028",
+   "drive": 226,
+   "earth_date": "2026-12-06",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FLF_2060_0849819224_566ECM_N0930226FHAZ02008_05_090J01.png",
+   "id": "perseverance-2060-FLF_2060_0849819224_566ECM_N0930226FHAZ02008_05_090J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FLF_2060_0849819224_566ECM_N0930226FHAZ02008_05_090J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FLF_2060_0849819224_566ECM_N0930226FHAZ02008_05_090J01_1200.jpg",
+   "imageid": "FLF_2060_0849819224_566ECM_N0930226FHAZ02008_05_090J",
+   "loc": {
+    "lat": 18.435552,
+    "lon": 77.232747,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FLF_2060_0849819224_566ECM_N0930226FHAZ02008_05_090J",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2060,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FLF_2060_0849819224_566ECM_N0930226FHAZ02008_05_090J01_320.jpg",
    "title": "Mars Perseverance Sol 2060: Front Left Hazard Avoidance Camera (Hazcam)"
   },
   {
@@ -296,6 +392,30 @@
    "date_taken": "2026-12-06T09:19:27.028",
    "drive": 226,
    "earth_date": "2026-12-06",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FLF_2060_0849819224_566ECM_N0930226FHAZ02008_08_090J01.png",
+   "id": "perseverance-2060-FLF_2060_0849819224_566ECM_N0930226FHAZ02008_08_090J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FLF_2060_0849819224_566ECM_N0930226FHAZ02008_08_090J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FLF_2060_0849819224_566ECM_N0930226FHAZ02008_08_090J01_1200.jpg",
+   "imageid": "FLF_2060_0849819224_566ECM_N0930226FHAZ02008_08_090J",
+   "loc": {
+    "lat": 18.435552,
+    "lon": 77.232747,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FLF_2060_0849819224_566ECM_N0930226FHAZ02008_08_090J",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2060,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FLF_2060_0849819224_566ECM_N0930226FHAZ02008_08_090J01_320.jpg",
+   "title": "Mars Perseverance Sol 2060: Front Left Hazard Avoidance Camera (Hazcam)"
+  },
+  {
+   "camera": "FRONT_HAZCAM_LEFT_A",
+   "caption": "NASA's Mars Perseverance rover acquired this image of the area in front of it using its onboard Front Left Hazard Avoidance Camera A. This image was acquired on Dec. 6, 2026 (Sol 2060) at the local mean solar time of 13:23:02.",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-06T09:19:27.028",
+   "drive": 226,
+   "earth_date": "2026-12-06",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FLF_2060_0849819224_566ECM_N0930226FHAZ02008_10_090J01.png",
    "id": "perseverance-2060-FLF_2060_0849819224_566ECM_N0930226FHAZ02008_10_090J",
    "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FLF_2060_0849819224_566ECM_N0930226FHAZ02008_10_090J01_800.jpg",
@@ -311,6 +431,30 @@
    "site": 93,
    "sol": 2060,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FLF_2060_0849819224_566ECM_N0930226FHAZ02008_10_090J01_320.jpg",
+   "title": "Mars Perseverance Sol 2060: Front Left Hazard Avoidance Camera (Hazcam)"
+  },
+  {
+   "camera": "FRONT_HAZCAM_LEFT_A",
+   "caption": "NASA's Mars Perseverance rover acquired this image of the area in front of it using its onboard Front Left Hazard Avoidance Camera A. This image was acquired on Dec. 6, 2026 (Sol 2060) at the local mean solar time of 13:23:02.",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-06T09:19:27.028",
+   "drive": 226,
+   "earth_date": "2026-12-06",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FLF_2060_0849819224_566ECM_N0930226FHAZ02008_11_090J01.png",
+   "id": "perseverance-2060-FLF_2060_0849819224_566ECM_N0930226FHAZ02008_11_090J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FLF_2060_0849819224_566ECM_N0930226FHAZ02008_11_090J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FLF_2060_0849819224_566ECM_N0930226FHAZ02008_11_090J01_1200.jpg",
+   "imageid": "FLF_2060_0849819224_566ECM_N0930226FHAZ02008_11_090J",
+   "loc": {
+    "lat": 18.435552,
+    "lon": 77.232747,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FLF_2060_0849819224_566ECM_N0930226FHAZ02008_11_090J",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2060,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FLF_2060_0849819224_566ECM_N0930226FHAZ02008_11_090J01_320.jpg",
    "title": "Mars Perseverance Sol 2060: Front Left Hazard Avoidance Camera (Hazcam)"
   },
   {
@@ -367,6 +511,30 @@
    "date_taken": "2026-12-06T09:19:27.095",
    "drive": 226,
    "earth_date": "2026-12-06",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FRF_2060_0849819224_566ECM_N0930226FHAZ02008_02_090J01.png",
+   "id": "perseverance-2060-FRF_2060_0849819224_566ECM_N0930226FHAZ02008_02_090J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FRF_2060_0849819224_566ECM_N0930226FHAZ02008_02_090J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FRF_2060_0849819224_566ECM_N0930226FHAZ02008_02_090J01_1200.jpg",
+   "imageid": "FRF_2060_0849819224_566ECM_N0930226FHAZ02008_02_090J",
+   "loc": {
+    "lat": 18.435552,
+    "lon": 77.232747,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FRF_2060_0849819224_566ECM_N0930226FHAZ02008_02_090J",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2060,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FRF_2060_0849819224_566ECM_N0930226FHAZ02008_02_090J01_320.jpg",
+   "title": "Mars Perseverance Sol 2060: Front Right Hazard Avoidance Camera (Hazcam)"
+  },
+  {
+   "camera": "FRONT_HAZCAM_RIGHT_A",
+   "caption": "NASA's Mars Perseverance rover acquired this image of the area in front of it using its onboard Front Right Hazard Avoidance Camera A. This image was acquired on Dec. 6, 2026 (Sol 2060) at the local mean solar time of 13:23:02.",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-06T09:19:27.095",
+   "drive": 226,
+   "earth_date": "2026-12-06",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FRF_2060_0849819224_566ECM_N0930226FHAZ02008_04_090J01.png",
    "id": "perseverance-2060-FRF_2060_0849819224_566ECM_N0930226FHAZ02008_04_090J",
    "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FRF_2060_0849819224_566ECM_N0930226FHAZ02008_04_090J01_800.jpg",
@@ -382,6 +550,30 @@
    "site": 93,
    "sol": 2060,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FRF_2060_0849819224_566ECM_N0930226FHAZ02008_04_090J01_320.jpg",
+   "title": "Mars Perseverance Sol 2060: Front Right Hazard Avoidance Camera (Hazcam)"
+  },
+  {
+   "camera": "FRONT_HAZCAM_RIGHT_A",
+   "caption": "NASA's Mars Perseverance rover acquired this image of the area in front of it using its onboard Front Right Hazard Avoidance Camera A. This image was acquired on Dec. 6, 2026 (Sol 2060) at the local mean solar time of 13:23:02.",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-06T09:19:27.095",
+   "drive": 226,
+   "earth_date": "2026-12-06",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FRF_2060_0849819224_566ECM_N0930226FHAZ02008_05_090J01.png",
+   "id": "perseverance-2060-FRF_2060_0849819224_566ECM_N0930226FHAZ02008_05_090J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FRF_2060_0849819224_566ECM_N0930226FHAZ02008_05_090J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FRF_2060_0849819224_566ECM_N0930226FHAZ02008_05_090J01_1200.jpg",
+   "imageid": "FRF_2060_0849819224_566ECM_N0930226FHAZ02008_05_090J",
+   "loc": {
+    "lat": 18.435552,
+    "lon": 77.232747,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FRF_2060_0849819224_566ECM_N0930226FHAZ02008_05_090J",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2060,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FRF_2060_0849819224_566ECM_N0930226FHAZ02008_05_090J01_320.jpg",
    "title": "Mars Perseverance Sol 2060: Front Right Hazard Avoidance Camera (Hazcam)"
   },
   {
@@ -415,6 +607,30 @@
    "date_taken": "2026-12-06T09:19:27.095",
    "drive": 226,
    "earth_date": "2026-12-06",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FRF_2060_0849819224_566ECM_N0930226FHAZ02008_08_090J01.png",
+   "id": "perseverance-2060-FRF_2060_0849819224_566ECM_N0930226FHAZ02008_08_090J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FRF_2060_0849819224_566ECM_N0930226FHAZ02008_08_090J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FRF_2060_0849819224_566ECM_N0930226FHAZ02008_08_090J01_1200.jpg",
+   "imageid": "FRF_2060_0849819224_566ECM_N0930226FHAZ02008_08_090J",
+   "loc": {
+    "lat": 18.435552,
+    "lon": 77.232747,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FRF_2060_0849819224_566ECM_N0930226FHAZ02008_08_090J",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2060,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FRF_2060_0849819224_566ECM_N0930226FHAZ02008_08_090J01_320.jpg",
+   "title": "Mars Perseverance Sol 2060: Front Right Hazard Avoidance Camera (Hazcam)"
+  },
+  {
+   "camera": "FRONT_HAZCAM_RIGHT_A",
+   "caption": "NASA's Mars Perseverance rover acquired this image of the area in front of it using its onboard Front Right Hazard Avoidance Camera A. This image was acquired on Dec. 6, 2026 (Sol 2060) at the local mean solar time of 13:23:02.",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-06T09:19:27.095",
+   "drive": 226,
+   "earth_date": "2026-12-06",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FRF_2060_0849819224_566ECM_N0930226FHAZ02008_10_090J01.png",
    "id": "perseverance-2060-FRF_2060_0849819224_566ECM_N0930226FHAZ02008_10_090J",
    "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FRF_2060_0849819224_566ECM_N0930226FHAZ02008_10_090J01_800.jpg",
@@ -430,6 +646,30 @@
    "site": 93,
    "sol": 2060,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FRF_2060_0849819224_566ECM_N0930226FHAZ02008_10_090J01_320.jpg",
+   "title": "Mars Perseverance Sol 2060: Front Right Hazard Avoidance Camera (Hazcam)"
+  },
+  {
+   "camera": "FRONT_HAZCAM_RIGHT_A",
+   "caption": "NASA's Mars Perseverance rover acquired this image of the area in front of it using its onboard Front Right Hazard Avoidance Camera A. This image was acquired on Dec. 6, 2026 (Sol 2060) at the local mean solar time of 13:23:02.",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-06T09:19:27.095",
+   "drive": 226,
+   "earth_date": "2026-12-06",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FRF_2060_0849819224_566ECM_N0930226FHAZ02008_11_090J01.png",
+   "id": "perseverance-2060-FRF_2060_0849819224_566ECM_N0930226FHAZ02008_11_090J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FRF_2060_0849819224_566ECM_N0930226FHAZ02008_11_090J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FRF_2060_0849819224_566ECM_N0930226FHAZ02008_11_090J01_1200.jpg",
+   "imageid": "FRF_2060_0849819224_566ECM_N0930226FHAZ02008_11_090J",
+   "loc": {
+    "lat": 18.435552,
+    "lon": 77.232747,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FRF_2060_0849819224_566ECM_N0930226FHAZ02008_11_090J",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2060,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/fcam/FRF_2060_0849819224_566ECM_N0930226FHAZ02008_11_090J01_320.jpg",
    "title": "Mars Perseverance Sol 2060: Front Right Hazard Avoidance Camera (Hazcam)"
   },
   {
@@ -536,6 +776,54 @@
   },
   {
    "camera": "NAVCAM_LEFT",
+   "caption": "NASA's Mars Perseverance rover acquired this image using its onboard Left Navigation Camera (Navcam). The camera is located high on the rover's mast and aids in driving. This image was acquired on Dec. 6, 2026 (Sol 2060) at the local mean solar time of 13:29:18.",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-06T09:25:52.711",
+   "drive": 226,
+   "earth_date": "2026-12-06",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NLF_2060_0849819611_070ECM_N0930226NCAM03060_01_190J01.png",
+   "id": "perseverance-2060-NLF_2060_0849819611_070ECM_N0930226NCAM03060_01_190J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NLF_2060_0849819611_070ECM_N0930226NCAM03060_01_190J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NLF_2060_0849819611_070ECM_N0930226NCAM03060_01_190J01_1200.jpg",
+   "imageid": "NLF_2060_0849819611_070ECM_N0930226NCAM03060_01_190J",
+   "loc": {
+    "lat": 18.435552,
+    "lon": 77.232747,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NLF_2060_0849819611_070ECM_N0930226NCAM03060_01_190J",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2060,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NLF_2060_0849819611_070ECM_N0930226NCAM03060_01_190J01_320.jpg",
+   "title": "Mars Perseverance Sol 2060: Left Navigation Camera (Navcam)"
+  },
+  {
+   "camera": "NAVCAM_RIGHT",
+   "caption": "NASA's Mars Perseverance rover acquired this image using its onboard Right Navigation Camera (Navcam). The camera is located high on the rover's mast and aids in driving. This image was acquired on Dec. 6, 2026 (Sol 2060) at the local mean solar time of 13:29:18.",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-06T09:25:53.423",
+   "drive": 226,
+   "earth_date": "2026-12-06",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NRF_2060_0849819611_070ECM_N0930226NCAM03060_01_190J01.png",
+   "id": "perseverance-2060-NRF_2060_0849819611_070ECM_N0930226NCAM03060_01_190J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NRF_2060_0849819611_070ECM_N0930226NCAM03060_01_190J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NRF_2060_0849819611_070ECM_N0930226NCAM03060_01_190J01_1200.jpg",
+   "imageid": "NRF_2060_0849819611_070ECM_N0930226NCAM03060_01_190J",
+   "loc": {
+    "lat": 18.435552,
+    "lon": 77.232747,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NRF_2060_0849819611_070ECM_N0930226NCAM03060_01_190J",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2060,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NRF_2060_0849819611_070ECM_N0930226NCAM03060_01_190J01_320.jpg",
+   "title": "Mars Perseverance Sol 2060: Right Navigation Camera (Navcam)"
+  },
+  {
+   "camera": "NAVCAM_LEFT",
    "caption": "NASA's Mars Perseverance rover acquired this image using its onboard Left Navigation Camera (Navcam). The camera is located high on the rover's mast and aids in driving. This image was acquired on Dec. 6, 2026 (Sol 2060) at the local mean solar time of 13:33:36.",
    "credit": "NASA/JPL-Caltech",
    "date_taken": "2026-12-06T09:30:18.733",
@@ -556,6 +844,30 @@
    "site": 93,
    "sol": 2060,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NLF_2060_0849819876_066ECM_N0930226NCAM03060_01_190J01_320.jpg",
+   "title": "Mars Perseverance Sol 2060: Left Navigation Camera (Navcam)"
+  },
+  {
+   "camera": "NAVCAM_LEFT",
+   "caption": "NASA's Mars Perseverance rover acquired this image using its onboard Left Navigation Camera (Navcam). The camera is located high on the rover's mast and aids in driving. This image was acquired on Dec. 6, 2026 (Sol 2060) at the local mean solar time of 13:33:36.",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-06T09:30:18.733",
+   "drive": 226,
+   "earth_date": "2026-12-06",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NLF_2060_0849819876_066ECM_N0930226NCAM03060_04_190J01.png",
+   "id": "perseverance-2060-NLF_2060_0849819876_066ECM_N0930226NCAM03060_04_190J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NLF_2060_0849819876_066ECM_N0930226NCAM03060_04_190J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NLF_2060_0849819876_066ECM_N0930226NCAM03060_04_190J01_1200.jpg",
+   "imageid": "NLF_2060_0849819876_066ECM_N0930226NCAM03060_04_190J",
+   "loc": {
+    "lat": 18.435552,
+    "lon": 77.232747,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NLF_2060_0849819876_066ECM_N0930226NCAM03060_04_190J",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2060,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NLF_2060_0849819876_066ECM_N0930226NCAM03060_04_190J01_320.jpg",
    "title": "Mars Perseverance Sol 2060: Left Navigation Camera (Navcam)"
   },
   {
@@ -583,6 +895,30 @@
    "title": "Mars Perseverance Sol 2060: Right Navigation Camera (Navcam)"
   },
   {
+   "camera": "NAVCAM_RIGHT",
+   "caption": "NASA's Mars Perseverance rover acquired this image using its onboard Right Navigation Camera (Navcam). The camera is located high on the rover's mast and aids in driving. This image was acquired on Dec. 6, 2026 (Sol 2060) at the local mean solar time of 13:33:36.",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-06T09:30:18.764",
+   "drive": 226,
+   "earth_date": "2026-12-06",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NRF_2060_0849819876_066ECM_N0930226NCAM03060_04_190J01.png",
+   "id": "perseverance-2060-NRF_2060_0849819876_066ECM_N0930226NCAM03060_04_190J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NRF_2060_0849819876_066ECM_N0930226NCAM03060_04_190J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NRF_2060_0849819876_066ECM_N0930226NCAM03060_04_190J01_1200.jpg",
+   "imageid": "NRF_2060_0849819876_066ECM_N0930226NCAM03060_04_190J",
+   "loc": {
+    "lat": 18.435552,
+    "lon": 77.232747,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NRF_2060_0849819876_066ECM_N0930226NCAM03060_04_190J",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2060,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NRF_2060_0849819876_066ECM_N0930226NCAM03060_04_190J01_320.jpg",
+   "title": "Mars Perseverance Sol 2060: Right Navigation Camera (Navcam)"
+  },
+  {
    "camera": "NAVCAM_LEFT",
    "caption": "NASA's Mars Perseverance rover acquired this image using its onboard Left Navigation Camera (Navcam). The camera is located high on the rover's mast and aids in driving. This image was acquired on Dec. 6, 2026 (Sol 2060) at the local mean solar time of 14:19:54.",
    "credit": "NASA/JPL-Caltech",
@@ -607,6 +943,30 @@
    "title": "Mars Perseverance Sol 2060: Left Navigation Camera (Navcam)"
   },
   {
+   "camera": "NAVCAM_LEFT",
+   "caption": "NASA's Mars Perseverance rover acquired this image using its onboard Left Navigation Camera (Navcam). The camera is located high on the rover's mast and aids in driving. This image was acquired on Dec. 6, 2026 (Sol 2060) at the local mean solar time of 14:19:54.",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-06T10:17:51.421",
+   "drive": 226,
+   "earth_date": "2026-12-06",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NLF_2060_0849822729_847ECM_N0930226NCAM02060_07_195J01.png",
+   "id": "perseverance-2060-NLF_2060_0849822729_847ECM_N0930226NCAM02060_07_195J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NLF_2060_0849822729_847ECM_N0930226NCAM02060_07_195J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NLF_2060_0849822729_847ECM_N0930226NCAM02060_07_195J01_1200.jpg",
+   "imageid": "NLF_2060_0849822729_847ECM_N0930226NCAM02060_07_195J",
+   "loc": {
+    "lat": 18.435552,
+    "lon": 77.232747,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NLF_2060_0849822729_847ECM_N0930226NCAM02060_07_195J",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2060,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NLF_2060_0849822729_847ECM_N0930226NCAM02060_07_195J01_320.jpg",
+   "title": "Mars Perseverance Sol 2060: Left Navigation Camera (Navcam)"
+  },
+  {
    "camera": "NAVCAM_RIGHT",
    "caption": "NASA's Mars Perseverance rover acquired this image using its onboard Right Navigation Camera (Navcam). The camera is located high on the rover's mast and aids in driving. This image was acquired on Dec. 6, 2026 (Sol 2060) at the local mean solar time of 14:19:54.",
    "credit": "NASA/JPL-Caltech",
@@ -628,6 +988,30 @@
    "site": 93,
    "sol": 2060,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NRF_2060_0849822729_847ECM_N0930226NCAM02060_04_195J01_320.jpg",
+   "title": "Mars Perseverance Sol 2060: Right Navigation Camera (Navcam)"
+  },
+  {
+   "camera": "NAVCAM_RIGHT",
+   "caption": "NASA's Mars Perseverance rover acquired this image using its onboard Right Navigation Camera (Navcam). The camera is located high on the rover's mast and aids in driving. This image was acquired on Dec. 6, 2026 (Sol 2060) at the local mean solar time of 14:19:54.",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-06T10:17:51.738",
+   "drive": 226,
+   "earth_date": "2026-12-06",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NRF_2060_0849822729_847ECM_N0930226NCAM02060_07_195J01.png",
+   "id": "perseverance-2060-NRF_2060_0849822729_847ECM_N0930226NCAM02060_07_195J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NRF_2060_0849822729_847ECM_N0930226NCAM02060_07_195J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NRF_2060_0849822729_847ECM_N0930226NCAM02060_07_195J01_1200.jpg",
+   "imageid": "NRF_2060_0849822729_847ECM_N0930226NCAM02060_07_195J",
+   "loc": {
+    "lat": 18.435552,
+    "lon": 77.232747,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/NRF_2060_0849822729_847ECM_N0930226NCAM02060_07_195J",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2060,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02060/ids/edr/browse/ncam/NRF_2060_0849822729_847ECM_N0930226NCAM02060_07_195J01_320.jpg",
    "title": "Mars Perseverance Sol 2060: Right Navigation Camera (Navcam)"
   }
  ],

@@ -48,6 +48,52 @@
   },
   {
    "camera": "SHERLOC_ACI",
+   "caption": "NASA's Mars Perseverance rover acquired this image using its SHERLOC Autofocus and Context Imager (ACI), located on the turret at the end of the rover's robotic arm. This image was acquired on Dec. 5, 2026 (Sol 2059) at the local mean solar time of 21:16:59.",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-05T16:46:50.510",
+   "description": {
+    "features": [
+     "close-up",
+     "rocks"
+    ],
+    "generated_at": "2026-12-09T21:24:43Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Pale surface with distinctly dark blotches and specks.",
+    "oddity_score": 5,
+    "provider": "grok-bot",
+    "quality": "blurry",
+    "source": "ai",
+    "tags": [
+     "close-up",
+     "pale surface",
+     "dark patches",
+     "sherloc aci",
+     "grayscale"
+    ],
+    "text": "A bright, blurry grayscale close-up shows a pale rock surface dotted with dark patches and fine dark specks. Some areas are glare-bright and out of focus."
+   },
+   "drive": 0,
+   "earth_date": "2026-12-05",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02059/ids/edr/browse/shrlc/SC2_2059_0849759665_957ECM_N0930000SRLC00251_0000LMJ01.png",
+   "id": "perseverance-2059-SC2_2059_0849759665_957ECM_N0930000SRLC00251_0000LMJ",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02059/ids/edr/browse/shrlc/SC2_2059_0849759665_957ECM_N0930000SRLC00251_0000LMJ01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02059/ids/edr/browse/shrlc/SC2_2059_0849759665_957ECM_N0930000SRLC00251_0000LMJ01_1200.jpg",
+   "imageid": "SC2_2059_0849759665_957ECM_N0930000SRLC00251_0000LMJ",
+   "loc": {
+    "lat": 18.435594,
+    "lon": 77.233223,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/SC2_2059_0849759665_957ECM_N0930000SRLC00251_0000LMJ",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2059,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02059/ids/edr/browse/shrlc/SC2_2059_0849759665_957ECM_N0930000SRLC00251_0000LMJ01_320.jpg",
+   "title": "Mars Perseverance Sol 2059: SHERLOC ACI Camera"
+  },
+  {
+   "camera": "SHERLOC_ACI",
    "caption": "NASA's Mars Perseverance rover acquired this image using its SHERLOC Autofocus and Context Imager (ACI), located on the turret at the end of the rover's robotic arm. This image was acquired on Dec. 5, 2026 (Sol 2059) at the local mean solar time of 21:18:13.",
    "credit": "NASA/JPL-Caltech",
    "date_taken": "2026-12-05T16:48:05.515",
@@ -68,6 +114,30 @@
    "site": 93,
    "sol": 2059,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02059/ids/edr/browse/shrlc/SC2_2059_0849759741_179ECM_N0930000SRLC00251_0000LMJ01_320.jpg",
+   "title": "Mars Perseverance Sol 2059: SHERLOC ACI Camera"
+  },
+  {
+   "camera": "SHERLOC_ACI",
+   "caption": "NASA's Mars Perseverance rover acquired this image using its SHERLOC Autofocus and Context Imager (ACI), located on the turret at the end of the rover's robotic arm. This image was acquired on Dec. 5, 2026 (Sol 2059) at the local mean solar time of 21:19:26.",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-05T16:49:20.516",
+   "drive": 0,
+   "earth_date": "2026-12-05",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02059/ids/edr/browse/shrlc/SC2_2059_0849759816_222ECM_N0930000SRLC00251_0000LMJ01.png",
+   "id": "perseverance-2059-SC2_2059_0849759816_222ECM_N0930000SRLC00251_0000LMJ",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02059/ids/edr/browse/shrlc/SC2_2059_0849759816_222ECM_N0930000SRLC00251_0000LMJ01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02059/ids/edr/browse/shrlc/SC2_2059_0849759816_222ECM_N0930000SRLC00251_0000LMJ01_1200.jpg",
+   "imageid": "SC2_2059_0849759816_222ECM_N0930000SRLC00251_0000LMJ",
+   "loc": {
+    "lat": 18.435594,
+    "lon": 77.233223,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/SC2_2059_0849759816_222ECM_N0930000SRLC00251_0000LMJ",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2059,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02059/ids/edr/browse/shrlc/SC2_2059_0849759816_222ECM_N0930000SRLC00251_0000LMJ01_320.jpg",
    "title": "Mars Perseverance Sol 2059: SHERLOC ACI Camera"
   },
   {
@@ -96,6 +166,30 @@
   },
   {
    "camera": "SHERLOC_ACI",
+   "caption": "NASA's Mars Perseverance rover acquired this image using its SHERLOC Autofocus and Context Imager (ACI), located on the turret at the end of the rover's robotic arm. This image was acquired on Dec. 5, 2026 (Sol 2059) at the local mean solar time of 21:21:51.",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-05T16:51:50.513",
+   "drive": 0,
+   "earth_date": "2026-12-05",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02059/ids/edr/browse/shrlc/SC2_2059_0849759965_972ECM_N0930000SRLC00251_0000LMJ01.png",
+   "id": "perseverance-2059-SC2_2059_0849759965_972ECM_N0930000SRLC00251_0000LMJ",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02059/ids/edr/browse/shrlc/SC2_2059_0849759965_972ECM_N0930000SRLC00251_0000LMJ01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02059/ids/edr/browse/shrlc/SC2_2059_0849759965_972ECM_N0930000SRLC00251_0000LMJ01_1200.jpg",
+   "imageid": "SC2_2059_0849759965_972ECM_N0930000SRLC00251_0000LMJ",
+   "loc": {
+    "lat": 18.435594,
+    "lon": 77.233223,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/SC2_2059_0849759965_972ECM_N0930000SRLC00251_0000LMJ",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2059,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02059/ids/edr/browse/shrlc/SC2_2059_0849759965_972ECM_N0930000SRLC00251_0000LMJ01_320.jpg",
+   "title": "Mars Perseverance Sol 2059: SHERLOC ACI Camera"
+  },
+  {
+   "camera": "SHERLOC_ACI",
    "caption": "NASA's Mars Perseverance rover acquired this image using its SHERLOC Autofocus and Context Imager (ACI), located on the turret at the end of the rover's robotic arm. This image was acquired on Dec. 5, 2026 (Sol 2059) at the local mean solar time of 21:23:05.",
    "credit": "NASA/JPL-Caltech",
    "date_taken": "2026-12-05T16:53:05.518",
@@ -116,6 +210,30 @@
    "site": 93,
    "sol": 2059,
    "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02059/ids/edr/browse/shrlc/SC2_2059_0849760041_218ECM_N0930000SRLC00251_0000LMJ01_320.jpg",
+   "title": "Mars Perseverance Sol 2059: SHERLOC ACI Camera"
+  },
+  {
+   "camera": "SHERLOC_ACI",
+   "caption": "NASA's Mars Perseverance rover acquired this image using its SHERLOC Autofocus and Context Imager (ACI), located on the turret at the end of the rover's robotic arm. This image was acquired on Dec. 5, 2026 (Sol 2059) at the local mean solar time of 21:30:21.",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-05T17:00:33.519",
+   "drive": 0,
+   "earth_date": "2026-12-05",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02059/ids/edr/browse/shrlc/SC2_2059_0849760489_097ECM_N0930000SRLC00251_0000LMJ01.png",
+   "id": "perseverance-2059-SC2_2059_0849760489_097ECM_N0930000SRLC00251_0000LMJ",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02059/ids/edr/browse/shrlc/SC2_2059_0849760489_097ECM_N0930000SRLC00251_0000LMJ01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02059/ids/edr/browse/shrlc/SC2_2059_0849760489_097ECM_N0930000SRLC00251_0000LMJ01_1200.jpg",
+   "imageid": "SC2_2059_0849760489_097ECM_N0930000SRLC00251_0000LMJ",
+   "loc": {
+    "lat": 18.435594,
+    "lon": 77.233223,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/SC2_2059_0849760489_097ECM_N0930000SRLC00251_0000LMJ",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2059,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02059/ids/edr/browse/shrlc/SC2_2059_0849760489_097ECM_N0930000SRLC00251_0000LMJ01_320.jpg",
    "title": "Mars Perseverance Sol 2059: SHERLOC ACI Camera"
   },
   {
@@ -170,6 +288,28 @@
    "caption": "NASA's Mars Perseverance rover acquired this image using its SHERLOC WATSON camera, located on the turret at the end of the rover's robotic arm. This image was acquired on Dec. 5, 2026 (Sol 2059) at the local mean solar time of 22:28:27.",
    "credit": "NASA/JPL-Caltech",
    "date_taken": "2026-12-05T18:00:14.555",
+   "description": {
+    "features": [
+     "close-up",
+     "rocks"
+    ],
+    "generated_at": "2026-12-09T21:24:43Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Unusual smooth white rock with dark inclusions and dust-filled hollows.",
+    "oddity_score": 7,
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "close-up",
+     "white rock",
+     "dark patches",
+     "glossy surface",
+     "sherloc watson"
+    ],
+    "text": "A colour close-up shows a glossy, off-white rock surface with many dark grey and brown-dusted patches and hollows. A few small dark specks are scattered across the pale areas."
+   },
    "drive": 0,
    "earth_date": "2026-12-05",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02059/ids/edr/browse/shrlc/SIF_2059_0849764070_132EBY_N0930000SRLC08050_0000LMJ01.png",
@@ -194,6 +334,28 @@
    "caption": "NASA's Mars Perseverance rover acquired this image using its PIXL Micro Context Camera, located on the turret at the end of the rover's robotic arm. This image was acquired on Dec. 5, 2026 (Sol 2059) at the local mean solar time of 22:51:27.",
    "credit": "NASA/JPL-Caltech",
    "date_taken": "2026-12-05T18:23:52.556",
+   "description": {
+    "features": [
+     "rocks",
+     "close-up"
+    ],
+    "generated_at": "2026-12-09T21:24:43Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Rock covered in many dark pits and hollows, unlike plain surrounding rock.",
+    "oddity_score": 6,
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "close-up rock",
+     "pitted surface",
+     "grayscale",
+     "pixl camera",
+     "hollows"
+    ],
+    "text": "A grayscale close-up shows a lumpy rock with many dark pits and hollows across its pale surface. The edges are soft and the surrounding background is a flat grey."
+   },
    "drive": 0,
    "earth_date": "2026-12-05",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02059/ids/edr/browse/pixl/PCW_2059_0849765492_000ECM_N09300007783715870002075J01.png",
