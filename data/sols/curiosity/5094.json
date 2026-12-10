@@ -611,6 +611,28 @@
    "caption": "This image was taken by Chemistry & Camera (ChemCam) onboard NASA's Mars rover Curiosity on Sol 5094 (2026-12-05 03:55:37 UTC).",
    "credit": "NASA/JPL-Caltech/LANL/CNES/CNRS/IRAP/IAS/LPG",
    "date_taken": "2026-12-05T03:55:37.000Z",
+   "description": {
+    "features": [
+     "layered rock",
+     "rocks"
+    ],
+    "generated_at": "2026-12-10T21:23:58Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Layered rock face with some glare.",
+    "oddity_score": 3,
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "layered rock",
+     "rubble",
+     "slope",
+     "glare",
+     "chemcam"
+    ],
+    "text": "A round-framed, light-toned view of a layered rock face above a gently sloping, rubble-strewn surface. Bright glare covers part of the middle of the frame."
+   },
    "drive": 468,
    "earth_date": "2026-12-05",
    "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/ccam/CR0_849710537EDR_F1270468CCAM02094M_.JPG",

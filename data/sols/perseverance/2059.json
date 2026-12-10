@@ -97,6 +97,28 @@
    "caption": "NASA's Mars Perseverance rover acquired this image using its SHERLOC Autofocus and Context Imager (ACI), located on the turret at the end of the rover's robotic arm. This image was acquired on Dec. 5, 2026 (Sol 2059) at the local mean solar time of 21:18:13.",
    "credit": "NASA/JPL-Caltech",
    "date_taken": "2026-12-05T16:48:05.515",
+   "description": {
+    "features": [
+     "rocks",
+     "close-up"
+    ],
+    "generated_at": "2026-12-10T21:23:58Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Bright rock surface with dark patches and a thin crack.",
+    "oddity_score": 4,
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "close-up",
+     "pale rock",
+     "dark patches",
+     "crack",
+     "bright surface"
+    ],
+    "text": "A very close, bright greyscale view of a pale rock surface with scattered dark patches and specks. A thin dark crack runs vertically through the centre."
+   },
    "drive": 0,
    "earth_date": "2026-12-05",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02059/ids/edr/browse/shrlc/SC2_2059_0849759741_179ECM_N0930000SRLC00251_0000LMJ01.png",
@@ -380,6 +402,28 @@
    "caption": "NASA's Mars Perseverance rover acquired this image using its PIXL Micro Context Camera, located on the turret at the end of the rover's robotic arm. This image was acquired on Dec. 5, 2026 (Sol 2059) at the local mean solar time of 23:44:52.",
    "credit": "NASA/JPL-Caltech",
    "date_taken": "2026-12-05T19:18:45.582",
+   "description": {
+    "features": [
+     "rocks",
+     "close-up"
+    ],
+    "generated_at": "2026-12-10T21:23:58Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Rock with many rounded hollows and pits, an unusual texture.",
+    "oddity_score": 6,
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "pitted rock",
+     "dark hollows",
+     "crack",
+     "close-up",
+     "grey"
+    ],
+    "text": "A greyscale close-up of a pale rock surface full of rounded dark hollows and small pits. A thin crack runs through the upper middle of the frame."
+   },
    "drive": 0,
    "earth_date": "2026-12-05",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02059/ids/edr/browse/pixl/PCW_2059_0849768785_000ECM_N09300007783715910002075J01.png",

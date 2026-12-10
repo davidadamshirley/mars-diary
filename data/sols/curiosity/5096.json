@@ -454,12 +454,39 @@
    "caption": "Using an onboard focusing process, the Mars Hand Lens Imager (MAHLI) aboard NASA's Mars rover Curiosity created this product by merging two to eight images previously taken by the MAHLI, located on the turret at the end of the rover's robotic arm.",
    "credit": "NASA/JPL-Caltech/MSSS",
    "date_taken": "2026-12-07T05:32:31.000Z",
+   "description": {
+    "features": [
+     "rocks",
+     "close-up"
+    ],
+    "generated_at": "2026-12-10T21:23:58Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Rock surface with rounded pits and hollows, mildly unusual texture.",
+    "oddity_score": 5,
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "pitted rock",
+     "pebbles",
+     "gravel",
+     "close-up",
+     "rough surface"
+    ],
+    "text": "A large pale rock fills most of the frame, its surface roughened with rounded pits and hollows. Small tan pebbles and gravel cover the ground to the left."
+   },
    "earth_date": "2026-12-07",
    "full_res": "https://mars.nasa.gov/msl-raw-images/msss/05096/mhli/5096MH0001710001900371R00_DXXX.jpg",
    "id": "curiosity-5096-5096MH0001710001900371R00_DXXX",
    "image": "https://mars.nasa.gov/msl-raw-images/msss/05096/mhli/5096MH0001710001900371R00_DXXX.jpg",
    "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05096/mhli/5096MH0001710001900371R00_DXXX.jpg",
    "imageid": "5096MH0001710001900371R00_DXXX",
+   "loc": {
+    "lat": -4.827932,
+    "lon": 137.388725,
+    "q": "approx"
+   },
    "nasa_url": "https://mars.nasa.gov/raw_images/1661569",
    "rover": "curiosity",
    "sol": 5096,
@@ -471,12 +498,39 @@
    "caption": "Using an onboard focusing process, the Mars Hand Lens Imager (MAHLI) aboard NASA's Mars rover Curiosity created this product by merging two to eight images previously taken by the MAHLI, located on the turret at the end of the rover's robotic arm.",
    "credit": "NASA/JPL-Caltech/MSSS",
    "date_taken": "2026-12-07T05:37:52.000Z",
+   "description": {
+    "features": [
+     "rocks",
+     "close-up"
+    ],
+    "generated_at": "2026-12-10T21:23:58Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Rock surface with rounded pits and hollows, mildly unusual texture.",
+    "oddity_score": 5,
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "pitted rock",
+     "pebbles",
+     "gravel",
+     "close-up",
+     "rough surface"
+    ],
+    "text": "A large pale rock with a pitted, rough surface fills the right side of the frame, with rounded hollows in the lower part. Small tan pebbles and gravel cover the ground to the left."
+   },
    "earth_date": "2026-12-07",
    "full_res": "https://mars.nasa.gov/msl-raw-images/msss/05096/mhli/5096MH0001710001900373R00_DXXX.jpg",
    "id": "curiosity-5096-5096MH0001710001900373R00_DXXX",
    "image": "https://mars.nasa.gov/msl-raw-images/msss/05096/mhli/5096MH0001710001900373R00_DXXX.jpg",
    "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05096/mhli/5096MH0001710001900373R00_DXXX.jpg",
    "imageid": "5096MH0001710001900373R00_DXXX",
+   "loc": {
+    "lat": -4.827932,
+    "lon": 137.388725,
+    "q": "approx"
+   },
    "nasa_url": "https://mars.nasa.gov/raw_images/1661573",
    "rover": "curiosity",
    "sol": 5096,
@@ -505,6 +559,27 @@
    "caption": "This image was taken by Left Navigation Camera onboard NASA's Mars rover Curiosity on Sol 5096 (2026-12-07 05:39:16 UTC).",
    "credit": "NASA/JPL-Caltech",
    "date_taken": "2026-12-07T05:39:16.000Z",
+   "description": {
+    "features": [
+     "rocks"
+    ],
+    "generated_at": "2026-12-10T21:23:58Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Bright pale patches scattered over dark ground.",
+    "oddity_score": 3,
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "rocky ground",
+     "pale patches",
+     "small image",
+     "navcam view",
+     "dark terrain"
+    ],
+    "text": "A small, dark-toned view of rocky ground with several bright, pale patches scattered across the foreground. A smooth, lighter streak crosses the middle of the scene."
+   },
    "drive": 588,
    "earth_date": "2026-12-07",
    "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05096/opgs/edr/ncam/NLB_849889555EDR_D1270588TRAV01537M_.JPG",
@@ -553,6 +628,27 @@
    "caption": "This image was taken by Left Navigation Camera onboard NASA's Mars rover Curiosity on Sol 5096 (2026-12-07 05:40:09 UTC).",
    "credit": "NASA/JPL-Caltech",
    "date_taken": "2026-12-07T05:40:09.000Z",
+   "description": {
+    "features": [
+     "rocks"
+    ],
+    "generated_at": "2026-12-10T21:23:58Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Bright pale patches scattered over dark ground.",
+    "oddity_score": 3,
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "rocky ground",
+     "pale patches",
+     "small image",
+     "navcam view",
+     "dark terrain"
+    ],
+    "text": "A small, dark-toned view of rocky ground with several bright, pale patches scattered across the foreground. A smooth, lighter streak crosses the upper middle of the scene."
+   },
    "drive": 594,
    "earth_date": "2026-12-07",
    "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05096/opgs/edr/ncam/NLB_849889608EDR_D1270594TRAV01537M_.JPG",
