@@ -143,6 +143,28 @@
    "caption": "NASA's Mars Perseverance rover acquired this image using its SHERLOC Autofocus and Context Imager (ACI), located on the turret at the end of the rover's robotic arm. This image was acquired on Dec. 5, 2026 (Sol 2059) at the local mean solar time of 21:19:26.",
    "credit": "NASA/JPL-Caltech",
    "date_taken": "2026-12-05T16:49:20.516",
+   "description": {
+    "features": [
+     "close-up",
+     "shadow"
+    ],
+    "generated_at": "2026-12-11T21:25:40Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Bright surface with dark spots and a thin vertical line; unusual texture.",
+    "oddity_score": 6,
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "sherloc aci",
+     "close-up",
+     "bright surface",
+     "dark spots",
+     "dark line"
+    ],
+    "text": "A close-up of a bright, whitish surface with scattered dark spots and patches, and a thin vertical dark line near the centre. Dark shapes appear at the corners."
+   },
    "drive": 0,
    "earth_date": "2026-12-05",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02059/ids/edr/browse/shrlc/SC2_2059_0849759816_222ECM_N0930000SRLC00251_0000LMJ01.png",
@@ -448,6 +470,28 @@
    "caption": "NASA's Mars Perseverance rover acquired this image using its PIXL Micro Context Camera, located on the turret at the end of the rover's robotic arm. This image was acquired on Dec. 5, 2026 (Sol 2059) at the local mean solar time of 23:50:16.",
    "credit": "NASA/JPL-Caltech",
    "date_taken": "2026-12-05T19:24:18.585",
+   "description": {
+    "features": [
+     "close-up",
+     "rocks"
+    ],
+    "generated_at": "2026-12-11T21:25:40Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Pale surface with many dark, irregular pits and a thin dark line.",
+    "oddity_score": 7,
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "pixl mcc",
+     "close-up",
+     "pitted surface",
+     "pale rock",
+     "dark holes"
+    ],
+    "text": "A close-up of a pale, bright surface with many dark, irregular pits and holes. A thin dark line runs through the upper centre."
+   },
    "drive": 0,
    "earth_date": "2026-12-05",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02059/ids/edr/browse/pixl/PCW_2059_0849769118_000ECM_N09300007783715910004075J01.png",

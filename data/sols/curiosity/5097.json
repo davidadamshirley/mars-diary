@@ -99,6 +99,30 @@
   },
   {
    "camera": "NAV_RIGHT_B",
+   "caption": "This image was taken by Right Navigation Camera onboard NASA's Mars rover Curiosity on Sol 5097 (2026-12-08 00:33:06 UTC).",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-08T00:33:06.000Z",
+   "drive": 726,
+   "earth_date": "2026-12-08",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05097/opgs/edr/ncam/NRB_849957584EDR_S1270726NCAM00567M_.JPG",
+   "id": "curiosity-5097-NRB_849957584EDR_S1270726NCAM00567M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05097/opgs/edr/ncam/NRB_849957584EDR_S1270726NCAM00567M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05097/opgs/edr/ncam/NRB_849957584EDR_S1270726NCAM00567M_.JPG",
+   "imageid": "NRB_849957584EDR_S1270726NCAM00567M_",
+   "loc": {
+    "lat": -4.827932,
+    "lon": 137.388725,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/raw_images/1661640",
+   "rover": "curiosity",
+   "site": 127,
+   "sol": 5097,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05097/opgs/edr/ncam/NRB_849957584EDR_S1270726NCAM00567M_.JPG",
+   "title": "Sol 5097: Right Navigation Camera"
+  },
+  {
+   "camera": "NAV_RIGHT_B",
    "caption": "This image was taken by Right Navigation Camera onboard NASA's Mars rover Curiosity on Sol 5097 (2026-12-08 00:34:24 UTC).",
    "credit": "NASA/JPL-Caltech",
    "date_taken": "2026-12-08T00:34:24.000Z",
@@ -167,6 +191,30 @@
    "site": 127,
    "sol": 5097,
    "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05097/opgs/edr/ncam/NRB_849957688EDR_S1270726NCAM00567M_.JPG",
+   "title": "Sol 5097: Right Navigation Camera"
+  },
+  {
+   "camera": "NAV_RIGHT_B",
+   "caption": "This image was taken by Right Navigation Camera onboard NASA's Mars rover Curiosity on Sol 5097 (2026-12-08 00:35:03 UTC).",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-08T00:35:03.000Z",
+   "drive": 726,
+   "earth_date": "2026-12-08",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05097/opgs/edr/ncam/NRB_849957701EDR_S1270726NCAM00567M_.JPG",
+   "id": "curiosity-5097-NRB_849957701EDR_S1270726NCAM00567M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05097/opgs/edr/ncam/NRB_849957701EDR_S1270726NCAM00567M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05097/opgs/edr/ncam/NRB_849957701EDR_S1270726NCAM00567M_.JPG",
+   "imageid": "NRB_849957701EDR_S1270726NCAM00567M_",
+   "loc": {
+    "lat": -4.827932,
+    "lon": 137.388725,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/raw_images/1661649",
+   "rover": "curiosity",
+   "site": 127,
+   "sol": 5097,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05097/opgs/edr/ncam/NRB_849957701EDR_S1270726NCAM00567M_.JPG",
    "title": "Sol 5097: Right Navigation Camera"
   },
   {
@@ -280,6 +328,23 @@
    "rover": "curiosity",
    "sol": 5097,
    "thumb": "https://mars.nasa.gov/msl-raw-images/msss/05097/mcam/5097MR1103720012602862C00_DXXX.jpg",
+   "title": "Sol 5097: Mast Camera (Mastcam)"
+  },
+  {
+   "camera": "MAST_RIGHT",
+   "caption": "This image was taken by Mast Camera (Mastcam) onboard NASA's Mars rover Curiosity on Sol 5097 (2026-12-08 00:44:33 UTC).",
+   "credit": "NASA/JPL-Caltech/MSSS",
+   "date_taken": "2026-12-08T00:44:33.000Z",
+   "earth_date": "2026-12-08",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/msss/05097/mcam/5097MR1103720022602863C00_DXXX.jpg",
+   "id": "curiosity-5097-5097MR1103720022602863C00_DXXX",
+   "image": "https://mars.nasa.gov/msl-raw-images/msss/05097/mcam/5097MR1103720022602863C00_DXXX.jpg",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05097/mcam/5097MR1103720022602863C00_DXXX.jpg",
+   "imageid": "5097MR1103720022602863C00_DXXX",
+   "nasa_url": "https://mars.nasa.gov/raw_images/1661774",
+   "rover": "curiosity",
+   "sol": 5097,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/msss/05097/mcam/5097MR1103720022602863C00_DXXX.jpg",
    "title": "Sol 5097: Mast Camera (Mastcam)"
   },
   {
@@ -513,6 +578,23 @@
    "title": "Sol 5097: Mast Camera (Mastcam)"
   },
   {
+   "camera": "MAST_LEFT",
+   "caption": "This image was taken by Mast Camera (Mastcam) onboard NASA's Mars rover Curiosity on Sol 5097 (2026-12-08 11:47:23 UTC).",
+   "credit": "NASA/JPL-Caltech/MSSS",
+   "date_taken": "2026-12-08T11:47:23.000Z",
+   "earth_date": "2026-12-08",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/msss/05097/mcam/5097ML1103740021208022C00_DXXX.jpg",
+   "id": "curiosity-5097-5097ML1103740021208022C00_DXXX",
+   "image": "https://mars.nasa.gov/msl-raw-images/msss/05097/mcam/5097ML1103740021208022C00_DXXX.jpg",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05097/mcam/5097ML1103740021208022C00_DXXX.jpg",
+   "imageid": "5097ML1103740021208022C00_DXXX",
+   "nasa_url": "https://mars.nasa.gov/raw_images/1661792",
+   "rover": "curiosity",
+   "sol": 5097,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/msss/05097/mcam/5097ML1103740021208022C00_DXXX.jpg",
+   "title": "Sol 5097: Mast Camera (Mastcam)"
+  },
+  {
    "camera": "MAST_RIGHT",
    "caption": "This image was taken by Mast Camera (Mastcam) onboard NASA's Mars rover Curiosity on Sol 5097 (2026-12-08 11:47:52 UTC).",
    "credit": "NASA/JPL-Caltech/MSSS",
@@ -554,6 +636,23 @@
    "title": "Sol 5097: Mast Camera (Mastcam)"
   },
   {
+   "camera": "MAST_RIGHT",
+   "caption": "This image was taken by Mast Camera (Mastcam) onboard NASA's Mars rover Curiosity on Sol 5097 (2026-12-08 11:48:23 UTC).",
+   "credit": "NASA/JPL-Caltech/MSSS",
+   "date_taken": "2026-12-08T11:48:23.000Z",
+   "earth_date": "2026-12-08",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/msss/05097/mcam/5097MR1103740062602873C00_DXXX.jpg",
+   "id": "curiosity-5097-5097MR1103740062602873C00_DXXX",
+   "image": "https://mars.nasa.gov/msl-raw-images/msss/05097/mcam/5097MR1103740062602873C00_DXXX.jpg",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05097/mcam/5097MR1103740062602873C00_DXXX.jpg",
+   "imageid": "5097MR1103740062602873C00_DXXX",
+   "nasa_url": "https://mars.nasa.gov/raw_images/1661802",
+   "rover": "curiosity",
+   "sol": 5097,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/msss/05097/mcam/5097MR1103740062602873C00_DXXX.jpg",
+   "title": "Sol 5097: Mast Camera (Mastcam)"
+  },
+  {
    "camera": "MAST_LEFT",
    "caption": "This image was taken by Mast Camera (Mastcam) onboard NASA's Mars rover Curiosity on Sol 5097 (2026-12-08 11:50:58 UTC).",
    "credit": "NASA/JPL-Caltech/MSSS",
@@ -592,6 +691,23 @@
    "rover": "curiosity",
    "sol": 5097,
    "thumb": "https://mars.nasa.gov/msl-raw-images/msss/05097/mcam/5097ML1103740161208029C00_DXXX.jpg",
+   "title": "Sol 5097: Mast Camera (Mastcam)"
+  },
+  {
+   "camera": "MAST_LEFT",
+   "caption": "This image was taken by Mast Camera (Mastcam) onboard NASA's Mars rover Curiosity on Sol 5097 (2026-12-08 11:51:28 UTC).",
+   "credit": "NASA/JPL-Caltech/MSSS",
+   "date_taken": "2026-12-08T11:51:28.000Z",
+   "earth_date": "2026-12-08",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/msss/05097/mcam/5097ML1103740181208030C00_DXXX.jpg",
+   "id": "curiosity-5097-5097ML1103740181208030C00_DXXX",
+   "image": "https://mars.nasa.gov/msl-raw-images/msss/05097/mcam/5097ML1103740181208030C00_DXXX.jpg",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05097/mcam/5097ML1103740181208030C00_DXXX.jpg",
+   "imageid": "5097ML1103740181208030C00_DXXX",
+   "nasa_url": "https://mars.nasa.gov/raw_images/1661824",
+   "rover": "curiosity",
+   "sol": 5097,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/msss/05097/mcam/5097ML1103740181208030C00_DXXX.jpg",
    "title": "Sol 5097: Mast Camera (Mastcam)"
   },
   {
