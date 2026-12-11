@@ -242,7 +242,10 @@ def git(root: Path, *args, runner=subprocess.run):
 
 
 def commit_and_push(root: Path, message: str, *, push: bool, runner=subprocess.run, log=print) -> bool:
-    git(root, "add", "data", "feed.xml", "sitemap.xml", runner=runner)
+    # build_index.build() also rewrites diary/*.html, the home page strip and the SEO blocks of the top-level pages;
+    # stage them too, or the rebuilt pages stay uncommitted and the next pull --rebase fails.
+    pages = [p for p in build_index.PAGES if (root / p).exists()]
+    git(root, "add", "-A", "--", "data", "feed.xml", "sitemap.xml", "diary", *pages, runner=runner)
     if git(root, "diff", "--cached", "--quiet", runner=runner).returncode == 0:
         log("nothing to commit")
         return False
