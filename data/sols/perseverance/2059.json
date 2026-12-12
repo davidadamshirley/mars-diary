@@ -189,6 +189,27 @@
    "caption": "NASA's Mars Perseverance rover acquired this image using its SHERLOC Autofocus and Context Imager (ACI), located on the turret at the end of the rover's robotic arm. This image was acquired on Dec. 5, 2026 (Sol 2059) at the local mean solar time of 21:20:39.",
    "credit": "NASA/JPL-Caltech",
    "date_taken": "2026-12-05T16:50:35.516",
+   "description": {
+    "features": [
+     "close-up"
+    ],
+    "generated_at": "2026-12-12T21:21:39Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Blurry bright surface with dark blotches and specks.",
+    "oddity_score": 4,
+    "provider": "grok-bot",
+    "quality": "blurry",
+    "source": "ai",
+    "tags": [
+     "close-up",
+     "bright surface",
+     "dark blotches",
+     "blurry",
+     "sherloc aci"
+    ],
+    "text": "A very close, blurry grey-white view of a bright textured surface with several dark blotches and a thin dark line down the left side. Fine dark specks are scattered across it."
+   },
    "drive": 0,
    "earth_date": "2026-12-05",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02059/ids/edr/browse/shrlc/SC2_2059_0849759891_136ECM_N0930000SRLC00251_0000LMJ01.png",

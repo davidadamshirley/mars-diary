@@ -42,6 +42,25 @@
    ]
   },
   {
+   "camera": "MAST_RIGHT",
+   "credit": "NASA/JPL-Caltech/MSSS",
+   "description": "A single grey rock with many thin, stacked, flaking layers sits alone on smooth, fine-grained ground. The layers curve along the rock's length like pages of a book.",
+   "earth_date": "2026-12-10",
+   "grok_score": 6,
+   "id": "curiosity-5099-5099MR1103760002602936C00_DXXX",
+   "image_url": "https://mars.nasa.gov/msl-raw-images/msss/05099/mcam/5099MR1103760002602936C00_DXXX.jpg",
+   "page_url": "image.html?id=curiosity-5099-5099MR1103760002602936C00_DXXX",
+   "rover": "curiosity",
+   "sol": 5099,
+   "tags": [
+    "layered rock",
+    "flaky layers",
+    "isolated rock",
+    "grey rock",
+    "mastcam"
+   ]
+  },
+  {
    "camera": "PIXL_MCC",
    "credit": "NASA/JPL-Caltech",
    "description": "A grayscale close-up shows a lumpy rock with many dark pits and hollows across its pale surface. The edges are soft and the surrounding background is a flat grey.",
@@ -327,6 +346,25 @@
    ]
   },
   {
+   "camera": "SHERLOC_WATSON",
+   "credit": "NASA/JPL-Caltech",
+   "description": "A close-up of reddish-brown ground with a pale, whitish patch of rock in the middle. Small rock fragments and gravel surround it.",
+   "earth_date": "2026-12-10",
+   "grok_score": 5,
+   "id": "perseverance-2064-SI1_2064_0850174200_195ECM_N0930254SRLC08068_000025J",
+   "image_url": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/shrlc/SI1_2064_0850174200_195ECM_N0930254SRLC08068_000025J01_800.jpg",
+   "page_url": "image.html?id=perseverance-2064-SI1_2064_0850174200_195ECM_N0930254SRLC08068_000025J",
+   "rover": "perseverance",
+   "sol": 2064,
+   "tags": [
+    "close-up",
+    "pale rock",
+    "red-brown ground",
+    "gravel",
+    "sherloc watson"
+   ]
+  },
+  {
    "camera": "SHERLOC_ACI",
    "credit": "NASA/JPL-Caltech",
    "description": "A very close, slightly soft view shows a pale, glossy surface with several large dark irregular patches. Many small dark specks and a thin dark streak are scattered around them.",
@@ -362,6 +400,25 @@
     "dark pits",
     "brown patches",
     "speckled texture"
+   ]
+  },
+  {
+   "camera": "MAST_LEFT",
+   "credit": "NASA/JPL-Caltech/MSSS",
+   "description": "A close-up of a tan rock with a rough, pitted and layered surface, seen against smooth, finely grained ground. The rock has a sharp straight edge on its right side.",
+   "earth_date": "2026-12-11",
+   "grok_score": 4,
+   "id": "curiosity-5100-5100ML1103950001208136E01_DXXX",
+   "image_url": "https://mars.nasa.gov/msl-raw-images/msss/05100/mcam/5100ML1103950001208136E01_DXXX.jpg",
+   "page_url": "image.html?id=curiosity-5100-5100ML1103950001208136E01_DXXX",
+   "rover": "curiosity",
+   "sol": 5100,
+   "tags": [
+    "close-up",
+    "tan rock",
+    "layered rock",
+    "rough texture",
+    "pitted surface"
    ]
   },
   {
@@ -460,6 +517,25 @@
    ]
   },
   {
+   "camera": "MCZ_RIGHT",
+   "credit": "NASA/JPL-Caltech/ASU",
+   "description": "A bright, low-contrast grey close-up of broken, rocky ground with a pale rounded patch in the upper middle. Angular rock fragments and small stones cover the surface.",
+   "earth_date": "2026-12-12",
+   "grok_score": 4,
+   "id": "perseverance-2066-ZR6_2066_0850347752_582EBY_N0930254ZCAM04509_1100LMJ",
+   "image_url": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02066/ids/edr/browse/zcam/ZR6_2066_0850347752_582EBY_N0930254ZCAM04509_1100LMJ01_800.jpg",
+   "page_url": "image.html?id=perseverance-2066-ZR6_2066_0850347752_582EBY_N0930254ZCAM04509_1100LMJ",
+   "rover": "perseverance",
+   "sol": 2066,
+   "tags": [
+    "close-up",
+    "pale patch",
+    "broken rock",
+    "angular fragments",
+    "mastcam z"
+   ]
+  },
+  {
    "camera": "CHEMCAM_RMI",
    "credit": "NASA/JPL-Caltech/LANL/CNES/CNRS/IRAP/IAS/LPG",
    "description": "A circular, grey-toned close-up showing a bright, irregular rock fragment at the upper left against a finely speckled, gravelly surface. A few small pebbles lie in the lower centre.",
@@ -514,6 +590,25 @@
     "gravel",
     "smooth ground",
     "broken rock"
+   ]
+  },
+  {
+   "camera": "MCZ_LEFT",
+   "credit": "NASA/JPL-Caltech/ASU",
+   "description": "A grey close-up of rough, broken ground with a pale, lighter patch near the top centre. Small rocks and fragments are scattered across the surface.",
+   "earth_date": "2026-12-12",
+   "grok_score": 4,
+   "id": "perseverance-2066-ZL6_2066_0850347658_582EBY_N0930254ZCAM04509_1100LMJ",
+   "image_url": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02066/ids/edr/browse/zcam/ZL6_2066_0850347658_582EBY_N0930254ZCAM04509_1100LMJ01_800.jpg",
+   "page_url": "image.html?id=perseverance-2066-ZL6_2066_0850347658_582EBY_N0930254ZCAM04509_1100LMJ",
+   "rover": "perseverance",
+   "sol": 2066,
+   "tags": [
+    "close-up",
+    "pale patch",
+    "broken rock",
+    "gravel",
+    "mastcam z"
    ]
   },
   {
@@ -574,117 +669,22 @@
    ]
   },
   {
-   "camera": "FHAZ_LEFT_B",
-   "credit": "NASA/JPL-Caltech",
-   "description": "Front hazard camera view with the rover's instrument turret at the top centre above rough, layered-looking rock ground. Rover shadows fall across the foreground.",
-   "earth_date": "2026-12-10",
-   "grok_score": 3,
-   "id": "curiosity-5099-FLB_850160385EDR_F1270726FHAZ00200M_",
-   "image_url": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/fcam/FLB_850160385EDR_F1270726FHAZ00200M_.JPG",
-   "page_url": "image.html?id=curiosity-5099-FLB_850160385EDR_F1270726FHAZ00200M_",
-   "rover": "curiosity",
-   "sol": 5099,
-   "tags": [
-    "front hazcam left",
-    "rover hardware",
-    "layered rock",
-    "shadow",
-    "black and white"
-   ]
-  },
-  {
-   "camera": "FHAZ_RIGHT_B",
-   "credit": "NASA/JPL-Caltech",
-   "description": "Front hazard camera view of the robotic arm at upper left above rocky, layered-looking ground, with long shadows of rover parts across the foreground.",
-   "earth_date": "2026-12-10",
-   "grok_score": 3,
-   "id": "curiosity-5099-FRB_850163374EDR_F1270726FHAZ00337M_",
-   "image_url": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/fcam/FRB_850163374EDR_F1270726FHAZ00337M_.JPG",
-   "page_url": "image.html?id=curiosity-5099-FRB_850163374EDR_F1270726FHAZ00337M_",
-   "rover": "curiosity",
-   "sol": 5099,
-   "tags": [
-    "front hazcam right",
-    "robotic arm",
-    "layered rock",
-    "shadow",
-    "black and white"
-   ]
-  },
-  {
-   "camera": "NAV_RIGHT_B",
-   "credit": "NASA/JPL-Caltech",
-   "description": "A wide grayscale view shows a layered ridge of banded rock with a dark cliff face across the middle. Flat, broken pale rocks cover the ground in the foreground under a clear sky.",
-   "earth_date": "2026-12-09",
-   "grok_score": 3,
-   "id": "curiosity-5098-NRB_850060552EDR_S1270726NCAM00594M_",
-   "image_url": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05098/opgs/edr/ncam/NRB_850060552EDR_S1270726NCAM00594M_.JPG",
-   "page_url": "image.html?id=curiosity-5098-NRB_850060552EDR_S1270726NCAM00594M_",
-   "rover": "curiosity",
-   "sol": 5098,
-   "tags": [
-    "layered rock",
-    "ridge",
-    "cliff face",
-    "broken rocks",
-    "grayscale"
-   ]
-  },
-  {
-   "camera": "NAV_RIGHT_B",
-   "credit": "NASA/JPL-Caltech",
-   "description": "A dark, layered ridge rises above a slope covered in flat, broken rock fragments. Pale bands of rock run along the ridge beneath a bright, clear sky.",
-   "earth_date": "2026-12-09",
-   "grok_score": 3,
-   "id": "curiosity-5098-NRB_850060565EDR_S1270726NCAM00594M_",
-   "image_url": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05098/opgs/edr/ncam/NRB_850060565EDR_S1270726NCAM00594M_.JPG",
-   "page_url": "image.html?id=curiosity-5098-NRB_850060565EDR_S1270726NCAM00594M_",
-   "rover": "curiosity",
-   "sol": 5098,
-   "tags": [
-    "layered ridge",
-    "rock fragments",
-    "pale bands",
-    "slope",
-    "navcam view"
-   ]
-  },
-  {
-   "camera": "MAST_RIGHT",
+   "camera": "MAHLI",
    "credit": "NASA/JPL-Caltech/MSSS",
-   "description": "A grayscale view shows banded rock layers sloping across the frame under a pale, empty sky. Dark ledges run diagonally, with lighter, rubble-strewn ground below them and a few white patches at the bottom.",
-   "earth_date": "2026-12-05",
+   "description": "Tilted view of tan layered rock and a smooth drift of sand running diagonally across the frame. Darker ridged rock lines the lower right, and a patch of sky appears in the bottom corner.",
+   "earth_date": "2026-12-12",
    "grok_score": 3,
-   "id": "curiosity-5094-5094MR1103610022602835C00_DXXX",
-   "image_url": "https://mars.nasa.gov/msl-raw-images/msss/05094/mcam/5094MR1103610022602835C00_DXXX.jpg",
-   "page_url": "image.html?id=curiosity-5094-5094MR1103610022602835C00_DXXX",
+   "id": "curiosity-5101-5101MH0003900011900469C00_DXXX",
+   "image_url": "https://mars.nasa.gov/msl-raw-images/msss/05101/mhli/5101MH0003900011900469C00_DXXX.jpg",
+   "page_url": "image.html?id=curiosity-5101-5101MH0003900011900469C00_DXXX",
    "rover": "curiosity",
-   "sol": 5094,
+   "sol": 5101,
    "tags": [
     "layered rock",
-    "banded slope",
-    "ledges",
-    "rubble",
-    "grayscale"
-   ]
-  },
-  {
-   "camera": "CHEMCAM_RMI",
-   "credit": "NASA/JPL-Caltech/LANL/CNES/CNRS/IRAP/IAS/LPG",
-   "description": "A round-framed, light-toned view of a layered rock face above a gently sloping, rubble-strewn surface. Bright glare covers part of the middle of the frame.",
-   "earth_date": "2026-12-05",
-   "grok_score": 3,
-   "id": "curiosity-5094-CR0_849710537EDR_F1270468CCAM02094M_",
-   "image_url": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05094/opgs/edr/ccam/CR0_849710537EDR_F1270468CCAM02094M_.JPG",
-   "page_url": "image.html?id=curiosity-5094-CR0_849710537EDR_F1270468CCAM02094M_",
-   "rover": "curiosity",
-   "sol": 5094,
-   "tags": [
-    "layered rock",
-    "rubble",
-    "slope",
-    "glare",
-    "chemcam"
+    "sand drift",
+    "tilted view",
+    "tan rock",
+    "ridges"
    ]
   }
  ],
