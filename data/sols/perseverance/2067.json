@@ -1,0 +1,295 @@
+{
+ "earth_date": "2026-12-13",
+ "images": [
+  {
+   "camera": "PIXL_MCC",
+   "caption": "NASA's Mars Perseverance rover acquired this image using its PIXL Micro Context Camera, located on the turret at the end of the rover's robotic arm. This image was acquired on Dec. 13, 2026 (Sol 2067) at the local mean solar time of 07:01:59.",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-13T07:25:00.737",
+   "description": {
+    "features": [
+     "close-up",
+     "rocks"
+    ],
+    "generated_at": "2026-12-13T21:21:30Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Rough, lumpy rock texture in a washed-out close-up.",
+    "oddity_score": 3,
+    "provider": "grok-bot",
+    "quality": "partial",
+    "source": "ai",
+    "tags": [
+     "pixl",
+     "close-up",
+     "rough rock",
+     "pitted surface",
+     "bright"
+    ],
+    "text": "A bright, washed-out close-up of a rough, pitted rock surface with a dark rounded shape at the top edge. The brightest area is a lumpy, textured patch near the centre."
+   },
+   "drive": 254,
+   "earth_date": "2026-12-13",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/pixl/PCW_2067_0850417155_000ECM_N09302547815173172346075J01.png",
+   "id": "perseverance-2067-PCW_2067_0850417155_000ECM_N09302547815173172346075J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/pixl/PCW_2067_0850417155_000ECM_N09302547815173172346075J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/pixl/PCW_2067_0850417155_000ECM_N09302547815173172346075J01_1200.jpg",
+   "imageid": "PCW_2067_0850417155_000ECM_N09302547815173172346075J",
+   "loc": {
+    "lat": 18.435551,
+    "lon": 77.232748,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/PCW_2067_0850417155_000ECM_N09302547815173172346075J",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2067,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/pixl/PCW_2067_0850417155_000ECM_N09302547815173172346075J01_320.jpg",
+   "title": "Mars Perseverance Sol 2067: PIXL Camera"
+  },
+  {
+   "camera": "PIXL_MCC",
+   "caption": "NASA's Mars Perseverance rover acquired this image using its PIXL Micro Context Camera, located on the turret at the end of the rover's robotic arm. This image was acquired on Dec. 13, 2026 (Sol 2067) at the local mean solar time of 07:03:44.",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-13T07:26:48.737",
+   "drive": 254,
+   "earth_date": "2026-12-13",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/pixl/PCW_2067_0850417263_000ECM_N09302547815173172348075J01.png",
+   "id": "perseverance-2067-PCW_2067_0850417263_000ECM_N09302547815173172348075J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/pixl/PCW_2067_0850417263_000ECM_N09302547815173172348075J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/pixl/PCW_2067_0850417263_000ECM_N09302547815173172348075J01_1200.jpg",
+   "imageid": "PCW_2067_0850417263_000ECM_N09302547815173172348075J",
+   "loc": {
+    "lat": 18.435551,
+    "lon": 77.232748,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/PCW_2067_0850417263_000ECM_N09302547815173172348075J",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2067,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/pixl/PCW_2067_0850417263_000ECM_N09302547815173172348075J01_320.jpg",
+   "title": "Mars Perseverance Sol 2067: PIXL Camera"
+  },
+  {
+   "camera": "FRONT_HAZCAM_LEFT_A",
+   "caption": "NASA's Mars Perseverance rover acquired this image of the area in front of it using its onboard Front Left Hazard Avoidance Camera A. This image was acquired on Dec. 13, 2026 (Sol 2067) at the local mean solar time of 10:56:28.",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-13T11:25:57.848",
+   "description": {
+    "features": [
+     "rover hardware",
+     "rocks",
+     "shadow",
+     "horizon",
+     "wheel tracks"
+    ],
+    "generated_at": "2026-12-13T21:21:30Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Arm held over ground, ordinary rocky terrain.",
+    "oddity_score": 3,
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "front hazcam",
+     "robotic arm",
+     "pebbles",
+     "rocky ground",
+     "shadow",
+     "rover hardware"
+    ],
+    "text": "The front hazard camera shows the robotic arm and its tool turret held over rocky, pebble-covered orange-brown ground. The arm casts a long shadow and a few flat rocks lie near the turret."
+   },
+   "drive": 254,
+   "earth_date": "2026-12-13",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/fcam/FLF_2067_0850431610_441ECM_N0930254FHAZ00206_01_295J01.png",
+   "id": "perseverance-2067-FLF_2067_0850431610_441ECM_N0930254FHAZ00206_01_295J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/fcam/FLF_2067_0850431610_441ECM_N0930254FHAZ00206_01_295J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/fcam/FLF_2067_0850431610_441ECM_N0930254FHAZ00206_01_295J01_1200.jpg",
+   "imageid": "FLF_2067_0850431610_441ECM_N0930254FHAZ00206_01_295J",
+   "loc": {
+    "lat": 18.435551,
+    "lon": 77.232748,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FLF_2067_0850431610_441ECM_N0930254FHAZ00206_01_295J",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2067,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/fcam/FLF_2067_0850431610_441ECM_N0930254FHAZ00206_01_295J01_320.jpg",
+   "title": "Mars Perseverance Sol 2067: Front Left Hazard Avoidance Camera (Hazcam)"
+  },
+  {
+   "camera": "FRONT_HAZCAM_RIGHT_A",
+   "caption": "NASA's Mars Perseverance rover acquired this image of the area in front of it using its onboard Front Right Hazard Avoidance Camera A. This image was acquired on Dec. 13, 2026 (Sol 2067) at the local mean solar time of 10:56:28.",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-13T11:25:57.971",
+   "description": {
+    "features": [
+     "rover hardware",
+     "rocks",
+     "shadow",
+     "horizon",
+     "wheel tracks"
+    ],
+    "generated_at": "2026-12-13T21:21:30Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Arm and wheel over ordinary rocky ground.",
+    "oddity_score": 3,
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "front hazcam",
+     "robotic arm",
+     "wheel",
+     "pebbles",
+     "rocky ground",
+     "horizon"
+    ],
+    "text": "The right front hazard camera shows the robotic arm and turret above pebbly, rocky orange-brown ground, with part of a wheel at lower right. Faint tracks mark the soil and a low hill sits on the horizon."
+   },
+   "drive": 254,
+   "earth_date": "2026-12-13",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/fcam/FRF_2067_0850431610_441ECM_N0930254FHAZ00206_01_295J01.png",
+   "id": "perseverance-2067-FRF_2067_0850431610_441ECM_N0930254FHAZ00206_01_295J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/fcam/FRF_2067_0850431610_441ECM_N0930254FHAZ00206_01_295J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/fcam/FRF_2067_0850431610_441ECM_N0930254FHAZ00206_01_295J01_1200.jpg",
+   "imageid": "FRF_2067_0850431610_441ECM_N0930254FHAZ00206_01_295J",
+   "loc": {
+    "lat": 18.435551,
+    "lon": 77.232748,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/FRF_2067_0850431610_441ECM_N0930254FHAZ00206_01_295J",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2067,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/fcam/FRF_2067_0850431610_441ECM_N0930254FHAZ00206_01_295J01_320.jpg",
+   "title": "Mars Perseverance Sol 2067: Front Right Hazard Avoidance Camera (Hazcam)"
+  },
+  {
+   "camera": "SUPERCAM_RMI",
+   "caption": "NASA's Mars Perseverance rover acquired this image using the SuperCam Remote Micro-Imager, located at the top of the rover's mast. This image was acquired on Dec. 13, 2026 (Sol 2067) at the local mean solar time of 11:24:47.",
+   "credit": "NASA/JPL-Caltech/LANL/CNES/IRAP",
+   "date_taken": "2026-12-13T11:55:15.905",
+   "description": {
+    "features": [
+     "close-up",
+     "rocks"
+    ],
+    "generated_at": "2026-12-13T21:21:30Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Dim, low-detail view of a rough rock surface.",
+    "oddity_score": 2,
+    "provider": "grok-bot",
+    "quality": "dark",
+    "source": "ai",
+    "tags": [
+     "supercam",
+     "close-up",
+     "rock surface",
+     "dim",
+     "circular frame"
+    ],
+    "text": "A dim, circular close-up of a rough rock surface, with a lighter, textured band across the middle and darker rock around it. Detail is low because the image is dark."
+   },
+   "drive": 254,
+   "earth_date": "2026-12-13",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/scam/LRE_2067_0850433370_019ECM_N0930254SCAM01067_0010I6J01.png",
+   "id": "perseverance-2067-LRE_2067_0850433370_019ECM_N0930254SCAM01067_0010I6J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/scam/LRE_2067_0850433370_019ECM_N0930254SCAM01067_0010I6J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/scam/LRE_2067_0850433370_019ECM_N0930254SCAM01067_0010I6J01_1200.jpg",
+   "imageid": "LRE_2067_0850433370_019ECM_N0930254SCAM01067_0010I6J",
+   "loc": {
+    "lat": 18.435551,
+    "lon": 77.232748,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/LRE_2067_0850433370_019ECM_N0930254SCAM01067_0010I6J",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2067,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/scam/LRE_2067_0850433370_019ECM_N0930254SCAM01067_0010I6J01_320.jpg",
+   "title": "Mars Perseverance Sol 2067: SuperCam Camera"
+  },
+  {
+   "camera": "SUPERCAM_RMI",
+   "caption": "NASA's Mars Perseverance rover acquired this image using the SuperCam Remote Micro-Imager, located at the top of the rover's mast. This image was acquired on Dec. 13, 2026 (Sol 2067) at the local mean solar time of 11:24:47.",
+   "credit": "NASA/JPL-Caltech/LANL/CNES/IRAP",
+   "date_taken": "2026-12-13T11:55:15.905",
+   "drive": 254,
+   "earth_date": "2026-12-13",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/scam/LRF_2067_0850433370_019EBY_N0930254SCAM01067_0010I6J01.png",
+   "id": "perseverance-2067-LRF_2067_0850433370_019EBY_N0930254SCAM01067_0010I6J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/scam/LRF_2067_0850433370_019EBY_N0930254SCAM01067_0010I6J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/scam/LRF_2067_0850433370_019EBY_N0930254SCAM01067_0010I6J01_1200.jpg",
+   "imageid": "LRF_2067_0850433370_019EBY_N0930254SCAM01067_0010I6J",
+   "loc": {
+    "lat": 18.435551,
+    "lon": 77.232748,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/LRF_2067_0850433370_019EBY_N0930254SCAM01067_0010I6J",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2067,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/scam/LRF_2067_0850433370_019EBY_N0930254SCAM01067_0010I6J01_320.jpg",
+   "title": "Mars Perseverance Sol 2067: SuperCam Camera"
+  },
+  {
+   "camera": "SUPERCAM_RMI",
+   "caption": "NASA's Mars Perseverance rover acquired this image using the SuperCam Remote Micro-Imager, located at the top of the rover's mast. This image was acquired on Dec. 13, 2026 (Sol 2067) at the local mean solar time of 12:08:19.",
+   "credit": "NASA/JPL-Caltech/LANL/CNES/IRAP",
+   "date_taken": "2026-12-13T12:40:00.266",
+   "drive": 254,
+   "earth_date": "2026-12-13",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/scam/LRE_2067_0850436054_242ECM_N0930254SCAM01067_0100I6J01.png",
+   "id": "perseverance-2067-LRE_2067_0850436054_242ECM_N0930254SCAM01067_0100I6J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/scam/LRE_2067_0850436054_242ECM_N0930254SCAM01067_0100I6J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/scam/LRE_2067_0850436054_242ECM_N0930254SCAM01067_0100I6J01_1200.jpg",
+   "imageid": "LRE_2067_0850436054_242ECM_N0930254SCAM01067_0100I6J",
+   "loc": {
+    "lat": 18.435551,
+    "lon": 77.232748,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/LRE_2067_0850436054_242ECM_N0930254SCAM01067_0100I6J",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2067,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/scam/LRE_2067_0850436054_242ECM_N0930254SCAM01067_0100I6J01_320.jpg",
+   "title": "Mars Perseverance Sol 2067: SuperCam Camera"
+  },
+  {
+   "camera": "SUPERCAM_RMI",
+   "caption": "NASA's Mars Perseverance rover acquired this image using the SuperCam Remote Micro-Imager, located at the top of the rover's mast. This image was acquired on Dec. 13, 2026 (Sol 2067) at the local mean solar time of 12:08:19.",
+   "credit": "NASA/JPL-Caltech/LANL/CNES/IRAP",
+   "date_taken": "2026-12-13T12:40:00.266",
+   "drive": 254,
+   "earth_date": "2026-12-13",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/scam/LRF_2067_0850436054_242EBY_N0930254SCAM01067_0100I6J01.png",
+   "id": "perseverance-2067-LRF_2067_0850436054_242EBY_N0930254SCAM01067_0100I6J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/scam/LRF_2067_0850436054_242EBY_N0930254SCAM01067_0100I6J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/scam/LRF_2067_0850436054_242EBY_N0930254SCAM01067_0100I6J01_1200.jpg",
+   "imageid": "LRF_2067_0850436054_242EBY_N0930254SCAM01067_0100I6J",
+   "loc": {
+    "lat": 18.435551,
+    "lon": 77.232748,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/LRF_2067_0850436054_242EBY_N0930254SCAM01067_0100I6J",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2067,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/scam/LRF_2067_0850436054_242EBY_N0930254SCAM01067_0100I6J01_320.jpg",
+   "title": "Mars Perseverance Sol 2067: SuperCam Camera"
+  }
+ ],
+ "rover": "perseverance",
+ "sol": 2067
+}

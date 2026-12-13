@@ -422,6 +422,25 @@
    ]
   },
   {
+   "camera": "MAST_LEFT",
+   "credit": "NASA/JPL-Caltech/MSSS",
+   "description": "A close view of ground made of thin, layered, finely ribbed rock with small flat pieces scattered on top. The layers run roughly horizontally and the colour is a warm tan.",
+   "earth_date": "2026-12-11",
+   "grok_score": 4,
+   "id": "curiosity-5100-5100ML1103940001208126E01_DXXX",
+   "image_url": "https://mars.nasa.gov/msl-raw-images/msss/05100/mcam/5100ML1103940001208126E01_DXXX.jpg",
+   "page_url": "image.html?id=curiosity-5100-5100ML1103940001208126E01_DXXX",
+   "rover": "curiosity",
+   "sol": 5100,
+   "tags": [
+    "mastcam",
+    "layered rock",
+    "thin layers",
+    "ribbed texture",
+    "tan ground"
+   ]
+  },
+  {
    "camera": "NAV_LEFT_B",
    "credit": "NASA/JPL-Caltech",
    "description": "Dark sandy ground is broken by pale, layered rock outcrops, including a large curved block near the centre of the frame. Part of the rover deck and a round target appear along the bottom edge.",
@@ -536,6 +555,25 @@
    ]
   },
   {
+   "camera": "MAHLI",
+   "credit": "NASA/JPL-Caltech/MSSS",
+   "description": "An extreme close-up of a rock surface shows a rough, orange-tan texture of fine ridges and flaky, crumbly edges. A small pale patch sits in the lower left and the whole frame is filled by rock.",
+   "earth_date": "2026-12-13",
+   "grok_score": 4,
+   "id": "curiosity-5102-5102MH0001900011900527C00_DXXX",
+   "image_url": "https://mars.nasa.gov/msl-raw-images/msss/05102/mhli/5102MH0001900011900527C00_DXXX.jpg",
+   "page_url": "image.html?id=curiosity-5102-5102MH0001900011900527C00_DXXX",
+   "rover": "curiosity",
+   "sol": 5102,
+   "tags": [
+    "mahli",
+    "rock texture",
+    "close-up",
+    "ridged surface",
+    "orange tan"
+   ]
+  },
+  {
    "camera": "CHEMCAM_RMI",
    "credit": "NASA/JPL-Caltech/LANL/CNES/CNRS/IRAP/IAS/LPG",
    "description": "A circular, grey-toned close-up showing a bright, irregular rock fragment at the upper left against a finely speckled, gravelly surface. A few small pebbles lie in the lower centre.",
@@ -647,44 +685,6 @@
     "dark patches",
     "crack",
     "bright surface"
-   ]
-  },
-  {
-   "camera": "SHERLOC_ACI",
-   "credit": "NASA/JPL-Caltech",
-   "description": "A greyscale close-up shows a pale, glinting surface with dark, rounded patches and many small dark specks. Two dark patches nearly join in the centre of the frame.",
-   "earth_date": "2026-12-03",
-   "grok_score": 4,
-   "id": "perseverance-2057-SC2_2057_0849583455_355ECM_N0930000SRLC00251_0000LMJ",
-   "image_url": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02057/ids/edr/browse/shrlc/SC2_2057_0849583455_355ECM_N0930000SRLC00251_0000LMJ01_800.jpg",
-   "page_url": "image.html?id=perseverance-2057-SC2_2057_0849583455_355ECM_N0930000SRLC00251_0000LMJ",
-   "rover": "perseverance",
-   "sol": 2057,
-   "tags": [
-    "close-up",
-    "pale surface",
-    "dark patches",
-    "dark specks",
-    "greyscale"
-   ]
-  },
-  {
-   "camera": "MAHLI",
-   "credit": "NASA/JPL-Caltech/MSSS",
-   "description": "Tilted view of tan layered rock and a smooth drift of sand running diagonally across the frame. Darker ridged rock lines the lower right, and a patch of sky appears in the bottom corner.",
-   "earth_date": "2026-12-12",
-   "grok_score": 3,
-   "id": "curiosity-5101-5101MH0003900011900469C00_DXXX",
-   "image_url": "https://mars.nasa.gov/msl-raw-images/msss/05101/mhli/5101MH0003900011900469C00_DXXX.jpg",
-   "page_url": "image.html?id=curiosity-5101-5101MH0003900011900469C00_DXXX",
-   "rover": "curiosity",
-   "sol": 5101,
-   "tags": [
-    "layered rock",
-    "sand drift",
-    "tilted view",
-    "tan rock",
-    "ridges"
    ]
   }
  ],

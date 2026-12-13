@@ -409,6 +409,29 @@
    "caption": "NASA's Mars Perseverance rover acquired this image using its onboard Left Navigation Camera (Navcam). The camera is located high on the rover's mast and aids in driving. This image was acquired on Dec. 10, 2026 (Sol 2064) at the local mean solar time of 12:55:03.",
    "credit": "NASA/JPL-Caltech",
    "date_taken": "2026-12-10T11:29:02.230",
+   "description": {
+    "features": [
+     "rover hardware",
+     "shadow"
+    ],
+    "generated_at": "2026-12-13T21:21:30Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Rover deck hardware and shadow on pebbly ground.",
+    "oddity_score": 2,
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "navcam",
+     "rover deck",
+     "cables",
+     "fiducial marker",
+     "shadow",
+     "pebbles"
+    ],
+    "text": "A navigation camera view of the rover's deck, with cabling, bolts and a small round fiducial marker at lower left, and a square marker on the deck. The mast's shadow falls on pebbly ground at upper right."
+   },
    "drive": 254,
    "earth_date": "2026-12-10",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NLF_2064_0850172597_097ECM_N0930254NCAM00347_07_195J01.png",
@@ -551,6 +574,29 @@
    "caption": "NASA's Mars Perseverance rover acquired this image using its onboard Right Navigation Camera (Navcam). The camera is located high on the rover's mast and aids in driving. This image was acquired on Dec. 10, 2026 (Sol 2064) at the local mean solar time of 12:55:03.",
    "credit": "NASA/JPL-Caltech",
    "date_taken": "2026-12-10T11:29:02.573",
+   "description": {
+    "features": [
+     "rover hardware",
+     "shadow",
+     "rocks"
+    ],
+    "generated_at": "2026-12-13T21:21:30Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Rover shadow on pebbly ground, ordinary scene.",
+    "oddity_score": 2,
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "navcam",
+     "rover hardware",
+     "mast shadow",
+     "pebbly ground",
+     "rocks"
+    ],
+    "text": "A navigation camera view of rover hardware, with the mast casting a long shadow across pebbly orange-brown ground. A rock cluster sits at upper right and parts of the deck and a mechanism fill the lower part of the frame."
+   },
    "drive": 254,
    "earth_date": "2026-12-10",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NRF_2064_0850172597_097ECM_N0930254NCAM00347_07_195J01.png",

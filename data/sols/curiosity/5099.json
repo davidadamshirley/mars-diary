@@ -710,6 +710,32 @@
    "caption": "This image was taken by Rear Hazard Avoidance Camera (Rear Hazcam) onboard NASA's Mars rover Curiosity on Sol 5099 (2026-12-10 09:43:46 UTC).",
    "credit": "NASA/JPL-Caltech",
    "date_taken": "2026-12-10T09:43:46.000Z",
+   "description": {
+    "features": [
+     "rocks",
+     "wheel tracks",
+     "rover hardware",
+     "horizon",
+     "shadow"
+    ],
+    "generated_at": "2026-12-13T21:21:30Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Wheel tracks beside large pale rocks.",
+    "oddity_score": 3,
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "rear hazcam",
+     "wheel tracks",
+     "pale rocks",
+     "rocky ground",
+     "wheel",
+     "horizon"
+    ],
+    "text": "A grayscale rear hazard camera view of rock-strewn ground, with clear zigzag wheel tracks in the middle and part of a wheel at left. Large pale rocks sit at right and bottom, with low hills on the horizon."
+   },
    "drive": 726,
    "earth_date": "2026-12-10",
    "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/rcam/RLB_850163422EDR_F1270726RHAZ00337M_.JPG",
@@ -734,6 +760,32 @@
    "caption": "This image was taken by Rear Hazard Avoidance Camera (Rear Hazcam) onboard NASA's Mars rover Curiosity on Sol 5099 (2026-12-10 09:43:46 UTC).",
    "credit": "NASA/JPL-Caltech",
    "date_taken": "2026-12-10T09:43:46.000Z",
+   "description": {
+    "features": [
+     "rocks",
+     "wheel tracks",
+     "rover hardware",
+     "horizon",
+     "shadow"
+    ],
+    "generated_at": "2026-12-13T21:21:30Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Stereo partner of a wheel-track and pale-rock scene.",
+    "oddity_score": 3,
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "rear hazcam",
+     "wheel tracks",
+     "pale rocks",
+     "rocky ground",
+     "wheel",
+     "horizon"
+    ],
+    "text": "A grayscale rear hazard camera view, from the right-hand camera, of rock-strewn ground with zigzag wheel tracks and part of a wheel at left. Large pale rocks sit at right and bottom, with low hills beyond."
+   },
    "drive": 726,
    "earth_date": "2026-12-10",
    "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05099/opgs/edr/rcam/RRB_850163422EDR_F1270726RHAZ00337M_.JPG",
