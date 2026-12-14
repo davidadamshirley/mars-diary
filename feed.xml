@@ -5,8 +5,22 @@
 <link>https://marsdiary.app/</link>
 <description>An open, plain-English archive of NASA Perseverance and Curiosity raw rover images.</description>
 <language>en</language>
-<lastBuildDate>Sun, 13 Dec 2026 21:21:33 +0000</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 21:24:59 +0000</lastBuildDate>
 <atom:link href="https://marsdiary.app/feed.xml" rel="self" type="application/rss+xml"/>
+<item>
+<title>Curiosity · Sol 5103 (2026-12-14)</title>
+<link>https://marsdiary.app/index.html?rover=curiosity&amp;sol=5103</link>
+<guid isPermaLink="false">mars-diary-curiosity-5103</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;img src="https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ncam/NRB_850502558EDR_M1271026NCAM00579M_.JPG" alt="A grayscale view of a layered hillside with a pale rock cap at the top, sloping down to flat ground with scattered rocks. A hazy, brighter landscape appears in the distance on the right under a pale sky."/&gt;&lt;br/&gt;A grayscale view of a layered hillside with a pale rock cap at the top, sloping down to flat ground with scattered rocks. A hazy, brighter landscape appears in the distance on the right under a pale sky. &lt;em&gt;(Described by Grok)&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ccam/CR0_850503409EDR_F1271026CCAM04101M_.JPG" alt="A close-up grayscale view of a pale, angular rock with a rough, layered surface, surrounded by smaller rounded pebbles on fine sand. The frame is circular with dark corners."/&gt;&lt;br/&gt;A close-up grayscale view of a pale, angular rock with a rough, layered surface, surrounded by smaller rounded pebbles on fine sand. The frame is circular with dark corners. &lt;em&gt;(Described by Grok)&lt;/em&gt;&lt;/p&gt;&lt;p&gt;&lt;img src="https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ncam/NLB_850508702EDR_D1271026TRAV01539M_.JPG" alt="A dark, grainy view of the ground covered with flat, angular pale rock slabs and smaller fragments set in darker soil. The image fills only part of the frame."/&gt;&lt;br/&gt;A dark, grainy view of the ground covered with flat, angular pale rock slabs and smaller fragments set in darker soil. The image fills only part of the frame. &lt;em&gt;(Described by Grok)&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Image: NASA/JPL-Caltech. Raw, unprocessed images; not affiliated with or endorsed by NASA.&lt;/p&gt;</description>
+</item>
+<item>
+<title>Perseverance · Sol 2068 (2026-12-14)</title>
+<link>https://marsdiary.app/index.html?rover=perseverance&amp;sol=2068</link>
+<guid isPermaLink="false">mars-diary-perseverance-2068</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<description>&lt;p&gt;&lt;img src="https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02068/ids/edr/browse/pixl/PCW_2068_0850499867_000ECM_N09302547819760671664075J01_320.jpg" alt="A blurry, low-contrast close-up of a rough, cracked rock surface with scattered bright patches. A dark rounded shape occupies the top edge of the frame."/&gt;&lt;br/&gt;A blurry, low-contrast close-up of a rough, cracked rock surface with scattered bright patches. A dark rounded shape occupies the top edge of the frame. &lt;em&gt;(Described by Grok)&lt;/em&gt;&lt;/p&gt;&lt;p&gt;Image: NASA/JPL-Caltech. Raw, unprocessed images; not affiliated with or endorsed by NASA.&lt;/p&gt;</description>
+</item>
 <item>
 <title>Curiosity · Sol 5102 (2026-12-13)</title>
 <link>https://marsdiary.app/index.html?rover=curiosity&amp;sol=5102</link>

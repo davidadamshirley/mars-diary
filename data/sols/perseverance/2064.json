@@ -456,6 +456,31 @@
    "caption": "NASA's Mars Perseverance rover acquired this image using its onboard Left Navigation Camera (Navcam). The camera is located high on the rover's mast and aids in driving. This image was acquired on Dec. 10, 2026 (Sol 2064) at the local mean solar time of 12:55:03.",
    "credit": "NASA/JPL-Caltech",
    "date_taken": "2026-12-10T11:29:02.230",
+   "description": {
+    "features": [
+     "rocks",
+     "wheel tracks",
+     "rover hardware",
+     "shadow"
+    ],
+    "generated_at": "2026-12-14T21:24:55Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Clear wheel tracks across pebbly ground; mildly interesting.",
+    "oddity_score": 3,
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "wheel tracks",
+     "pebbles",
+     "rocky ground",
+     "rover wheel",
+     "rover hardware",
+     "shadow"
+    ],
+    "text": "A view of rust-brown ground with scattered pebbles and rocks, and a set of regular parallel wheel tracks running down the right side. Part of the rover's mast hardware and a wheel appear at the bottom, with a dark shadow at the left."
+   },
    "drive": 254,
    "earth_date": "2026-12-10",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NLF_2064_0850172597_097ECM_N0930254NCAM00347_10_195J01.png",
@@ -621,6 +646,30 @@
    "caption": "NASA's Mars Perseverance rover acquired this image using its onboard Right Navigation Camera (Navcam). The camera is located high on the rover's mast and aids in driving. This image was acquired on Dec. 10, 2026 (Sol 2064) at the local mean solar time of 12:55:03.",
    "credit": "NASA/JPL-Caltech",
    "date_taken": "2026-12-10T11:29:02.573",
+   "description": {
+    "features": [
+     "rocks",
+     "wheel tracks",
+     "rover hardware",
+     "sand"
+    ],
+    "generated_at": "2026-12-14T21:24:55Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Clear wheel tracks across pebbly ground; mildly interesting.",
+    "oddity_score": 3,
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "wheel tracks",
+     "pebbles",
+     "rocky ground",
+     "rover wheel",
+     "sand"
+    ],
+    "text": "A view of rust-brown ground with scattered pebbles and rocks, and regular parallel wheel tracks running across the upper right. A rover wheel is visible at the bottom."
+   },
    "drive": 254,
    "earth_date": "2026-12-10",
    "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NRF_2064_0850172597_097ECM_N0930254NCAM00347_10_195J01.png",

@@ -327,6 +327,44 @@
    ]
   },
   {
+   "camera": "MCZ_LEFT",
+   "credit": "NASA/JPL-Caltech/ASU",
+   "description": "A grayscale view of broken, jagged rock with a bright, pale patch near the center, surrounded by loose fragments and gravel.",
+   "earth_date": "2026-12-12",
+   "grok_score": 5,
+   "id": "perseverance-2066-ZL5_2066_0850347678_582EBY_N0930254ZCAM04509_1100LMJ",
+   "image_url": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02066/ids/edr/browse/zcam/ZL5_2066_0850347678_582EBY_N0930254ZCAM04509_1100LMJ01_800.jpg",
+   "page_url": "image.html?id=perseverance-2066-ZL5_2066_0850347678_582EBY_N0930254ZCAM04509_1100LMJ",
+   "rover": "perseverance",
+   "sol": 2066,
+   "tags": [
+    "broken rock",
+    "bright patch",
+    "fragments",
+    "gravel",
+    "grayscale"
+   ]
+  },
+  {
+   "camera": "MCZ_RIGHT",
+   "credit": "NASA/JPL-Caltech/ASU",
+   "description": "A grayscale view of fractured, jagged rock with a bright pale patch near the center and loose fragments around it. It matches the neighboring camera view of the same spot.",
+   "earth_date": "2026-12-12",
+   "grok_score": 5,
+   "id": "perseverance-2066-ZR5_2066_0850347777_582EBY_N0930254ZCAM04509_1100LMJ",
+   "image_url": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02066/ids/edr/browse/zcam/ZR5_2066_0850347777_582EBY_N0930254ZCAM04509_1100LMJ01_800.jpg",
+   "page_url": "image.html?id=perseverance-2066-ZR5_2066_0850347777_582EBY_N0930254ZCAM04509_1100LMJ",
+   "rover": "perseverance",
+   "sol": 2066,
+   "tags": [
+    "broken rock",
+    "bright patch",
+    "fragments",
+    "gravel",
+    "grayscale"
+   ]
+  },
+  {
    "camera": "SHERLOC_WATSON",
    "credit": "NASA/JPL-Caltech",
    "description": "A close-up of rough, orange-brown rock with a knobbly, clustered texture. Small dark grains are scattered in the crevices.",
@@ -419,6 +457,25 @@
     "layered rock",
     "rough texture",
     "pitted surface"
+   ]
+  },
+  {
+   "camera": "MAST_RIGHT",
+   "credit": "NASA/JPL-Caltech/MSSS",
+   "description": "A telephoto grayscale view of dark, layered rock outcrops on a slope above a wide band of smooth sand with soft ripples. A rocky strip separates the outcrops from the sand.",
+   "earth_date": "2026-12-13",
+   "grok_score": 4,
+   "id": "curiosity-5102-5102MR1103990002603011C00_DXXX",
+   "image_url": "https://mars.nasa.gov/msl-raw-images/msss/05102/mcam/5102MR1103990002603011C00_DXXX.jpg",
+   "page_url": "image.html?id=curiosity-5102-5102MR1103990002603011C00_DXXX",
+   "rover": "curiosity",
+   "sol": 5102,
+   "tags": [
+    "layered outcrop",
+    "sand",
+    "dune",
+    "rocks",
+    "telephoto"
    ]
   },
   {
@@ -517,6 +574,25 @@
    ]
   },
   {
+   "camera": "SHERLOC_WATSON",
+   "credit": "NASA/JPL-Caltech",
+   "description": "A grayscale close-up of a rough, cracked rock surface with many small bright, whitish patches among darker areas. The dark edge at the right is a blank margin.",
+   "earth_date": "2026-12-13",
+   "grok_score": 4,
+   "id": "perseverance-2067-SI3_2067_0850475643_242ECM_N0930254SRLC08060_0000LMJ",
+   "image_url": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02067/ids/edr/browse/shrlc/SI3_2067_0850475643_242ECM_N0930254SRLC08060_0000LMJ01_800.jpg",
+   "page_url": "image.html?id=perseverance-2067-SI3_2067_0850475643_242ECM_N0930254SRLC08060_0000LMJ",
+   "rover": "perseverance",
+   "sol": 2067,
+   "tags": [
+    "close-up",
+    "cracked rock",
+    "bright patches",
+    "rock texture",
+    "grayscale"
+   ]
+  },
+  {
    "camera": "CHEMCAM_RMI",
    "credit": "NASA/JPL-Caltech/LANL/CNES/CNRS/IRAP/IAS/LPG",
    "description": "A circular greyscale close-up shows a pale, rough rock face covered in small knobbly bumps. A dark, irregular cavity sits near the centre, and a dark gap runs down the right side of the frame.",
@@ -609,82 +685,6 @@
     "small pit",
     "close-up",
     "chemcam"
-   ]
-  },
-  {
-   "camera": "MAST_LEFT",
-   "credit": "NASA/JPL-Caltech/MSSS",
-   "description": "A roughly oval patch of smooth, finer ground is ringed by flaky, broken plates of rock. Scattered stones dot the surrounding gravelly surface.",
-   "earth_date": "2026-12-05",
-   "grok_score": 4,
-   "id": "curiosity-5094-5094ML1103620021207934C00_DXXX",
-   "image_url": "https://mars.nasa.gov/msl-raw-images/msss/05094/mcam/5094ML1103620021207934C00_DXXX.jpg",
-   "page_url": "image.html?id=curiosity-5094-5094ML1103620021207934C00_DXXX",
-   "rover": "curiosity",
-   "sol": 5094,
-   "tags": [
-    "oval patch",
-    "rock plates",
-    "gravel",
-    "smooth ground",
-    "broken rock"
-   ]
-  },
-  {
-   "camera": "MCZ_LEFT",
-   "credit": "NASA/JPL-Caltech/ASU",
-   "description": "A grey close-up of rough, broken ground with a pale, lighter patch near the top centre. Small rocks and fragments are scattered across the surface.",
-   "earth_date": "2026-12-12",
-   "grok_score": 4,
-   "id": "perseverance-2066-ZL6_2066_0850347658_582EBY_N0930254ZCAM04509_1100LMJ",
-   "image_url": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02066/ids/edr/browse/zcam/ZL6_2066_0850347658_582EBY_N0930254ZCAM04509_1100LMJ01_800.jpg",
-   "page_url": "image.html?id=perseverance-2066-ZL6_2066_0850347658_582EBY_N0930254ZCAM04509_1100LMJ",
-   "rover": "perseverance",
-   "sol": 2066,
-   "tags": [
-    "close-up",
-    "pale patch",
-    "broken rock",
-    "gravel",
-    "mastcam z"
-   ]
-  },
-  {
-   "camera": "NAVCAM_LEFT",
-   "credit": "NASA/JPL-Caltech",
-   "description": "Flat, fractured rock slabs and loose stones lie in brown soil, with larger rocks along the top edge. A small bright whitish patch appears among the broken rock near the lower centre.",
-   "earth_date": "2026-12-10",
-   "grok_score": 4,
-   "id": "perseverance-2064-NLF_2064_0850173255_489ECM_N0930254NCAM00709_01_090J",
-   "image_url": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02064/ids/edr/browse/ncam/NLF_2064_0850173255_489ECM_N0930254NCAM00709_01_090J01_800.jpg",
-   "page_url": "image.html?id=perseverance-2064-NLF_2064_0850173255_489ECM_N0930254NCAM00709_01_090J",
-   "rover": "perseverance",
-   "sol": 2064,
-   "tags": [
-    "fractured rock",
-    "loose stones",
-    "bright patch",
-    "soil",
-    "navcam view"
-   ]
-  },
-  {
-   "camera": "SHERLOC_ACI",
-   "credit": "NASA/JPL-Caltech",
-   "description": "A very close, bright greyscale view of a pale rock surface with scattered dark patches and specks. A thin dark crack runs vertically through the centre.",
-   "earth_date": "2026-12-05",
-   "grok_score": 4,
-   "id": "perseverance-2059-SC2_2059_0849759741_179ECM_N0930000SRLC00251_0000LMJ",
-   "image_url": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02059/ids/edr/browse/shrlc/SC2_2059_0849759741_179ECM_N0930000SRLC00251_0000LMJ01_800.jpg",
-   "page_url": "image.html?id=perseverance-2059-SC2_2059_0849759741_179ECM_N0930000SRLC00251_0000LMJ",
-   "rover": "perseverance",
-   "sol": 2059,
-   "tags": [
-    "close-up",
-    "pale rock",
-    "dark patches",
-    "crack",
-    "bright surface"
    ]
   }
  ],

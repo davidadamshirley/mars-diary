@@ -1,0 +1,537 @@
+{
+ "earth_date": "2026-12-14",
+ "images": [
+  {
+   "camera": "NAV_RIGHT_B",
+   "caption": "This image was taken by Right Navigation Camera onboard NASA's Mars rover Curiosity on Sol 5103 (2026-12-14 07:56:06 UTC).",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-14T07:56:06.000Z",
+   "description": {
+    "features": [
+     "layered rock",
+     "sky",
+     "horizon",
+     "rocks"
+    ],
+    "generated_at": "2026-12-14T21:24:55Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Clear layered slope with a hazy distant landscape; scenic but not unusual.",
+    "oddity_score": 3,
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "layered hill",
+     "cliff",
+     "hillside",
+     "sky",
+     "distant landscape",
+     "grayscale"
+    ],
+    "text": "A grayscale view of a layered hillside with a pale rock cap at the top, sloping down to flat ground with scattered rocks. A hazy, brighter landscape appears in the distance on the right under a pale sky."
+   },
+   "drive": 1026,
+   "earth_date": "2026-12-14",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ncam/NRB_850502558EDR_M1271026NCAM00579M_.JPG",
+   "id": "curiosity-5103-NRB_850502558EDR_M1271026NCAM00579M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ncam/NRB_850502558EDR_M1271026NCAM00579M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ncam/NRB_850502558EDR_M1271026NCAM00579M_.JPG",
+   "imageid": "NRB_850502558EDR_M1271026NCAM00579M_",
+   "loc": {
+    "lat": -4.827965,
+    "lon": 137.389173,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/raw_images/1663699",
+   "rover": "curiosity",
+   "site": 127,
+   "sol": 5103,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ncam/NRB_850502558EDR_M1271026NCAM00579M_.JPG",
+   "title": "Sol 5103: Right Navigation Camera"
+  },
+  {
+   "camera": "CHEMCAM_RMI",
+   "caption": "This image was taken by Chemistry & Camera (ChemCam) onboard NASA's Mars rover Curiosity on Sol 5103 (2026-12-14 08:10:16 UTC).",
+   "credit": "NASA/JPL-Caltech/LANL/CNES/CNRS/IRAP/IAS/LPG",
+   "date_taken": "2026-12-14T08:10:16.000Z",
+   "description": {
+    "features": [
+     "rocks",
+     "sand",
+     "close-up"
+    ],
+    "generated_at": "2026-12-14T21:24:55Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Large angular rock with fine surface texture; mildly interesting close-up.",
+    "oddity_score": 3,
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "close-up rock",
+     "pebbles",
+     "sand",
+     "grayscale",
+     "circular frame"
+    ],
+    "text": "A close-up grayscale view of a pale, angular rock with a rough, layered surface, surrounded by smaller rounded pebbles on fine sand. The frame is circular with dark corners."
+   },
+   "drive": 1026,
+   "earth_date": "2026-12-14",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ccam/CR0_850503409EDR_F1271026CCAM04101M_.JPG",
+   "id": "curiosity-5103-CR0_850503409EDR_F1271026CCAM04101M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ccam/CR0_850503409EDR_F1271026CCAM04101M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ccam/CR0_850503409EDR_F1271026CCAM04101M_.JPG",
+   "imageid": "CR0_850503409EDR_F1271026CCAM04101M_",
+   "loc": {
+    "lat": -4.827965,
+    "lon": 137.389173,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/raw_images/1663412",
+   "rover": "curiosity",
+   "site": 127,
+   "sol": 5103,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ccam/CR0_850503409EDR_F1271026CCAM04101M_.JPG",
+   "title": "Sol 5103: Chemistry & Camera (ChemCam)"
+  },
+  {
+   "camera": "CHEMCAM_RMI",
+   "caption": "This image was taken by Chemistry & Camera (ChemCam) onboard NASA's Mars rover Curiosity on Sol 5103 (2026-12-14 08:21:46 UTC).",
+   "credit": "NASA/JPL-Caltech/LANL/CNES/CNRS/IRAP/IAS/LPG",
+   "date_taken": "2026-12-14T08:21:46.000Z",
+   "drive": 1026,
+   "earth_date": "2026-12-14",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ccam/CR0_850504099EDR_F1271026CCAM04101M_.JPG",
+   "id": "curiosity-5103-CR0_850504099EDR_F1271026CCAM04101M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ccam/CR0_850504099EDR_F1271026CCAM04101M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ccam/CR0_850504099EDR_F1271026CCAM04101M_.JPG",
+   "imageid": "CR0_850504099EDR_F1271026CCAM04101M_",
+   "loc": {
+    "lat": -4.827965,
+    "lon": 137.389173,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/raw_images/1663413",
+   "rover": "curiosity",
+   "site": 127,
+   "sol": 5103,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ccam/CR0_850504099EDR_F1271026CCAM04101M_.JPG",
+   "title": "Sol 5103: Chemistry & Camera (ChemCam)"
+  },
+  {
+   "camera": "NAV_LEFT_B",
+   "caption": "This image was taken by Left Navigation Camera onboard NASA's Mars rover Curiosity on Sol 5103 (2026-12-14 09:38:29 UTC).",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-14T09:38:29.000Z",
+   "description": {
+    "features": [
+     "rocks"
+    ],
+    "generated_at": "2026-12-14T21:24:55Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Ordinary rocky ground with flat slabs.",
+    "oddity_score": 2,
+    "provider": "grok-bot",
+    "quality": "partial",
+    "source": "ai",
+    "tags": [
+     "angular rocks",
+     "rock slabs",
+     "rocky ground",
+     "grayscale",
+     "fragments"
+    ],
+    "text": "A dark, grainy view of the ground covered with flat, angular pale rock slabs and smaller fragments set in darker soil. The image fills only part of the frame."
+   },
+   "drive": 1026,
+   "earth_date": "2026-12-14",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ncam/NLB_850508702EDR_D1271026TRAV01539M_.JPG",
+   "id": "curiosity-5103-NLB_850508702EDR_D1271026TRAV01539M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ncam/NLB_850508702EDR_D1271026TRAV01539M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ncam/NLB_850508702EDR_D1271026TRAV01539M_.JPG",
+   "imageid": "NLB_850508702EDR_D1271026TRAV01539M_",
+   "loc": {
+    "lat": -4.827965,
+    "lon": 137.389173,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/raw_images/1663703",
+   "rover": "curiosity",
+   "site": 127,
+   "sol": 5103,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ncam/NLB_850508702EDR_D1271026TRAV01539M_.JPG",
+   "title": "Sol 5103: Left Navigation Camera"
+  },
+  {
+   "camera": "MAHLI",
+   "caption": "Using an onboard focusing process, the Mars Hand Lens Imager (MAHLI) aboard NASA's Mars rover Curiosity created this product by merging two to eight images previously taken by the MAHLI, located on the turret at the end of the rover's robotic arm.",
+   "credit": "NASA/JPL-Caltech/MSSS",
+   "date_taken": "2026-12-14T09:40:14.000Z",
+   "description": {
+    "features": [
+     "rocks",
+     "close-up"
+    ],
+    "generated_at": "2026-12-14T21:24:55Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Finely textured rock surface seen very close up; mildly interesting.",
+    "oddity_score": 3,
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "close-up",
+     "rock texture",
+     "orange rock",
+     "ridges",
+     "fine grain"
+    ],
+    "text": "A close-up of a rough, light orange-tan rock surface with fine ridges and small bumps running diagonally. The lighter, more crumbly texture is concentrated toward the right edge."
+   },
+   "earth_date": "2026-12-14",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/msss/05103/mhli/5103MH0002270001900578R00_DXXX.jpg",
+   "id": "curiosity-5103-5103MH0002270001900578R00_DXXX",
+   "image": "https://mars.nasa.gov/msl-raw-images/msss/05103/mhli/5103MH0002270001900578R00_DXXX.jpg",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05103/mhli/5103MH0002270001900578R00_DXXX.jpg",
+   "imageid": "5103MH0002270001900578R00_DXXX",
+   "loc": {
+    "lat": -4.827965,
+    "lon": 137.389173,
+    "q": "approx"
+   },
+   "nasa_url": "https://mars.nasa.gov/raw_images/1663414",
+   "rover": "curiosity",
+   "sol": 5103,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/msss/05103/mhli/5103MH0002270001900578R00_DXXX.jpg",
+   "title": "Sol 5103: Mars Hand Lens Imager (MAHLI)"
+  },
+  {
+   "camera": "MAHLI",
+   "caption": "Using an onboard focusing process, the Mars Hand Lens Imager (MAHLI) aboard NASA's Mars rover Curiosity created this product by merging two to eight images previously taken by the MAHLI, located on the turret at the end of the rover's robotic arm.",
+   "credit": "NASA/JPL-Caltech/MSSS",
+   "date_taken": "2026-12-14T09:45:35.000Z",
+   "earth_date": "2026-12-14",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/msss/05103/mhli/5103MH0002270001900580R00_DXXX.jpg",
+   "id": "curiosity-5103-5103MH0002270001900580R00_DXXX",
+   "image": "https://mars.nasa.gov/msl-raw-images/msss/05103/mhli/5103MH0002270001900580R00_DXXX.jpg",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05103/mhli/5103MH0002270001900580R00_DXXX.jpg",
+   "imageid": "5103MH0002270001900580R00_DXXX",
+   "nasa_url": "https://mars.nasa.gov/raw_images/1663418",
+   "rover": "curiosity",
+   "sol": 5103,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/msss/05103/mhli/5103MH0002270001900580R00_DXXX.jpg",
+   "title": "Sol 5103: Mars Hand Lens Imager (MAHLI)"
+  },
+  {
+   "camera": "NAV_RIGHT_B",
+   "caption": "This image was taken by Right Navigation Camera onboard NASA's Mars rover Curiosity on Sol 5103 (2026-12-14 09:50:49 UTC).",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-14T09:50:49.000Z",
+   "drive": 1098,
+   "earth_date": "2026-12-14",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ncam/NRB_850509441EDR_D1271098TRAV01539M_.JPG",
+   "id": "curiosity-5103-NRB_850509441EDR_D1271098TRAV01539M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ncam/NRB_850509441EDR_D1271098TRAV01539M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ncam/NRB_850509441EDR_D1271098TRAV01539M_.JPG",
+   "imageid": "NRB_850509441EDR_D1271098TRAV01539M_",
+   "loc": {
+    "lat": -4.827965,
+    "lon": 137.389173,
+    "q": "approx"
+   },
+   "nasa_url": "https://mars.nasa.gov/raw_images/1663727",
+   "rover": "curiosity",
+   "site": 127,
+   "sol": 5103,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ncam/NRB_850509441EDR_D1271098TRAV01539M_.JPG",
+   "title": "Sol 5103: Right Navigation Camera"
+  },
+  {
+   "camera": "MAHLI",
+   "caption": "Using an onboard focusing process, the Mars Hand Lens Imager (MAHLI) aboard NASA's Mars rover Curiosity created this product by merging two to eight images previously taken by the MAHLI, located on the turret at the end of the rover's robotic arm.",
+   "credit": "NASA/JPL-Caltech/MSSS",
+   "date_taken": "2026-12-14T09:51:11.000Z",
+   "earth_date": "2026-12-14",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/msss/05103/mhli/5103MH0002270001900583S00_DXXX.jpg",
+   "id": "curiosity-5103-5103MH0002270001900583S00_DXXX",
+   "image": "https://mars.nasa.gov/msl-raw-images/msss/05103/mhli/5103MH0002270001900583S00_DXXX.jpg",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/msss/05103/mhli/5103MH0002270001900583S00_DXXX.jpg",
+   "imageid": "5103MH0002270001900583S00_DXXX",
+   "nasa_url": "https://mars.nasa.gov/raw_images/1663424",
+   "rover": "curiosity",
+   "sol": 5103,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/msss/05103/mhli/5103MH0002270001900583S00_DXXX.jpg",
+   "title": "Sol 5103: Mars Hand Lens Imager (MAHLI)"
+  },
+  {
+   "camera": "NAV_LEFT_B",
+   "caption": "This image was taken by Left Navigation Camera onboard NASA's Mars rover Curiosity on Sol 5103 (2026-12-14 09:53:18 UTC).",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-14T09:53:18.000Z",
+   "drive": 1110,
+   "earth_date": "2026-12-14",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ncam/NLB_850509591EDR_D1271110TRAV01539M_.JPG",
+   "id": "curiosity-5103-NLB_850509591EDR_D1271110TRAV01539M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ncam/NLB_850509591EDR_D1271110TRAV01539M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ncam/NLB_850509591EDR_D1271110TRAV01539M_.JPG",
+   "imageid": "NLB_850509591EDR_D1271110TRAV01539M_",
+   "loc": {
+    "lat": -4.827965,
+    "lon": 137.389173,
+    "q": "approx"
+   },
+   "nasa_url": "https://mars.nasa.gov/raw_images/1663731",
+   "rover": "curiosity",
+   "site": 127,
+   "sol": 5103,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ncam/NLB_850509591EDR_D1271110TRAV01539M_.JPG",
+   "title": "Sol 5103: Left Navigation Camera"
+  },
+  {
+   "camera": "FHAZ_LEFT_B",
+   "caption": "This image was taken by Front Hazard Avoidance Camera (Front Hazcam) onboard NASA's Mars rover Curiosity on Sol 5103 (2026-12-14 10:08:57 UTC).",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-14T10:08:57.000Z",
+   "description": {
+    "features": [
+     "layered rock",
+     "shadow",
+     "rover hardware",
+     "horizon"
+    ],
+    "generated_at": "2026-12-14T21:24:55Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Ordinary hazcam view of layered ground with rover shadow.",
+    "oddity_score": 2,
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "layered rock",
+     "rover shadow",
+     "outcrop",
+     "wide angle",
+     "horizon"
+    ],
+    "text": "A wide-angle view across layered, pale rock outcrop toward a low horizon, with the dark shadow of the rover covering the lower half of the frame. Rover wheels are visible at the left and right edges."
+   },
+   "drive": 1164,
+   "earth_date": "2026-12-14",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/fcam/FLB_850510530EDR_F1271164FHAZ00302M_.JPG",
+   "id": "curiosity-5103-FLB_850510530EDR_F1271164FHAZ00302M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/fcam/FLB_850510530EDR_F1271164FHAZ00302M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/fcam/FLB_850510530EDR_F1271164FHAZ00302M_.JPG",
+   "imageid": "FLB_850510530EDR_F1271164FHAZ00302M_",
+   "loc": {
+    "lat": -4.827965,
+    "lon": 137.389173,
+    "q": "approx"
+   },
+   "nasa_url": "https://mars.nasa.gov/raw_images/1663354",
+   "rover": "curiosity",
+   "site": 127,
+   "sol": 5103,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/fcam/FLB_850510530EDR_F1271164FHAZ00302M_.JPG",
+   "title": "Sol 5103: Front Hazard Avoidance Camera (Front Hazcam)"
+  },
+  {
+   "camera": "FHAZ_RIGHT_B",
+   "caption": "This image was taken by Front Hazard Avoidance Camera (Front Hazcam) onboard NASA's Mars rover Curiosity on Sol 5103 (2026-12-14 10:08:57 UTC).",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-14T10:08:57.000Z",
+   "description": {
+    "features": [
+     "layered rock",
+     "shadow",
+     "rover hardware",
+     "horizon"
+    ],
+    "generated_at": "2026-12-14T21:24:55Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Ordinary hazcam view of layered ground with rover shadow.",
+    "oddity_score": 2,
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "layered rock",
+     "rover shadow",
+     "outcrop",
+     "wide angle",
+     "wheel"
+    ],
+    "text": "A wide-angle view of banded, pale rock ground stretching to a low horizon, with the rover's shadow across the bottom of the frame and a wheel visible at the right edge."
+   },
+   "drive": 1164,
+   "earth_date": "2026-12-14",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/fcam/FRB_850510530EDR_F1271164FHAZ00302M_.JPG",
+   "id": "curiosity-5103-FRB_850510530EDR_F1271164FHAZ00302M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/fcam/FRB_850510530EDR_F1271164FHAZ00302M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/fcam/FRB_850510530EDR_F1271164FHAZ00302M_.JPG",
+   "imageid": "FRB_850510530EDR_F1271164FHAZ00302M_",
+   "loc": {
+    "lat": -4.827965,
+    "lon": 137.389173,
+    "q": "approx"
+   },
+   "nasa_url": "https://mars.nasa.gov/raw_images/1663353",
+   "rover": "curiosity",
+   "site": 127,
+   "sol": 5103,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/fcam/FRB_850510530EDR_F1271164FHAZ00302M_.JPG",
+   "title": "Sol 5103: Front Hazard Avoidance Camera (Front Hazcam)"
+  },
+  {
+   "camera": "RHAZ_LEFT_B",
+   "caption": "This image was taken by Rear Hazard Avoidance Camera (Rear Hazcam) onboard NASA's Mars rover Curiosity on Sol 5103 (2026-12-14 10:10:49 UTC).",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-14T10:10:49.000Z",
+   "description": {
+    "features": [
+     "rocks",
+     "rover hardware",
+     "shadow",
+     "wheel tracks"
+    ],
+    "generated_at": "2026-12-14T21:24:55Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Ordinary rear hazcam view of bedrock with wheel and shadow.",
+    "oddity_score": 2,
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "bedrock",
+     "rover wheel",
+     "rover shadow",
+     "rocky ground",
+     "grayscale"
+    ],
+    "text": "A grayscale view of flat, light-toned bedrock with fine texture and a few small stones, with a rover wheel and part of the rover in dark shadow at the left and the rover's shadow at lower right."
+   },
+   "drive": 1164,
+   "earth_date": "2026-12-14",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/rcam/RLB_850510642EDR_S1271164RHAZ00303M_.JPG",
+   "id": "curiosity-5103-RLB_850510642EDR_S1271164RHAZ00303M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/rcam/RLB_850510642EDR_S1271164RHAZ00303M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/rcam/RLB_850510642EDR_S1271164RHAZ00303M_.JPG",
+   "imageid": "RLB_850510642EDR_S1271164RHAZ00303M_",
+   "loc": {
+    "lat": -4.827965,
+    "lon": 137.389173,
+    "q": "approx"
+   },
+   "nasa_url": "https://mars.nasa.gov/raw_images/1663440",
+   "rover": "curiosity",
+   "site": 127,
+   "sol": 5103,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/rcam/RLB_850510642EDR_S1271164RHAZ00303M_.JPG",
+   "title": "Sol 5103: Rear Hazard Avoidance Camera (Rear Hazcam)"
+  },
+  {
+   "camera": "RHAZ_RIGHT_B",
+   "caption": "This image was taken by Rear Hazard Avoidance Camera (Rear Hazcam) onboard NASA's Mars rover Curiosity on Sol 5103 (2026-12-14 10:10:49 UTC).",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-14T10:10:49.000Z",
+   "description": {
+    "features": [
+     "rocks",
+     "rover hardware",
+     "shadow"
+    ],
+    "generated_at": "2026-12-14T21:24:55Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Ordinary rear hazcam view of bedrock with wheel and shadow.",
+    "oddity_score": 2,
+    "provider": "grok-bot",
+    "quality": "ok",
+    "source": "ai",
+    "tags": [
+     "bedrock",
+     "rover wheel",
+     "rover shadow",
+     "rocky ground",
+     "grayscale"
+    ],
+    "text": "A grayscale view of flat, light-toned bedrock with a few small stones, with a rover wheel in shadow at the left and the rover's shadow at lower right. Faint marks cross the ground."
+   },
+   "drive": 1164,
+   "earth_date": "2026-12-14",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/rcam/RRB_850510642EDR_S1271164RHAZ00303M_.JPG",
+   "id": "curiosity-5103-RRB_850510642EDR_S1271164RHAZ00303M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/rcam/RRB_850510642EDR_S1271164RHAZ00303M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/rcam/RRB_850510642EDR_S1271164RHAZ00303M_.JPG",
+   "imageid": "RRB_850510642EDR_S1271164RHAZ00303M_",
+   "loc": {
+    "lat": -4.827965,
+    "lon": 137.389173,
+    "q": "approx"
+   },
+   "nasa_url": "https://mars.nasa.gov/raw_images/1663441",
+   "rover": "curiosity",
+   "site": 127,
+   "sol": 5103,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/rcam/RRB_850510642EDR_S1271164RHAZ00303M_.JPG",
+   "title": "Sol 5103: Rear Hazard Avoidance Camera (Rear Hazcam)"
+  },
+  {
+   "camera": "NAV_LEFT_B",
+   "caption": "This image was taken by Left Navigation Camera onboard NASA's Mars rover Curiosity on Sol 5103 (2026-12-14 10:11:34 UTC).",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-14T10:11:34.000Z",
+   "drive": 1164,
+   "earth_date": "2026-12-14",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ncam/NLB_850510687EDR_F1271164NCAM00258M_.JPG",
+   "id": "curiosity-5103-NLB_850510687EDR_F1271164NCAM00258M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ncam/NLB_850510687EDR_F1271164NCAM00258M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ncam/NLB_850510687EDR_F1271164NCAM00258M_.JPG",
+   "imageid": "NLB_850510687EDR_F1271164NCAM00258M_",
+   "loc": {
+    "lat": -4.827965,
+    "lon": 137.389173,
+    "q": "approx"
+   },
+   "nasa_url": "https://mars.nasa.gov/raw_images/1663442",
+   "rover": "curiosity",
+   "site": 127,
+   "sol": 5103,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ncam/NLB_850510687EDR_F1271164NCAM00258M_.JPG",
+   "title": "Sol 5103: Left Navigation Camera"
+  },
+  {
+   "camera": "NAV_RIGHT_B",
+   "caption": "This image was taken by Right Navigation Camera onboard NASA's Mars rover Curiosity on Sol 5103 (2026-12-14 10:11:34 UTC).",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-14T10:11:34.000Z",
+   "drive": 1164,
+   "earth_date": "2026-12-14",
+   "full_res": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ncam/NRB_850510687EDR_F1271164NCAM00258M_.JPG",
+   "id": "curiosity-5103-NRB_850510687EDR_F1271164NCAM00258M_",
+   "image": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ncam/NRB_850510687EDR_F1271164NCAM00258M_.JPG",
+   "image_large": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ncam/NRB_850510687EDR_F1271164NCAM00258M_.JPG",
+   "imageid": "NRB_850510687EDR_F1271164NCAM00258M_",
+   "loc": {
+    "lat": -4.827965,
+    "lon": 137.389173,
+    "q": "approx"
+   },
+   "nasa_url": "https://mars.nasa.gov/raw_images/1663443",
+   "rover": "curiosity",
+   "site": 127,
+   "sol": 5103,
+   "thumb": "https://mars.nasa.gov/msl-raw-images/proj/msl/redops/ods/surface/sol/05103/opgs/edr/ncam/NRB_850510687EDR_F1271164NCAM00258M_.JPG",
+   "title": "Sol 5103: Right Navigation Camera"
+  }
+ ],
+ "rover": "curiosity",
+ "sol": 5103
+}

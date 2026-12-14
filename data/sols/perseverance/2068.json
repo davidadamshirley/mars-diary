@@ -1,0 +1,77 @@
+{
+ "earth_date": "2026-12-14",
+ "images": [
+  {
+   "camera": "PIXL_MCC",
+   "caption": "NASA's Mars Perseverance rover acquired this image using its PIXL Micro Context Camera, located on the turret at the end of the rover's robotic arm. This image was acquired on Dec. 14, 2026 (Sol 2068) at the local mean solar time of 05:23:39.",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-14T06:23:33.394",
+   "description": {
+    "features": [
+     "rocks",
+     "close-up"
+    ],
+    "generated_at": "2026-12-14T21:24:55Z",
+    "label": "Described by Grok",
+    "model": "grok (Grok Bot)",
+    "oddity_reason": "Cracked rock with bright patches; mildly interesting.",
+    "oddity_score": 3,
+    "provider": "grok-bot",
+    "quality": "blurry",
+    "source": "ai",
+    "tags": [
+     "close-up",
+     "cracked rock",
+     "bright patches",
+     "rough texture",
+     "low contrast"
+    ],
+    "text": "A blurry, low-contrast close-up of a rough, cracked rock surface with scattered bright patches. A dark rounded shape occupies the top edge of the frame."
+   },
+   "drive": 254,
+   "earth_date": "2026-12-14",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02068/ids/edr/browse/pixl/PCW_2068_0850499867_000ECM_N09302547819760671664075J01.png",
+   "id": "perseverance-2068-PCW_2068_0850499867_000ECM_N09302547819760671664075J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02068/ids/edr/browse/pixl/PCW_2068_0850499867_000ECM_N09302547819760671664075J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02068/ids/edr/browse/pixl/PCW_2068_0850499867_000ECM_N09302547819760671664075J01_1200.jpg",
+   "imageid": "PCW_2068_0850499867_000ECM_N09302547819760671664075J",
+   "loc": {
+    "lat": 18.435551,
+    "lon": 77.232748,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/PCW_2068_0850499867_000ECM_N09302547819760671664075J",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2068,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02068/ids/edr/browse/pixl/PCW_2068_0850499867_000ECM_N09302547819760671664075J01_320.jpg",
+   "title": "Mars Perseverance Sol 2068: PIXL Camera"
+  },
+  {
+   "camera": "PIXL_MCC",
+   "caption": "NASA's Mars Perseverance rover acquired this image using its PIXL Micro Context Camera, located on the turret at the end of the rover's robotic arm. This image was acquired on Dec. 14, 2026 (Sol 2068) at the local mean solar time of 05:25:34.",
+   "credit": "NASA/JPL-Caltech",
+   "date_taken": "2026-12-14T06:25:32.395",
+   "drive": 254,
+   "earth_date": "2026-12-14",
+   "full_res": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02068/ids/edr/browse/pixl/PCW_2068_0850499986_000ECM_N09302547819760671667075J01.png",
+   "id": "perseverance-2068-PCW_2068_0850499986_000ECM_N09302547819760671667075J",
+   "image": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02068/ids/edr/browse/pixl/PCW_2068_0850499986_000ECM_N09302547819760671667075J01_800.jpg",
+   "image_large": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02068/ids/edr/browse/pixl/PCW_2068_0850499986_000ECM_N09302547819760671667075J01_1200.jpg",
+   "imageid": "PCW_2068_0850499986_000ECM_N09302547819760671667075J",
+   "loc": {
+    "lat": 18.435551,
+    "lon": 77.232748,
+    "q": "exact"
+   },
+   "nasa_url": "https://mars.nasa.gov/mars2020/multimedia/raw-images/PCW_2068_0850499986_000ECM_N09302547819760671667075J",
+   "rover": "perseverance",
+   "site": 93,
+   "sol": 2068,
+   "thumb": "https://mars.nasa.gov/mars2020-raw-images/pub/ods/surface/sol/02068/ids/edr/browse/pixl/PCW_2068_0850499986_000ECM_N09302547819760671667075J01_320.jpg",
+   "title": "Mars Perseverance Sol 2068: PIXL Camera"
+  }
+ ],
+ "rover": "perseverance",
+ "sol": 2068
+}
